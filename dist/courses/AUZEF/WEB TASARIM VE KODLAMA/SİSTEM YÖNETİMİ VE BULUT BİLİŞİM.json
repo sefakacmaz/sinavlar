@@ -1,0 +1,769 @@
+[
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:10",
+    "question": "#9. Google Workspace’in temel araçlarından biri olan Google Drive’ın işlevi aşağıdakilerden hangisidir?",
+    "options": [
+      "Elektronik tablo oluşturmak",
+      "E-posta gönderip almak",
+      "Video konferans yapmak",
+      "Doküman düzenlemek",
+      "Bulut depolama sağlamak"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:11",
+    "question": "#10. Bulut güvenliğinin temel prensiplerinden biri olan “gizlilik” ile aşağıdaki seçeneklerden hangisi kastedilmektedir?",
+    "options": [
+      "Verilerin yetkisiz erişime karşı korunması",
+      "Verilerin düzenli olarak yedeklenmesi",
+      "Verilerin şifrelenmesi",
+      "Verilerin yalnızca test ortamında kullanılması",
+      "Verilerin sürekli erişilebilir olması"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:12",
+    "question": "#11. Aşağıdakilerden hangisi ağ yapılarından biri değildir?",
+    "options": [
+      "Yerel Ağ (LAN)",
+      "Fiziksel Depolama Ağı",
+      "Bulut Ağı",
+      "İnternet",
+      "Geniş Alan Ağı (WAN)"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:13",
+    "question": "#12. Sanallaştırmanın bulut bilişimdeki temel rolü aşağıdakilerden hangisidir?",
+    "options": [
+      "Fiziksel kaynakların daha verimli kullanılmasını sağlamak",
+      "Fiziksel donanımın tamamen ortadan kaldırılması",
+      "Kullanıcıların donanım yönetimini üstlenmesi",
+      "Yalnızca yazılım geliştirme süreçlerini desteklemek",
+      "İnternet bağlantısı olmadan çalışmak"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:14",
+    "question": "#13. Aşağıdakilerden hangisi ağ performansını iyileştirme yöntemlerinden biridir?",
+    "options": [
+      "Yalnızca fiziksel sunuculara yatırım yapmak",
+      "Sanal makineleri kapatmak",
+      "QoS'yi devre dışı bırakmak",
+      "Güvenlik gruplarını devre dışı bırakmak",
+      "Önbellekleme kullanmak"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangisi bilgi işlem kaynaklarından biri değildir?",
+    "options": [
+      "CPU",
+      "Depolama",
+      "Bellek",
+      "Ağ",
+      "Yazıcı"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:16",
+    "question": "#15. Bulut bilişim kavramının tanımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Fiziksel donanım satın alma sürecidir",
+      "Yalnızca yazılım geliştirme süreçlerini kapsar.",
+      "Yerel veri merkezlerinin yönetilmesidir.",
+      "İnternet üzerinden bilgi işlem hizmetlerinin sağlanmasıdır.",
+      "Bilgisayarların fiziksel olarak birleştirilmesidir."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:17",
+    "question": "#16. Aşağıdaki seçeneklerde verilenlerden hangisi yük dengeleme işleminin faydalarından birisidir?",
+    "options": [
+      "Kullanıcıların bulut hizmetlerine erişimini sınırlar.",
+      "Ağ trafiğini veya bilgi işlem yükünü birden fazla kaynağa dağıtarak sistemin dengeli çalışmasını sağlar.",
+      "Fiziksel sunucuların manuel olarak yönetilmesini zorunlu kılar.",
+      "Yalnızca web trafiğini izler.",
+      "Yalnızca depolama alanlarını artırır."
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:18",
+    "question": "#17. Aşağıdakilerden hangisi sanallaştırma türlerinden biri değildir?",
+    "options": [
+      "Sunucu sanallaştırma",
+      "Depolama sanallaştırma",
+      "Ağ sanallaştırma",
+      "İşletim sistemi sanallaştırma",
+      "Masaüstü sanallaştırma"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:19",
+    "question": "#18. Bulut bilişimde “erişilebilirlik” kavramının tanımı aşağıdakilerden hangisidir?",
+    "options": [
+      "İnternet bağlantısının gereksiz olmasıdır.",
+      "Verilerin yalnızca bir cihazda saklanmasıdır.",
+      "Yalnızca yerel cihazlardan verilere erişim sağlanmasıdır.",
+      "İnternet bağlantısı olan her yerden verilere erişim sağlanmasıdır.",
+      "Fiziksel donanımın sürekli güncellenmesi gerektiğidir."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:2",
+    "question": "#1. Yönlendiricilerin (routers) temel işlevi aşağıdakilerden hangisidir?",
+    "options": [
+      "Veri trafiğini doğru hedeflere yönlendirmek",
+      "Veri paketlerini şifrelemek",
+      "Depolama alanlarını artırmak",
+      "Kullanıcıların ağ erişimini engellemek",
+      "Yalnızca ağ kesintilerini önlemek"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:20",
+    "question": "#19. Güvenlik politikalarından biri olan “erişim kontrolü” ifadesinin faydası aşağıdakilerden hangisidir?",
+    "options": [
+      "Verilerin test ortamında kullanılmasını sağlar.",
+      "Verilerin düzenli olarak yedeklenmesini",
+      "Yetkisiz erişimi önlemek için kaynaklara erişim politikalarını düzenler.",
+      "Verilerin şifrelenmesini",
+      "Kullanıcıların kimliklerini doğrulamasını sağlar."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisi ağ güvenliği yöntemlerinden biri değildir?",
+    "options": [
+      "Ağ segmentasyonu",
+      "CDN",
+      "IDS/IPS",
+      "Güvenlik duvarları",
+      "VPN"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:3",
+    "question": "#2. Bulut altyapısında sunucuların temel işlevi aşağıdakilerden hangisidir?",
+    "options": [
+      "Yalnızca veri depolamak",
+      "Güvenlik duvarı işlevi görmek",
+      "Uygulamaların çalıştırılmasını sağlamak",
+      "İnternet bağlantısını yönetmek",
+      "Yedekleme işlemlerini gerçekleştirmek"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:4",
+    "question": "#3. Blok depolamanın temel avantajı aşağıdakilerden hangisidir?",
+    "options": [
+      "Daha az esneklik",
+      "Yalnızca dosya paylaşımı imkânı",
+      "Kolay yönetim ve genişletilebilirlik",
+      "Yüksek gecikme ve düşük maliyet",
+      "Yüksek performans ve düşük gecikme"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:5",
+    "question": "#4. Aşağıdakilerden hangisi bulut bilişimin avantajlarından birisidir?",
+    "options": [
+      "İnternet bağlantısı olmadan çalışabilir.",
+      "Tüm verilerin yerel cihazlarda saklanmasını zorunlu kılar.",
+      "Kullanıcıların yalnızca kullandıkları kaynaklar için ödeme yapmasını sağlar.",
+      "Yalnızca fiziksel donanım maliyetlerini artırır.",
+      "Esneklik ve ölçeklenebilirlik sağlamaz."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:7",
+    "question": "#6. Aşağıdakilerden hangisi sanallaştırmanın avantajlarından biri değildir?",
+    "options": [
+      "Kaynak verimliliği",
+      "Performans kaybı",
+      "Yedekleme ve felaket kurtarma",
+      "Maliyet tasarrufu",
+      "Esneklik ve ölçeklenebilirlik"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:8",
+    "question": "#7. Bulut uygulamalarının performansını değerlendirmek için kullanılan ölçütlerden biri olan “gecikme süresi” ifadesi aşağıdakilerden hangisi temsil edilir?",
+    "options": [
+      "Uygulamaların kolayca kullanılabilirliğini",
+      "Veri aktarım kapasitesini",
+      "İsteklerin yanıtlanma süresini",
+      "Uygulamaların sürekli erişilebilirliğini",
+      "Kaynakların artırılabilirliğini"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx:9",
+    "question": "#8. Aşağıdakilerden hangisi CPU’nun tanımıdır?",
+    "options": [
+      "Verilerin geçici olarak saklandığı yerdir.",
+      "Verilerin kalıcı olarak saklandığı yerdir.",
+      "Veri iletişimini sağlayan altyapıdır.",
+      "Merkezi işlem birimi, bilgi işlem gücünü sağlar.",
+      "Yazılım yönetimini sağlayan birimidir."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi Ve Bulut Bilişim 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:10",
+    "question": "#9. Güvenlik Otomasyonu ve Orkestrasyonu (SOAR) sistemlerinin temel özelliklerinden biri olan “tehdit istihbaratı entegrasyonu” faydası aşağıdakilerden hangisidir?",
+    "options": [
+      "Kullanıcıların erişim yetkilerinin kaldırılması",
+      "Dış kaynaklardan elde edilen tehdit istihbaratının güvenlik süreçlerine entegre edilmesi",
+      "Güvenlik olaylarının manuel olarak yönetilmesi",
+      "Verilerin düzenli olarak yedeklenmesi",
+      "Fiziksel sunucuların performansını artırması"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:11",
+    "question": "#10. Performans göstergelerinden biri olan “CPU kullanımı” neyi ifade eder?",
+    "options": [
+      "Sistemin disk giriş/çıkış işlemlerinin performansını",
+      "Sistemin ağ trafiği miktarını",
+      "Sistemin işlemci kaynaklarının ne kadarının kullanıldığını",
+      "Sistemin iş yükünü paralel olarak işlemesini",
+      "Sistemin bellek kaynaklarının kullanım oranını"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:12",
+    "question": "#11. Bulut altyapısının temel bileşenlerinden biri olan “depolama” ifadesi ile aşağıdakilerden hangisi tanımlanmaktadır?",
+    "options": [
+      "Fiziksel sunucuların performansını düşüren bir yazılım",
+      "Bulut hizmetlerinin yalnızca manuel olarak güncellenmesini sağlayan bir araç",
+      "Verilerin yalnızca manuel olarak işlenmesini sağlayan bir araç",
+      "Verilerin saklanması ve erişilmesi için kullanılan sistemler",
+      "Verilerin yalnızca yerel cihazlarda saklanmasını sağlayan bir sistem"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:13",
+    "question": "#12. Bulut ağ mimarisinin temel bileşenlerinden biri olan sanal ağlar (VPC) kavramının tanımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Ağ trafiğini izleyen bir yazılımdır.",
+      "Fiziksel ağların manuel olarak yönetilmesidir.",
+      "Bulut ortamında izole edilmiş bir ağ segmentidir.",
+      "Yalnızca güvenlik duvarlarının yapılandırılmasıdır.",
+      "Veri paketlerinin kaybolmasını önleyen bir sistemdir."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:14",
+    "question": "#13. Yapay zekâ ve makine öğreniminin bulut güvenliğinde kullanım amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Verilerin düzenli olarak yedeklenmesi",
+      "Şifreleme anahtarlarını manuel olarak yönetmek",
+      "Kullanıcıların erişim yetkilerini sınırlandırmak",
+      "Fiziksel sunucuların performansını artırmak",
+      "Anormal davranışları tespit etmek ve tehditleri otomatik olarak algılamak"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:15",
+    "question": "#14. Yazılım test türlerinden biri olan “yük testi” ile aşağıdaki ifadelerden hangisi belirtilir?",
+    "options": [
+      "Yazılımın en küçük birimlerini test etmeyi",
+      "Yazılımın farklı bileşenlerinin birlikte çalışmasını test etmeyi",
+      "Yazılımın yüksek kullanıcı trafiği veya veri yükü altında performansını test etmeyi",
+      "Yazılımın güvenlik açıklarını test etmeyi",
+      "Yazılımın işlevselliğini doğrulamayı"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:16",
+    "question": "#15. Yazılım tabanlı sanallaştırma genellikle aşağıdaki kullanım alanlarından hangisi için uygundur?",
+    "options": [
+      "Büyük veri merkezleri",
+      "Yüksek performanslı uygulamalar",
+      "Küçük ve orta ölçekli işletmeler",
+      "Yoğun işlem gücü gerektiren uygulamalar",
+      "Kritik güvenlik gereksinimleri"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:17",
+    "question": "#16. Aşağıdakilerden hangisi kaynak optimizasyonu türlerinden biridir?",
+    "options": [
+      "CPU optimizasyonu",
+      "Yedekleme işlemleri",
+      "Yazılım güncellemeleri",
+      "Uygulamanın dağıtım aşamasını",
+      "İş akışını görselleştiren bir yöntem"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:18",
+    "question": "#17. Veri gizliliği ilkelerinden biri olan “veri minimizasyonu” kavramının tanımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Sadece gerekli olan verilerin toplanması ve işlenmesini",
+      "Kullanıcıların kimlik bilgilerinin saklanmasını",
+      "Verilerin test ortamında kullanılmasını",
+      "Verilerin düzenli olarak yedeklenmesini",
+      "Verilerin şifrelenmesini"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:19",
+    "question": "#18. Kuantum bilişimde “süperpozisyon” ile aşağıdaki ifadelerden hangisi ifade edilir?",
+    "options": [
+      "Kuantum bilgisayarların performansını düşürmesi",
+      "Qubit'lerin yalnızca bir durumda bulunabilmesi",
+      "Verilerin manuel olarak işlenmesi",
+      "Kuantum bilgisayarların yalnızca yerel cihazlarda çalıştırılması",
+      "Qubit'lerin aynı anda birden fazla durumda bulunabilmesi"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:2",
+    "question": "#1. Google Cloud Console’un (GCP) “güvenlik” özelliği faydası aşağıdakilerden hangisidir?",
+    "options": [
+      "GCP hizmetlerinin performansını artırır",
+      "GCP hizmetlerinin maliyetlerini artırır",
+      "GCP hizmetlerinin yalnızca yedeklenmesini sağlar",
+      "GCP hizmetlerini manuel olarak devre dışı bırakır",
+      "GCP ortamında güvenlik politikalarının uygulanmasını ve izlenmesini sağlar"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:20",
+    "question": "#19. Çevik proje yönetimi yaklaşımında “sprint” ifadesi ile aşağıdakilerden hangisi belirtilir?",
+    "options": [
+      "Belirli bir süre zarfında tamamlanması gereken iş birimini",
+      "Yazılımın test edilmesi sürecini",
+      "Projenin tamamlanması için gereken toplam süreyi",
+      "Kullanıcı erişim kısıtlamaları",
+      "Fiziksel sunucu kapatma"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:21",
+    "question": "#20. Microsoft Office 365’in video konferans ve işbirliği aracı aşağıdakilerden hangisidir?",
+    "options": [
+      "OneDrive",
+      "Excel",
+      "Word",
+      "Outlook",
+      "Teams"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:3",
+    "question": "#2. Sistem entegrasyonu sürecinin ilk adımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Veri Şifreleme",
+      "Uygulama",
+      "Test ve Doğrulama",
+      "Gereksinim Analizi",
+      "Tasarım"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:4",
+    "question": "#3. Büyük veri analitiğinde kullamlan “veri gölü” ile aşağıdaki ifadelerden hangisi belirtilir?",
+    "options": [
+      "Verilerin şifrelenmeden paylaşılması",
+      "Yapılandırılmış, yarı yapılandırılmış ve yapılandırılmamış verilerin ham halde saklandığı merkezi bir depo",
+      "Verilerin manuel olarak işlenmesini sağlayan bir sistem",
+      "Verilerin yalnızca yerel cihazlarda saklanması",
+      "Yalnızca yapılandırılmış verilerin saklandığı bir veritabanı"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:5",
+    "question": "#4. Karmaşık sistemlerin otomasyonunda kullanılan “Ansible” aracı faydası aşağıdakilerden hangisidir?",
+    "options": [
+      "İş yüklerini manuel olarak kaynaklara dağıtır",
+      "Sunucuların ve altyapı bileşenlerinin yapılandırılmasını ve yönetilmesini otomatikleştirir",
+      "Yalnızca iş yüklerini sırayla işler",
+      "Sistem performansını manuel olarak izler",
+      "Sistemlerin yalnızca güvenlik politikalarını uygular"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:6",
+    "question": "#5. Çoklu bulut stratejileri ile aşağıdaki ifadelerden hangisi belirtilir?",
+    "options": [
+      "Farklı bulut sağlayıcıları arasında iş yüklerinin dağıtılması",
+      "Tüm iş yüklerinin tek bir bulut sağlayıcısında çalıştırılması",
+      "Bulut hizmetlerinin yalnızca yerel cihazlarda çalıştırılması",
+      "Bulut hizmetlerinin yalnızca özel bulutlarda çalıştırılması",
+      "Bulut hizmetlerinin manuel olarak güncellenmesi"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:7",
+    "question": "#6. Güvenlik politikalarından biri olan “erişim yönetimi” kavramının ifadesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Yazılım uygulamalarının tek bir sistemde çalıştırılması",
+      "Kullanıcı ve sistem erişimlerinin yönetilmesi",
+      "Verilerin manuel olarak işlenmesi",
+      "İş süreçlerinin tamamen kaldırılması",
+      "Sistemlerin bağımsız çalışması"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:8",
+    "question": "#7. Sorun giderme tekniklerinden biri olan “kök neden analizi” ifadesinin anlamı aşağıdakilerden hangisidir?",
+    "options": [
+      "Sorunların geçici çözümlerle giderilmesi",
+      "Sorunların manuel olarak göz ardı edilmesi",
+      "Sorunların yalnızca raporlanması",
+      "Sorunların temel nedenlerinin tespit edilmesi",
+      "Sorunların performans izleme araçlarıyla çözülmesi"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx:9",
+    "question": "#8. Kuantum bilişim platformlarından biri olan “Amazon Braket” faydası aşağıdakilerden hangisidir?",
+    "options": [
+      "Kuantum bilgisayarların performansını düşürür",
+      "Kuantum bilgisayarların yalnızca manuel olarak güncellenmesini sağlar",
+      "Verilerin yalnızca manuel olarak işlenmesini sağlar",
+      "Kullanıcılara bulut tabanlı kuantum bilgisayarlara erişim sağlar",
+      "Kuantum bilgisayarların yalnızca yerel cihazlarda çalıştırılmasını sağlar"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:10",
+    "question": "#9. Bulut mimarisi katmanlarından biri olan “Platform as a Service (PaaS)” ne sağlar?",
+    "options": [
+      "Verilerin manuel olarak işlenmesini sağlar.",
+      "Bulut hizmetlerinin yalnızca yerel cihazlarda çalışmasını sağlar.",
+      "Verilerin yalnızca fiziksel sunucularda saklanmasını sağlar.",
+      "Geliştiricilere uygulama geliştirme ve dağıtım platformu sunar.",
+      "Yalnızca fiziksel sunucuların yönetimini sağlar."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:11",
+    "question": "#10. Aşağıdakilerden hangisi bulut ortamında karşılaşılan güvenlik risklerinden biridir?",
+    "options": [
+      "Çok faktörlü kimlik doğrulama",
+      "Veri şifreleme",
+      "Güvenlik duvarları",
+      "Veri ihlalleri",
+      "Veri maskeleme"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:12",
+    "question": "#11. Bulut bilişimin temel özelliklerinden biri olan “isteğe bağlı self-servis” neyi ifade eder?",
+    "options": [
+      "Verilerin yalnızca fiziksel sunucularda saklanmasını",
+      "Bulut hizmetlerinin yalnızca yerel cihazlarda çalışmasını",
+      "Bulut hizmetlerinin performansını düşürmesini",
+      "Kullanıcıların ihtiyaç duydukları kaynakları manuel olarak talep etmesini",
+      "Kullanıcıların ihtiyaç duydukları kaynakları otomatik olarak talep edebilmesini"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:13",
+    "question": "#12. Konteynerlerin sanal makinelere göre avantajı nedir?",
+    "options": [
+      "Yalnızca fiziksel sunucularda çalışır",
+      "Daha az güvenlidir",
+      "Daha fazla donanım gerektirir",
+      "Daha hafif ve hızlıdır",
+      "Daha yavaş çalışır"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:14",
+    "question": "#13. Ağ performansını değerlendirmek için kullanılan araçlardan biri olan Wireshark’ın temel işlevi aşağıdakilerden hangisidir?",
+    "options": [
+      "Veri paketlerinin rotasını izlemek",
+      "Gecikme süresini ölçmek",
+      "Yedekleme çözümleri oluşturmak",
+      "Bant genişliğini artırmak",
+      "Ağ trafiğini analiz etmek"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangisi bulut bilişimin dezavantajlarından biri değildir?",
+    "options": [
+      "Maliyet tasarrufu",
+      "İnternet bağımlılığı",
+      "Esneklik",
+      "Yedekleme ve felaket kurtarma",
+      "Ölçeklenebilirlik"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:16",
+    "question": "#15. Aşağıdakilerden hangisi veri şifreleme yönteminin temel amacıdır?",
+    "options": [
+      "Verilerin okunamaz hale getirilerek yetkisiz erişimlere karşı korunmasını sağlamak",
+      "Verilerin test ortamında kullanılmasını sağlamak",
+      "Verilerin yalnızca fiziksel sunucularda saklanmasını sağlamak",
+      "Verilerin düzenli olarak yedeklenmesini sağlamak",
+      "Kullanıcıların kimliklerini doğrulamak"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:17",
+    "question": "#16. Kaynak yönetimi ifadesinin tanımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Bilgi işlem kaynaklarının etkin ve verimli bir şekilde kullanılması sürecidir.",
+      "Kullanıcıların bulut hizmetlerine erişimini engelleyen bir süreçtir.",
+      "Yalnızca depolama alanlarının artırılmasıdır.",
+      "Yalnızca ağ trafiğinin izlenmesidir.",
+      "Fiziksel sunucuların manuel olarak yönetilmesidir."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:18",
+    "question": "#17. Bulut bilişimde hangi özellik, değişen iş yüklerine hızlı uyum sağlamayı ifade eder?",
+    "options": [
+      "Yedekleme",
+      "Fiziksel donanım yönetimi",
+      "Veri kaybı",
+      "Güvenlik",
+      "Otomatik ölçeklendirme"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:19",
+    "question": "#18. Performans izleme ve yönetim araçlarından biri olan Dynatrace’in temel işlevi nedir?",
+    "options": [
+      "Konteynerlerin dağıtımını yönetmek",
+      "Veri tabanı sorgularını optimize etmek",
+      "Uygulama performansını izlemek ve yönetmek",
+      "Sunucusuz bilgi işlem sağlamak",
+      "Elektronik tablo oluşturmak"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:2",
+    "question": "#1. Alt ağlar (subnets) ne işe yarar?",
+    "options": [
+      "Fiziksel sunucuları birleştirir.",
+      "Sanal ağları daha küçük bölümlere ayırır.",
+      "Ağ trafiğini şifreler.",
+      "Kullanıcıların ağ erişimini sınırlar.",
+      "Yalnızca veri depolama işlemlerini optimize eder."
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:20",
+    "question": "#19. Aşağıdaki araçlardan hangisi açık kaynaklı bir yük dengeleme ve ters proxy sunucusudur?",
+    "options": [
+      "HAProxy",
+      "Google Cloud Load Balancing",
+      "NGINX",
+      "Azure Load Balancer",
+      "AWS Elastic Load Balancing"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:21",
+    "question": "#20. IaaS (Infrastructure as a Service) modelinde kullanıcılar aşağıdaki bileşenlerden hangisi ile yönetilir?",
+    "options": [
+      "Sunucular",
+      "Sanallaştırma",
+      "Uygulamalar",
+      "Ağ",
+      "Depolama"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:3",
+    "question": "#2. Blok depolamanın temel avantajı aşağıdakilerden hangisidir?",
+    "options": [
+      "Yüksek performans ve düşük gecikme",
+      "Kolay yönetim ve genişletilebilirlik",
+      "Daha az esneklik",
+      "Yalnızca dosya paylaşımı imkânı",
+      "Yüksek gecikme ve düşük maliyet"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:4",
+    "question": "#3. Bağlantı sorunlarının çözümünde kullanılan QoS (Quality of Service)’nin kullanım amacı aşağıdakilerden hagisidir?",
+    "options": [
+      "Fiziksel sunucuları birleştirir.",
+      "Ağ trafiğini önceliklendirir.",
+      "Depolama alanlarını artırır.",
+      "Yalnızca ağ kesintilerini önler.",
+      "Veri paketlerini şifreler."
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:5",
+    "question": "#4. Yönlendiricinin (router) temel işlevi aşağıdakilerden hangisidir?",
+    "options": [
+      "Veri paketlerini ağlar arasında yönlendirmek",
+      "Dosya paylaşımını sağlamak",
+      "Sanal makineleri çalıştırmak",
+      "Güvenlik duvarı işlevi görmek",
+      "Verileri depolamak"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:6",
+    "question": "#5. Bulut bilişimde “kullandıkça öde” modeli neyi ifade eder?",
+    "options": [
+      "Bulut hizmetlerinin performansını düşürmesini",
+      "Bulut hizmetlerinin yalnızca yerel cihazlarda çalışmasını",
+      "Kullanıcıların sabit bir ücret ödemesini",
+      "Kullanıcıların yalnızca kullandıkları kaynaklar için ödeme yapmasını",
+      "Verilerin yalnızca fiziksel sunucularda saklanmasını"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:7",
+    "question": "#6. Sanallaştırma teknolojisinde kullanılan “hipervizör” neyi ifade eder?",
+    "options": [
+      "Verilerin yalnızca yerel cihazlarda saklanmasını sağlayan bir sistem",
+      "Sanal makineleri yöneten yazılım katmanı",
+      "Fiziksel sunucuların performansını düşüren bir yazılım",
+      "Verilerin manuel olarak işlenmesini sağlayan bir araç",
+      "Bulut hizmetlerinin yalnızca manuel olarak güncellenmesini sağlayan bir araç"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:8",
+    "question": "#7. Sanallaştırma teknolojisinde kullanılan “sanal makine” neyi ifade eder?",
+    "options": [
+      "Verilerin yalnızca fiziksel sunucularda saklanmasını sağlayan bir yazılım",
+      "Bulut hizmetlerinin yalnızca yerel cihazlarda çalışlayan bir sistem",
+      "Verilerin yalnızca manuel olarak işlenmesini sağlayan bir araç",
+      "Bulut hizmetlerinin performansını düşüren bir yazılım",
+      "Fiziksel bir sunucunun yazılım tabanlı bir kopyası"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx:9",
+    "question": "#8. Yük dengeleme (load balancing) neyi ifade eder?",
+    "options": [
+      "Bulut hizmetlerinin performansını düşürmesi",
+      "Bulut hizmetlerinin yalnızca yerel cihazlarda çalışmasını sağlaması",
+      "İş yükünün birden fazla sunucuya dengeli bir şekilde dağıtılması",
+      "Verilerin yalnızca manuel olarak işlenmesini sağlaması",
+      "Verilerin yalnızca fiziksel sunucularda saklanmasını sağlaması"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM/Sistem Yönetimi ve Bulut Bilişim 2025-2026 Vize Soruları.xlsx"
+  }
+]

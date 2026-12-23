@@ -1,0 +1,782 @@
+[
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:10",
+    "question": "#9. Laravel’de JSON formatında yanıt döndürmek için kontrolcüde aşağıdaki yapılardan hangisi kullanılır?",
+    "options": [
+      "echo json_encode($data);",
+      "$data->asJson();",
+      "return response()->json($data);",
+      "json_encode($data);",
+      "return $data->toJson();"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:11",
+    "question": "#10. HTTP Client ile JSON formatında yanıt almak için aşağıdaki metotlardan hangisi kullanılır?",
+    "options": [
+      "parseJson()",
+      "toJson()",
+      "asJson()",
+      "json()",
+      "getJson()"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:12",
+    "question": "#11. MVC’de Model katmanının amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Sistemin bileşenlerinin fonksiyonel hale getirildiği katmandır.",
+      "Projenin yetkilendirmesini sağlayan katmandır.",
+      "Projenin veri tabanıyla bağlantı kuran katmanıdır ve tablolarla ilişkilendirilir.",
+      "Sadece veri doğrulaması yapan katmandır.",
+      "Sistemin kullanıcıyla etkileşiminin sağlandığı katmandır."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:13",
+    "question": "#12. IP adreslerinden alan adlarına erişim sağlayan sistem aşağıdakilerden hangisidir?",
+    "options": [
+      "DNS (Domain Name System)",
+      "HTTP (Hypertext Transfer Protocol)",
+      "FTP (File Transfer Protocol)",
+      "SMTP (Simple Mail Transfer Protocol)",
+      "HTML (Hypertext Markup Language)"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:14",
+    "question": "#13. Laravel kütüphanesinin üçüncü temel katmanı olan Tasarım katmanının temel görevi aşağıdakilerden hangisidir?",
+    "options": [
+      "Sunucu güvenliğinin sağlanması",
+      "Kullanıcı kimlik doğrulama işlemlerinin yapılması",
+      "Veri tabanı işlemlerinin yönetilmesi",
+      "İstek yönlendirme ve yönetiminin sağlanması",
+      "İstemciye gönderilecek arayüz dosyalarının dinamik olarak güncellenmesi ve iletilmesi"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:15",
+    "question": "#14. HTTP protokolünde en sık kullanılan iki istek metodu aşağıdaki hangisidir?",
+    "options": [
+      "PUSH ve PULL",
+      "INPUT ve OUTPUT",
+      "FETCH ve SEND",
+      "GET ve POST",
+      "READ ve WRITE"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:16",
+    "question": "#15. PHP’de ilişkisel bir dizinin elemanına erişilme biçimi aşağıdakilerden hangisidir?",
+    "options": [
+      "$dizi(anahtar)",
+      "$dizi.anahtar",
+      "$dizi[“anahtar”]",
+      "$dizi->anahtar",
+      "dizi.get(\"anahtar\")"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:17",
+    "question": "#16. Blade’de bir değişkenin değerini güvenli bir şekilde yazdırmak için hangi sözdizimi kullanılır?",
+    "options": [
+      "{!! $degisken !!}",
+      "<% $degisken %>",
+      "{{ $degisken }}",
+      "($degisken)",
+      "{% $degisken %}"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:18",
+    "question": "#17. Laravel Breeze kurulumu sonrasında aşağıdaki hangi URL’ler otomatik olarak oluşturulur?",
+    "options": [
+      "/enter ve /exit",
+      "/auth ve /logout",
+      "/signin ve /signup",
+      "/connect ve /disconnect",
+      "/login ve /register"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:19",
+    "question": "#18. DDOS saldırılarına karşı aşağıdaki Laravel özelliklerinden hangisi kullanılabilir?",
+    "options": [
+      "Authentication",
+      "Validation",
+      "Middleware",
+      "Encryption",
+      "Rate Limiting"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:2",
+    "question": "#1. Laravel’de Middleware handle() fonksiyonunda $next($request) ifadesi aşağıdakilerden hangisine yerleştirilirse, Middleware kontrolcü fonksiyonundan sonra çalışır?",
+    "options": [
+      "handle() fonksiyonu yerine after() fonksiyonu kullanılırsa",
+      "return $next($request) ifadesinden sonra kod bloğu yazılırsa",
+      "return $next($request) ifadesinden önce kod bloğu yazılırsa",
+      "return $next($request) ifadesi kullanılmazsa",
+      "Middleware sınıfının constructor metodunda belirtilirse"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:20",
+    "question": "#19. Laravel’in session ve cookie verilerini yönetirken, güvenlik açısından aşağıdakilerden hangisi daha güvenlidir?",
+    "options": [
+      "Session, çünkü veriler sunucuda saklanır.",
+      "İkisi de aynı güvenlik seviyesindedir.",
+      "Cookie, çünkü veriler şifrelenir.",
+      "Session, çünkü daha uzun süreli saklanır.",
+      "Cookie, çünkü tarayıcıda saklanır"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:21",
+    "question": "#20. Laravel’de süreç yönetimi için kullanılan sınıf aşağıdakilerden hangisidir?",
+    "options": [
+      "Process",
+      "Terminal",
+      "Executor",
+      "Shell",
+      "Command"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:3",
+    "question": "#2. Laravel’de Middleware (Ara Katman) kavramının temel amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Veritabanı sorgularını optimize etmek",
+      "Bir rotaya erişildiğinde kontrolcü fonksiyonu çalıştırılmadan önce veya sonra kod bloğu çalıştırmak",
+      "HTTP yanıtlarını sıkıştırmak",
+      "Yalnızca kullanıcı kimlik doğrulaması yapmak",
+      "Görünüm (view) dosyalarını işlemek"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi Controller sınıfı oluştururken kullanılan –resource parametresinin sağladığı metodlardan biri değildir?",
+    "options": [
+      "index",
+      "store",
+      "destroy",
+      "login",
+      "create"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:5",
+    "question": "#4. Laravel’de veri tabanı tablolarını oluşturmak için kullanılan yapı aşağıdakilerden hangisidir?",
+    "options": [
+      "Migration",
+      "Route",
+      "Middleware",
+      "Factory",
+      "Seeder"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:6",
+    "question": "#5. Önbellekleme (caching) kullanımının temel amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Kullanıcı oturumlarını yönetmek",
+      "Uygulama güvenliğini artırmak",
+      "Veritabanı bağlantı sayısını azaltmak",
+      "Aynı sonucu üretmek için her istekte tekrar kaynak tüketimini önleyerek performansı artırmak",
+      "HTTP isteklerini sıralamak"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:7",
+    "question": "#6. Laravel’de bir kaydı güncellemek için kontrolcüde aşağıdaki hangi iki metot kullanılır?",
+    "options": [
+      "modify ve save",
+      "edit ve update",
+      "change ve persist",
+      "refresh ve commit",
+      "update ve save"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:8",
+    "question": "#7. Laravel’de API sürüm yönetimi için tercih edilen rotalama yaklaşımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Controller sürüm isimlendirmesi yapılır",
+      "Namespace tanımlamaları kullanılır",
+      "Model sürüm tanımlamaları yapılır",
+      "Middleware tanımlamaları kullanılır",
+      "Route ön ekleri kullanılır (prefix)"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx:9",
+    "question": "#8. arasındaki fark aşağıdakilerden hangisidir?",
+    "options": [
+      "HTML yorumları CSS'i etkilerken, Blade yorumları etkilemez",
+      "HTML yorumları kaynak kodunda görünürken, Blade yorumları sunucu tarafinda tamamen kaldırılır",
+      "HTML yorumları tarayıcıda görünürken, Blade yorumları görünmez",
+      "HTML yorumları JavaScript tarafından okunabilirken, Blade yorumları okunamaz",
+      "HTML yorumları sadece geliştiriciler tarafından görülebilirken, Blade yorumları herkes tarafından görülebilir"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:10",
+    "question": "#9. Laravel projesini çalıştırmak için kullanılan komut aşağıdakilerden hangisidir?",
+    "options": [
+      "php start server",
+      "laravel serve",
+      "php -S localhost:8000",
+      "php laravel run",
+      "php artisan serve"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:11",
+    "question": "#10. MVC’de aşırı mühendislik riski ifadesinin tanımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Basit uygulamalarda MVC kullanımının gereksiz karmaşıklığa yol açabileceği durumu",
+      "Mühendislik ekibinin çok büyük olmasından kaynaklanan riski",
+      "Model sınıflarının sayısının kontrolden çıkma riski",
+      "Veritabanı tablolarının karmaşıklaşma riski",
+      "Her zaman aşırı mühendisliğin gerekli olduğu durumu"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:12",
+    "question": "#11. UDP protokolünün TCP’ye göre avantajı aşağıdakilerden hangisidir?",
+    "options": [
+      "Daha iyi şifreleme sunması",
+      "Daha yüksek veri bütünlüğü sağlaması",
+      "Daha hızlı olması",
+      "Daha az kaynak tüketmesi",
+      "Daha güvenli olması"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:13",
+    "question": "#12. Web uygulamalarında URL yapılandırmasının SEO açısından önemi aşağıdakilerden hangisidir?",
+    "options": [
+      "URL'lerin Türkçe karakterler içermesi SEO açısından avantajlıdır",
+      "İyi yapılandırılmış URL'ler, arama motorlarının içeriği anlamasına ve indekslemesine yardımcı olur",
+      "URL uzunluğu ne kadar fazlaysa SEO için o kadar iyidir",
+      "URL'ler mümkün olduğunca karmaşık olmalıdır",
+      "URL yapısı SEO için önemsizdir, içerik daha önemlidir"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:14",
+    "question": "#13. Laravel’de bir modelin hangi sütunlarının toplu atama ile doldurulabileceğini belirten özellik aşağıdakilerden hangisidir?",
+    "options": [
+      "$columns",
+      "$guarded",
+      "$table",
+      "$fillable",
+      "$attributes"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:15",
+    "question": "#14. ORM ifadesinin tanımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Object Rendering Method anlamına gelen bir görüntüleme tekniğidir.",
+      "Operasyonel Risk Yönetimi (Operational Risk Management) anlamına gelen risk analiz yaklaşımıdır.",
+      "Nesne ilişkisel eşleme (object-relational mapping) anlamına gelen, veri tabanı tablosu-sınıf arasında köprü kuran yapıdır.",
+      "Output Resource Management anlamına gelen bellek yönetim tekniğidir.",
+      "Online Request Manager anlamına gelen istek yönetim sistemidir."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:16",
+    "question": "#15. Laravel’de Request sınıfı kullanılma biçimi aşağıdakilerden hangisidir?",
+    "options": [
+      "Rota tanımlaması yapmak için",
+      "Görünüm dosyalarını oluşturmak için",
+      "Veritabanı bağlantısı kurmak için",
+      "İstemciden gelen parametreleri kontrol etmek için",
+      "Kontrolcü sınıfları yaratmak için"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:17",
+    "question": "#16. Laravel framework’ünde kullanılan ORM teknolojisinin adı aşağıdakilerden hangisidir?",
+    "options": [
+      "Active Record",
+      "Eloquent",
+      "Hibernate",
+      "Entity Framework",
+      "Doctrine"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:18",
+    "question": "#17. Laravel’de model ve migration dosyasını aynı anda oluşturmak için aşağıdaki komutlardan hangisi kullanılır?",
+    "options": [
+      "php artisan make:model ModelAdı --table",
+      "php artisan make:model ModelAdı --migration",
+      "php artisan make:model ModelAdı --create",
+      "php artisan make:model ModelAdı --structure",
+      "php artisan make:model ModelAdı --database"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:19",
+    "question": "#18. Laravel ifadesinin tanımı aşağıdakilerden hangisidir?",
+    "options": [
+      "CSS ön işlemcisi",
+      "JavaScript tabanlı bir frontend kütüphanesi",
+      "PHP ile yazılmış, web uygulamaları geliştirmek için kullanılan bir framework",
+      "Sunucu işletim sistemi",
+      "Veritabanı yönetim sistemi"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:2",
+    "question": "#1. PHP’nin açık kaynak kodlu olmasının sağladığı avantajlardan birisi aşağıdakilerden hangisidir?",
+    "options": [
+      "Sadece belirli şirketler tarafından geliştirilebilmesi",
+      "Daha güvenli, daha güncel ve sürekli yenilenen bir yapıya sahip olması",
+      "Ücretli lisans gerektirmemesi ancak kaynak kodunun kapalı olması",
+      "Değiştirilemeyen ve sabit bir yapıya sahip olması",
+      "Yalnızca belirli sistemlerde çalışabilmesi"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:20",
+    "question": "#19. Web 2.0’ın Web 1.0’dan en önemli farkı aşağıdakilerden hangisidir?",
+    "options": [
+      "Daha az kodlama gerektirmesi",
+      "Daha güvenli olması",
+      "Daha hızlı olması",
+      "Kullanıcıların içerik ekleyebilmesi ve etkileşime geçebilmesi",
+      "Daha az sunucu kaynağı kullanması"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:21",
+    "question": "#20. Eloquent ORM’in en önemli avantajı aşağıdakilerden hangisidir?",
+    "options": [
+      "Sunucu performansını artırmak",
+      "Veri tabanını otomatik yedeklemek",
+      "Uygulamayı çeşitli tarayıcılara uyumlu hale getirmek",
+      "Arayüz tasarımını iyileştirmek",
+      "SQL yerine PHP sözdizimini kullanarak veri tabanı işlemlerini yapabilmek"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:3",
+    "question": "#2. URI ve URL arasındaki temel fark aşağıdakilerden hangisidir?",
+    "options": [
+      "URL bir URI türüdür ve bir kaynağın nasıl erişilebileceğini belirtir",
+      "URI statik kaynakları, URL dinamik kaynakları tanımlar",
+      "URI güvenli bağlantıları, URL güvensiz bağlantıları tanımlar",
+      "URI yalnızca web sayfalarını tanımlarken, URL tüm internet kaynaklarını tanımlar",
+      "URL sadece HTTP protokolünü kullanırken, URI tüm protokolleri kullanabilir"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:4",
+    "question": "#3. MVC tasarım deseninin temel amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Sadece veri tabanı işlemlerini kolaylaştırmak",
+      "Yazılım geliştirme maliyetlerini düşürmek",
+      "Donanım gereksinimlerini azaltmak",
+      "Yazılım geliştirme sürecinde kodun daha modüler, esnek ve yönetilebilir olmasını sağlamak",
+      "Kullanıcı arayüzlerini daha görsel hale getirmek"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:5",
+    "question": "#4. Aşağıdaki seçeneklerin hangisinde PHP’de doğru şekilde değişken tanımlaması yapılmıştır?",
+    "options": [
+      "$isim = \"Emre\";",
+      "const isim = \"Emre\";",
+      "var isim = \"Emre\";",
+      "dim isim as String",
+      "let isim = \"Emre\";"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:6",
+    "question": "#5. TCP/IP mimarisinde veri iletim güvenliğinden sorumlu katman aşağıdakilerden hangisidir?",
+    "options": [
+      "Uygulama Katmanı (Application Layer)",
+      "Sunum Katmanı (Presentation Layer)",
+      "İnternet Katmanı (Internet Layer)",
+      "Ağ Erişim Katmanı (Network Access Layer)",
+      "Taşıma Katmanı (Transport Layer)"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:7",
+    "question": "#6. MVC yapısında iş akışı gerçekleştirme yöntemi aşağıdakilerden hangisidir?",
+    "options": [
+      "Kullanıcı talebini Controller karşılar, gerekirse Model'den veri alır, View ile kullanıcıya sunar.",
+      "Kullanıcı talebi doğrudan API katmanı tarafından işlenir.",
+      "Kullanıcı talebini doğrudan Model karşılar, Controller'a iletir, Controller View'i kullanarak sonucu döndürür.",
+      "Kullanıcı talebini servis katmanı karşılar, tüm işlemi kendisi gerçekleştirir.",
+      "Kullanıcı talebini doğrudan View karşılar, Model'e iletir, Model sonucu Controller aracılığıyla döndürür."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:8",
+    "question": "#7. Web 3.0’ın en önemli felsefesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Daha hızlı web sayfaları sunmak",
+      "Daha güvenli web sayfaları sunmak",
+      "Daha az kaynak tüketimi",
+      "Daha çok kullanıcıya hizmet verebilmek",
+      "Kullanıcıların kendi verisine sahip olması ve merkezi otoritelerden bağımsızlık"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx:9",
+    "question": "#8. Modern web geliştirmede “rotalama” kavramı tanımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Arama motorunda üst sıralara çıkma",
+      "URL kısaltma",
+      "URL'leri uygulama içindeki belirli işlevlere yönlendirme",
+      "Web sayfaları arasında geçiş yapma",
+      "Sunucuyu yapılandırma"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:10",
+    "question": "#9. Aşağıdakilerden hangisi MVC’nin avantajlarından biri değildir?",
+    "options": [
+      "Yeniden kullanılabilirlik",
+      "Veri tabanı şemalarını otomatik olarak oluşturma",
+      "Kolay bakım ve geliştirme",
+      "Paralel geliştirme",
+      "Modülerlik ve ayrışma"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:11",
+    "question": "#10. SSL sertifikası aşağıdaki protokollerden hangisi ile ilişkilidir?",
+    "options": [
+      "HTTPS",
+      "HTTP",
+      "SMTP",
+      "FTP",
+      "SSH"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:12",
+    "question": "#11. Blade Template kavramı tanımı aşağıdakilerden hangisidir?",
+    "options": [
+      "MVC yapısında kullanılan bir grafik işleme motorudur.",
+      "Sadece mobil uygulamalarda kullanılan bir arayüz geliştirme aracıdır.",
+      "Laravel'de kullanılan bir veritabanı yönetim sistemidir.",
+      "Yapay zeka destekli kod tamamlama sistemidir.",
+      "HTML dosyası içerisinde dinamik olması gereken koşulları kontrolcü tarafından değiştirilebilir hale getiren bir yaklaşımdır."
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:13",
+    "question": "#12. Laravel’de bir migration dosyasının “up” metodu kullanım amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Veri tabanı bağlantısını yapılandırır",
+      "Veri eklemek için gerekli işlemleri tanımlar",
+      "Tabloyu oluşturmak veya değiştirmek için gerekli işlemleri tanımlar",
+      "Migration'ı geri almak için gerekli işlemleri tanımlar",
+      "Tabloyu silmek için gerekli işlemleri tanımlar"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:14",
+    "question": "#13. Web sayfası geliştirirken kullanılan “localhost” ifadesi ile aşağıdakilerden hangisi belirtilir?",
+    "options": [
+      "Bir uzak sunucuya bağlantı için kullanılan IP adresi",
+      "Google'ın localhost sunucusuna bağlantı",
+      "Bilgisayarın yerel sunucusuna ulaşmak için kullanılan genel bir alan adı",
+      "Sadece Windows işletim sistemlerinde çalışan bir sunucu",
+      "İnternet üzerinde bulunan herhangi bir web sitesi"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:15",
+    "question": "#14. Laravel’de bir migration dosyasında tam sayı türünde bir sütun eklemek için hangi metod kullanılır?",
+    "options": [
+      "digit()",
+      "integer()",
+      "number()",
+      "numeric()",
+      "int()"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:16",
+    "question": "#15. WWW’nin açılımı aşağıdakilerden hangisidir?",
+    "options": [
+      "Web World Wide",
+      "World Web Window",
+      "Wide World Web",
+      "Windows World Web",
+      "World Wide Web"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:17",
+    "question": "#16. PHP’de switch-case yapısı ne için kullanılır?",
+    "options": [
+      "Bir değişkenin değerine göre farklı komutları çalıştırmak için",
+      "Dizilerin elemanlarını sıralamak için",
+      "Döngülerde her bir elemanı kontrol etmek için",
+      "Veri tabanı bağlantısını kurmak için",
+      "Fonksiyonların parametre değerlerini kontrol etmek için"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:18",
+    "question": "#17. MVC yapısındaki bir projede Model katmanı hakkında aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Her bir model genellikle bir veri tabanı tablosuyla ilişkilendirilir",
+      "ORM teknolojisi ile çeşitli sorgular SQL komutu yazmadan çalıştırılabilir",
+      "Model, projenin veri tabanıyla bağlantı kuran katmanıdır",
+      "Model katmanı sadece kullanıcı giriş işlemlerini gerçekleştirir",
+      "Modeller, varlık ilişki diyagramı ile tanımlanan bağlantıları içerir"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:19",
+    "question": "#18. PHP’de iki diziyi birleştirmek için hangi fonksiyon kullanılır?",
+    "options": [
+      "array_merge()",
+      "concat()",
+      "merge()",
+      "join()",
+      "combine()"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:2",
+    "question": "#1. PHP’nin geliştirilme amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Veritabanı yönetmek",
+      "Oyun geliştirmek",
+      "Mobil uygulamalar oluşturmak",
+      "Masaüstü uygulamaları geliştirmek",
+      "Dinamik web uygulamaları gerçekleştirebilmek"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:20",
+    "question": "#19. Servis Odaklı Mimari (SOA) nedir?",
+    "options": [
+      "Tek bir proje içerisinde tüm bileşenlerin hazırlandığı bir sistem",
+      "Yalnızca masaüstü uygulamalar için kullanılan bir mimari",
+      "Yalnızca oyun geliştirmek için kullanılan bir mimari",
+      "Bağımsız geliştirilen alt sistemlerden (servislerden) oluşan bir yazılım mimarisi",
+      "Yalnızca mobil uygulamalar için kullanılan bir mimari"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisi MVC’nin öğrenme eğrisi dezavantajıyla ilgili doğru bir ifadedir?",
+    "options": [
+      "MVC yapısını sadece deneyimli geliştiriciler öğrenebilir",
+      "MVC yapısı doğası gereği öğrenilemez",
+      "MVC yapısını öğrenmek için çok uzun yıllar gerekir",
+      "MVC konseptini anlamak ve etkili bir şekilde uygulamak için belirli bir öğrenme süresi gerekebilir, özellikle yeni başlayan geliştiriciler için zorlayıcı olabilir",
+      "MVC yapısını öğrenmek için formal bir eğitim şarttır"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:3",
+    "question": "#2. Laravel’de bir modele ait tüm kayıtları almak için hangi metod kullanılır?",
+    "options": [
+      "select()",
+      "get()",
+      "all()",
+      "retrieve()",
+      "fetch()"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:4",
+    "question": "#3. TCP/IP mimarisinde kaç katman bulunmaktadır?",
+    "options": [
+      "5",
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:5",
+    "question": "#4. “Bir yazarın birden fazla kitabı olabilir” ilişkisini Laravel’de tanımlamak için yazarın model sınıfında aşağıdaki ilişki metotlarından hangisini kullanmalıyız?",
+    "options": [
+      "hasManyThrough",
+      "hasMany",
+      "hasOne",
+      "belongsToMany",
+      "belongsTo"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:6",
+    "question": "#5. Laravel’de bir GET rotasını tanımlamak için hangi kod yapısı kullanılır?",
+    "options": [
+      "Route::get('/', function () { return view('welcome'); });",
+      "Route->get('/', function () { return view('welcome'); });",
+      "Route('get', '/', function () { return view('welcome'); });",
+      "get::Route('/', function () { return view('welcome'); });",
+      "Route.get('/', function () { return view('welcome'); })"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:7",
+    "question": "#6. PHP’de indeksli dizi tanımlanma biçimi aşağıdakilerden hangisidir?",
+    "options": [
+      "create array $dizi = [“a”, “b”, “c”]",
+      "$dizi = [“a”, “b”, “c”]",
+      "$dizi(0) = \"a\"; $dizi(1) = \"b\"; $dizi(2) = \"c\";",
+      "$dizi -> push(\"a\", \"b\", \"c\")",
+      "$dizi = {\"a\", \"b\", \"c\"}"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:8",
+    "question": "#7. Laravel’de rotalara isim vermenin amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Rotaları güvenli hale getirmek için",
+      "Rotaları gizlemek için",
+      "Rotaları daha sonra kolayca çağırabilmek için",
+      "Rotaların çalışma hızını artırmak için",
+      "Rotaları önbelleğe alabilmek için"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx:9",
+    "question": "#8. Web adresinin tipik yapısındaki bileşenler hangi sırayla yer alır?",
+    "options": [
+      "hostname://port:protocol/path/filename",
+      "filename://hostname:port/protocol/path",
+      "protocol://port:hostname/filename/path",
+      "hostname://protocol:port/path/filename",
+      "protocol://hostname:port/path/filename"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA/Sunucu Tabanlı Programlama 2025-2026 Vize Soruları.xlsx"
+  }
+]

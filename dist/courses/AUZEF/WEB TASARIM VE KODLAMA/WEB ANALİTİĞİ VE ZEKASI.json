@@ -1,0 +1,1029 @@
+[
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:10",
+    "question": "#9. Bir sınıflandırma modelinde “Doğruluk” (accuracy) değeri aşağıdaki seçeneklerin hangisinde doğru biçimde açıklanmıştır?",
+    "options": [
+      "Pozitif olarak tahmin edilen örneklerin ne kadarının gerçekten pozitif olduğunu gösterir.",
+      "Sadece negatif sınıfın doğru tahmin edilme oranını ifade eder.",
+      "Doğru sınıflandırılan örneklerin (TP+TN), tüm tahminlere oranıdır (TP+FP+FN+TN).",
+      "Yanlış sınıflandırılan örneklerin (FP+FN) tüm tahminlere oranıdır (TP+FP+FN+TN).",
+      "Tüm pozitif ve negatif örneklerin toplamını verir."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:11",
+    "question": "#10. ggplot(veri, aes(x = CihazTuru)) + geom_bar(fill = “yellow”) Yukarıdaki R kod bloğu çalıştırıldığında aşağıdaki grafik türlerinden hangisi elde edilir?",
+    "options": [
+      "Çizgi grafiği",
+      "Çubuk grafiği",
+      "Saçılım grafiği",
+      "Kutu grafiği",
+      "Histogram"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:12",
+    "question": "#11. tahminler <- knn(train = X_egitim, test = X_test, cl = y_egitim, k = 3) Yukarıda k-En Yakın Komşu algoritması kullanılarak yapılan bir sınıflandırma adımı görülmektedir. knn() fonksiyonundaki parametrelerden hangisi eğitim veri setindeki hedef niteliği ifade eder?",
+    "options": [
+      "cl",
+      "tahminler",
+      "k",
+      "train",
+      "test"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:13",
+    "question": "#12. Yukarıdaki kod bloğunda sınıflandırma performans metriklerinin pozitif sınıf olarak “sadık” kategorisini seçmesi için … ile verilen boşluğa aşağıdaki seçeneklerden hangisi getirilmelidir?",
+    "options": [
+      "positive == \"sadık\"",
+      "positive = \"sadık\"",
+      "kayıp = \"negative\"",
+      "negative = \"kayıp\"",
+      "sadık = \"positive\""
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:14",
+    "question": "#13. Aşağıdaki seçeneklerde verilen R fonksiyonlarından hangisi, k-ortalamalar algoritmasının oluşturduğu kümeleri görselleştirmek için kullanılır?",
+    "options": [
+      "summary(kmeans_model)",
+      "fviz_cluster(kmeans_model, data = veri)",
+      "plot(kmeans_model)",
+      "hist(kmeans_model)",
+      "cor(kmeans_model)"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:15",
+    "question": "#14. Farklı küme sayılarına göre yapılan kümeleme analizleri sonucu elde edilen Silhouette indeksi değerleri aşağıdaki seçeneklerde yer almaktadır. Buna göre aşağıdaki hangi seçenekte verilen kümeleme performansı diğerlerine göre en iyisidir?",
+    "options": [
+      "0.28",
+      "0.8",
+      "0.35",
+      "0.50",
+      "0.85"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:16",
+    "question": "#15. caret::dummyVars(” ~ Device”, data = veri) Bir araştırmacı R’da yukarıdaki kod satırında verildiği gibi caret paketinden dummyVars() fonksiyonunu çağırmışsa, aşağıdaki seçeneklerde verilenlerden hangisini gerçekleştirecek demektir?",
+    "options": [
+      "aykırı değer tespiti",
+      "veri tamamlama",
+      "veri ayrıklaştırma",
+      "yapay kodlama",
+      "tekrar eden verilerin tespiti"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:17",
+    "question": "#16. Aşağıdaki R kodlarından hangisi, k-ortalamalar algoritması ile bir kümeleme modeli oluşturur?",
+    "options": [
+      "summary(mean(veri$Revenue))",
+      "kmeans(veri, centers = 5, nstart = 25)",
+      "tree(revenue ~ x, data=veri)",
+      "lm(revenue ~ pageviews, data = veri)",
+      "hclust(mean(veri))"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:18",
+    "question": "#17. Bir ziyaretçinin bir web sitesine girdikten sonra başka hiçbir sayfayı ziyaret etmeden çıkması durumunda aşağıda verilen hangi metrik artar?",
+    "options": [
+      "Ortalama oturum süresi",
+      "Sayfa derinliği",
+      "Tıklama oranı",
+      "Hemen çıkma oranı",
+      "Dönüşüm oranı"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:19",
+    "question": "#18. Yukarıda verilen ekran görüntüsüne göre web trafiği analizinde kullanılacak veri seti için aşağıda verilen ifadelerden hangisi doğrudur?",
+    "options": [
+      "Veri setinde toplamda 200 adet etiket, 15 adet gözlem bulunur.",
+      "Veri setinde toplamda 200 adet nitelik, 15 adet gözlem bulunur.",
+      "Veri setinde toplamda 200 adet örnek, 15 adet etiket bulunur.",
+      "Veri setinde toplamda 200 adet sütun, 15 adet satır bulunur.",
+      "Veri setinde toplamda 200 adet gözlem, 15 adet nitelik bulunur."
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:2",
+    "question": "#1. Yukarıdaki R kodu ile bir işlem veri seti (transactions) üzerinde apriori algoritması çalıştırılmaktadır. apriori() fonksiyonundaki aşağıdaki parametrelerden hangisi, bir kuralın taşıması gereken en düşük güven değerini belirlemektedir?",
+    "options": [
+      "supp",
+      "trans",
+      "conf",
+      "minlen",
+      "parameter"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:20",
+    "question": "#19. Yukarıdaki R kod satırı ile oluşturulacak grafik aşağıdakilerden hangisidir?",
+    "options": [
+      "Kutu grafiği",
+      "Çizgi grafiği",
+      "Yoğunluk grafiği",
+      "Çubuk grafiği",
+      "Histogram"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:21",
+    "question": "#20. Yukarıda verilen kullanıcı tanımlı R fonksiyonunun görevi aşağıdaki seçeneklerin hangisinde doğru şekilde ifade edilmiştir?",
+    "options": [
+      "Verilen iki sayıyı çarpar ve sonucu döndürür.",
+      "Verilen iki metinsel ifadeyi yan yana yazdırır.",
+      "Verilen ilk sayının ikinci sayıya bölümünden kalanı bulur.",
+      "Verilen ilk sayının, ikinci sayı kadar kuvvetini alır ve sonucu döndürür.",
+      "Mantıksal (logical) iki değeri tersine çevirir."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:3",
+    "question": "#2. A -> B şeklinde tanımlanan bir kural için güven değeri aşağıda verilen hangi olasılığı ifade eder?",
+    "options": [
+      "P(A) x P(B)",
+      "P(A|B)",
+      "P(A ∪ B)",
+      "1 - P(A ∩ B)",
+      "P(B|A)"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi R’da veri görselleştirme için kullanılan kütüphanelerden biri değildir?",
+    "options": [
+      "shiny",
+      "ggplot2",
+      "lattice",
+      "dplyr",
+      "plotly"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:5",
+    "question": "#4. veriSeti adlı bir data frame’de (veri çerçevesinde) eksik değerlerin sütun bazında sayısını hesaplamak için aşağıda verilen R kodlarından hangisi kullanılır?",
+    "options": [
+      "na_summary(veriseti)",
+      "missing_values(veriseti)",
+      "count_na(veriseti)",
+      "sum(is.na(veriseti))",
+      "colSums(is.na(veriseti))"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:6",
+    "question": "#5. Aşağıdaki seçeneklerden hangisi web analitiği kapsamında veri toplamak için kullanılan veri kaynaklarından biri değildir?",
+    "options": [
+      "BIOS ayar dosyaları",
+      "Çerezler",
+      "Sunucu logları",
+      "JavaScript sayfa etiketleri",
+      "Clickstream verisi"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:7",
+    "question": "#6. a <- 10L b <- 2.50 c <- a + b class(c) Yukarıdaki R kodu çalıştırıldığında c değişkeninin veri tipi (class) aşağıdaki seçeneklerin hangisinde verilmiştir?",
+    "options": [
+      "integer",
+      "factor",
+      "numeric",
+      "character",
+      "logical"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:8",
+    "question": "#7. alt_kurallar <- kurallar[quality(kurallar )$confidence > 0.70] Yukarıdaki R kod bloğu, apriori algoritması ile oluşturulan kuralların içinden güven değeri yüzde 70’den büyük olanları filtrelemektedir. Aşağıdaki hangi fonksiyon bu filtreleme sonucunda elde edilen kural alt kümesinin ekrana yazdırılmasını sağlar?",
+    "options": [
+      "plot(alt_kurallar)",
+      "summary(alt_kurallar)",
+      "subset(alt_kurallar)",
+      "inspect(alt_kurallar)",
+      "merge(alt_kurallar)"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx:9",
+    "question": "#8. Web zekâsı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Yapay zekâ ve makine öğrenmesi tekniklerini içerir.",
+      "Webden gizli örüntü ve şablonları belirlemek için veri bilimi yöntemlerinden yararlanır.",
+      "Yalnızca sosyal medya ile ilgili veri analizine odaklanır.",
+      "Web tabanlı hizmetlerin optimizasyonunda kullanılır.",
+      "Web üzerindeki verilerden önemli bilgileri çıkarmayı amaçlar."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:10",
+    "question": "#9. Web analitiğinde … bir web sitesinin performansını nicel olarak ifade eden ölçümler sunar. Yukarıdaki tanımda … ile verilen boşluğa aşağıdaki kavramlardan hangisi getirilmelidir?",
+    "options": [
+      "boyutlar",
+      "cihaz türleri",
+      "coğrafi konumlar",
+      "trafik kaynakları",
+      "metrikler"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:11",
+    "question": "#10. Aşağıdaki işlemlerden hangisi yapay kodlama (dummy coding) yöntemi ile gerçekleştirilir?",
+    "options": [
+      "Nümerik nitelikleri kategorilere ayırmak.",
+      "Veri setindeki eksik değerleri doldurmak.",
+      "Tekrar eden gözlemleri farklılaştırmak.",
+      "Kategorik bir değişkeni sayısal formatta temsil etmek.",
+      "Nümerik değerleri belirli sayısal aralıklara indirmek, normalize etmek."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:12",
+    "question": "#11. Aşağıda verilenlerden hangisi web analitiği süreci adımlarından biri değildir?",
+    "options": [
+      "Veritabanını sıralama",
+      "Veri önişleme",
+      "Soru sorma",
+      "Veri analizi",
+      "Veri toplama"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:13",
+    "question": "#12. Aşağıdakilerden hangisi Çapraz Endüstri Standard Süreç Modeli’ndeki (CRISP-DM) modelin uygulamaya geçirilmesi (deployment) aşamasının temel amacını en iyi şekilde açıklar?",
+    "options": [
+      "Modelin eğitim (train) ve test olarak ikiye ayrılması.",
+      "Veri setindeki niteliklerin sayılarının azaltılması.",
+      "Veri setindeki eksik değerlere sahip olan örneklerin veri setinden çıkartılması.",
+      "Kurulan modelin, iş süreçlerinde gerçek verilerle kullanılmaya başlanması.",
+      "Model parametrelerinin optimize edilmesi."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:14",
+    "question": "#13. Bir web sunucusunun kullanıcıların web sitesi etkileşimlerine ait ham verileri otomatik olarak kaydettiği dosyalara verilen ad aşağıdakilerden hangisidir?",
+    "options": [
+      "Form verileri",
+      "Çerezler (cookies)",
+      "Proxy verisi",
+      "Sosyal medya verileri",
+      "Sunucu logları (server logs)"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangisi R dili hakkında doğrudur?",
+    "options": [
+      "Platform bağımsızdır, çeşitli işletim sistemlerinde çalışabilir.",
+      "Ticari ve bireysel kullanım için mutlaka ücret ödenmelidir.",
+      "Veri madenciliği, yapay zekâ ve makine öğrenmesi gibi alanlarda kullanılamaz.",
+      "Kapalı kaynak kodludur, topluluk katkısına kapalıdır.",
+      "Yalnızca RStudio geliştirme ortamında çalışabilir."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:16",
+    "question": "#15. aggregate(Revenue ~ UserType, data = veri , FUN = mean) Yukarıda verilen R kodu ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Revenue sütunu esas alınarak veri seti gruplar ve her gruba ait UserType sütununun ortalama değeri hesaplanır.",
+      "Revenue sütunu esas alınarak veri seti gruplar ve her gruba ait UserType sütununun aranca değeri hesaplanır.",
+      "UserType sütunu esas alınarak veri seti gruplar ve her gruba ait Revenue sütununun en yüksek değeri hesaplanır.",
+      "UserType sütunu esas alınarak veri seti gruplar ve her gruba ait Revenue sütununun ortanca değeri hesaplanır.",
+      "UserType sütunu esas alınarak veri seti gruplar ve her gruba ait Revenue sütununun ortalama değeri hesaplanır."
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:17",
+    "question": "#16. Yukarıdaki R kod bloğunda satın alma (purchase) ve sepete ekleme (add_to_cart) olaylarını çekmek için … ile verilen boşluğa aşağıdaki ifadelerden hangisi getirilmelidir?",
+    "options": [
+      "\"eventName=='purchase' AND eventName=='add_to_cart'\"",
+      "\"eventName=='purchase' * eventName=='add_to_cart'\"",
+      "\"eventName=='purchase' != eventName=='add_to_cart'\"",
+      "\"eventName=='purchase' OR eventName=='add_to_cart'\"",
+      "\"eventName=='purchase' == eventName=='add_to_cart'\""
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:18",
+    "question": "#17. Bir web-analitiği veri setinde sayfa görüntüleme sayısı, ortalama oturum süresi ve hemen çıkma oranı gibi değişkenler hangi veri tipindedir?",
+    "options": [
+      "Mantıksal",
+      "Metinsel",
+      "Sayısal (Nümerik)",
+      "Kategorik",
+      "Faktör"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:19",
+    "question": "#18. Web zekâsının temel amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Veritabanı yönetimini kolaylaştırmak",
+      "Sadece sosyal medya verilerini incelem",
+      "Geleneksel medya kullanımını artırmak",
+      "Web üzerinden değerli bilgileri ortaya çıkarmak ve analiz etmek",
+      "Sadece büyük veriyi değerlendirmek"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:2",
+    "question": "#1. veri <- _______(\"sinav.csv\") Yukarıdaki R kodu kullanılarak geçerli çalışma dizininde bulunan sinav.csv dosyası okunup bir Data Frame’e (veri çerçevesine) atamaya çalışılmaktadır. Aşağıdaki hangi fonksiyon bu veri okuma işlemini gerçekleştirir?",
+    "options": [
+      "write.csv()",
+      "read.csv()",
+      "load()",
+      "read.table2()",
+      "source()"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:20",
+    "question": "#19. veri <- veri[!duplicated(veri), ] Yukarıdaki R kodunun işlevi aşağıdakilerden hangisinde doğru biçimde verilmiştir?",
+    "options": [
+      "Veri setinden tekrarlayan satırları çıkarıp, veri setindeki benzersiz satırları almak.",
+      "Veri setindeki yalnızca tekrarlayan (duplicated) satırları almak.",
+      "Veri setini kalıcı olarak silmek.",
+      "Veri setine yeni bir sütun eklemek.",
+      "Veri setindeki tüm eksik değerleri filtrelemek."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:21",
+    "question": "#20. R programlama dilinde veri setindeki eksik değerleri tespit etmek için aşağıdaki fonksiyonlardan hangisi kullanılabilir?",
+    "options": [
+      "duplicated()",
+      "is.na()",
+      "prop.table()",
+      "table()",
+      "unique()"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:3",
+    "question": "#2. R programlama dilinin lisans türü aşağıdakilerden hangisidir?",
+    "options": [
+      "MIT",
+      "BSD",
+      "GPL",
+      "Apache",
+      "Creative Commons"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:4",
+    "question": "#3. R’da bir MS Excel veri dosyasını okumak için aşağıdaki fonksiyonlardan hangisi kullanılabilir?",
+    "options": [
+      "run_excel()",
+      "install_excel()",
+      "read_excel()",
+      "import_excel()",
+      "load_excel()"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:5",
+    "question": "#4. Yukarıdaki R kodu çalıştırıldığında aşağıda verilenlerden hangisi yazdırılır?",
+    "options": [
+      "5",
+      "8",
+      "NA",
+      "3",
+      "x+y"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:6",
+    "question": "#5. Yukarıda verilen R kodu çalıştırıldığında aşağıdaki hangi mesajı yazdırılır?",
+    "options": [
+      "0",
+      "Hiçbir şey yazdırılmaz.",
+      "Sıfır",
+      "Negatif",
+      "Pozitif"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:7",
+    "question": "#6. Bir data frame’de (veri çerçevesinde) saklanan bir veri setinin ilk birkaç satırını görüntülemek için aşağıda verilen R fonksiyonlarından hangisi kullanılır?",
+    "options": [
+      "tail()",
+      "head()",
+      "glimpse()",
+      "first_row()",
+      "summary()"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:8",
+    "question": "#7. Google Analytics üzerinden aşağıdaki metriklerden hangisi, web sitesine gelen ziyaretlerde “sayfa görüntülenme sayısını” ifade eder?",
+    "options": [
+      "averageSessionDuration",
+      "totalUsers",
+      "eventCount",
+      "sessions",
+      "screenPageViews"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx:9",
+    "question": "#8. Web analitiğinde hemen çıkma oranı (bounce rate) aşağıdaki anlamlardan hangisine gelmektedir?",
+    "options": [
+      "Bir sayfayı ziyaret edenlerin, başka hiçbir sayfaya geçmeden siteden ayrılma yüzdesi.",
+      "Ziyaretçinin belirli bir sayfada ortalama kalma süresinin yüzdesi.",
+      "Oturum başına düşen sayfa görüntülenme sayısının artış oranı.",
+      "Yalnızca mobil kullanıcılarda oluşan tıklama hatalarını ölçen oran.",
+      "Ziyaretçilerin siteye giriş saatlerinin yoğunluğu."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2024-2025 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:10",
+    "question": "Aşağıdakilerden hangisi bir sınıflandırma modelinin performansını değerlendirirken veri setinin eğitim ve test veri seti olarak ikiye ayrılması için uygun bir oran değildir?",
+    "options": [
+      "%60 eğitim - %40 test",
+      "%90 eğitim – %10 test",
+      "%15 eğitim – %75 test",
+      "%70 eğitim - %30 test",
+      "%80 eğitim - %20 test"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:11",
+    "question": "Bir web analitiği raporunda ziyaretçilerin siteye geldiği trafik kaynaklarının (Organik arama, sosyal medya, doğrudan giriş ve e-posta gibi) toplam ziyaretler içindeki oranları görselleştirilmek istenmektedir. Bu amaç doğrultusunda aşağıdaki görselleştirme tekniklerinden hangisinin kullanılması en uygun olacaktır?",
+    "options": [
+      "Saçılım Grafiği",
+      "Çizgi Grafiği",
+      "Histogram",
+      "Pasta Grafiği",
+      "Isı Haritası"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:12",
+    "question": "Aşağıdakilerden hangisi birliktelik kuralları madenciliği (association rule mining) hakkında doğru bir ifadedir?",
+    "options": [
+      "Birliktelik kuralları yalnızca alışveriş sepeti analizi için geliştirilmiştir ve başka alanlarda uygulanamaz.",
+      "Birliktelik kuralları madenciliğinin temel amacı, verilerdeki rastgele ilişkileri ortadan kaldırmaktır.",
+      "Birliktelik kuralları yalnızca sınıflandırma problemlerinde kullanılır.",
+      "Birliktelik kuralları, sadece sayısal veri ile çalışır; kategorik veri ile analiz yapmak mümkün değildir.",
+      "Birliktelik kuralları madenciliği, sık öğe kümeleri ve güven eşiğini karşılayan kuralların bulunması olmak üzere iki aşamalı bir süreçtir."
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:13",
+    "question": "Sunucu log dosyasında kullanıcının siteye ulaşma yolunu gösteren parametre aşağıdakilerden hangisidir?",
+    "options": [
+      "Ziyaret yolu (visiting path)",
+      "Kullanıcı aracısı (user agent)",
+      "Geçilen yol (traversed path)",
+      "Son ziyaret edilen sayfa (page last visited)",
+      "İstek türü (request type)"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:14",
+    "question": "Bir kullanıcı oturumunun tipik süresini ölçen web analitiği metriği aşağıdakilerden hangisidir?",
+    "options": [
+      "Yeni ziyaret oranı",
+      "Tekil ziyaretler",
+      "Hemen çıkma oranı",
+      "Dönüşüm oranı",
+      "Ortalama ziyaret süresi"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:15",
+    "question": "Bir web sitesine ait veri setinde kullanıcıların oturum gelirlerinin (OturumGeliri) dağılımını incelemek amacıyla histogram grafiği oluşturulmak istenmektedir. Aşağıdaki R kod bloğunda boş bırakılan yerlere uygun ifadeler getirildiğinde, oturum gelirlerinin dağılımını gösteren histogram grafiği elde edilecektir. Yukarıda verilenlere göre aşağıdaki seçeneklerden hangisi boşluklara sırasıyla getirilmelidir?",
+    "options": [
+      "15-OturumGeliri- Oturum Geliri Histogramı- Oturum Geliri (TL)",
+      "Oturum Geliri Histogramı- OturumGeliri -Oturum Geliri (TL) - 15",
+      "OturumGeliri - Oturum Geliri Histogramı -15- Oturum Geliri (TL)",
+      "OturumGeliri -15- Oturum Geliri Histogramı -Oturum Geliri (TL)",
+      "Oturum Geliri (TL) -Oturum Geliri Histogramı - OturumGeliri - 15"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:16",
+    "question": "Bir e-ticaret sitesinde kullanıcı davranışları analiz edilmiş ve aaşağıdaki gibi bir kural elde edilmiştir: \"SEARCH VISIT → ADD TO CART\" Yukarıda verilen kural aşağıdakilerden hangisi kullanılarak elde edilmiş olabilir?",
+    "options": [
+      "k-ortalamalar algoritması",
+      "Regresyon analizi",
+      "Korelasyon analizi",
+      "Apriori algoritması",
+      "k-en yakın komşu algoritması"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:17",
+    "question": "Bir web analitiği çalışmasında, ziyaretçilerin sayfa görüntüleme sayısı (Pageviews) ile oturum başına elde edilen gelir (Revenue) arasındaki ilişkinin incelenmesi amaçlanmaktadır. Yukarıdaki gibi iki nümerik değişken arasındaki ilişkinin görsel olarak analiz edilebilmesi için aşağıdaki grafik türlerinden hangisi kullanılmalıdır?",
+    "options": [
+      "Saçılım grafiği",
+      "Çubuk grafiği",
+      "Kutu grafiği",
+      "Pasta grafiği",
+      "Histogram"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:18",
+    "question": "Aşağıdaki seçeneklerde verilen durumlardan hangisinde kümeleme analizi tercih edilebilir?",
+    "options": [
+      "Bağımlı ve bağımsız değişkenler arasındaki ilişkiyi incelemek.",
+      "Regresyon analizi yaparak bir bağımlı değişkeni tahmin etmek.",
+      "Veri setindeki örnekleri benzerliklerine göre gruplamak.",
+      "Daışmanlı öğrenme algoritmalarını eğitmek.",
+      "Etiketlenmiş veriler ile sınıflandırma modeli oluşturmak."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:19",
+    "question": "Yukarıdaki R kodunda yer alan cut() fonksiyonunun kullanım amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "\"Düşük\", \"Orta\", \"Yüksek\" ve \"Çok Yüksek\" kategorilerine sahip Pageviews niteliğini nümerik hale getirmek.",
+      "Pageviews niteliğine ait tüm gözlemleri, kategori ayrımı yapılmaksızın bir araya getirmek.",
+      "Pageviews niteliğini \"Düşük\", \"Orta\", \"Yüksek\" ve \"Çok Yüksek\" aralıklarına bölerek kategorik hale getirmek.",
+      "Pageviews niteliğini temel alarak veri setini 0, 1 ve 0.25 oranlarında farklı alt veri çerçevelerine (data frame'lere) bölmek.",
+      "Pageviews niteliği \"Düşük\", \"Orta\", \"Yüksek\" ve \"Çok Yüksek\" kategorilerine ait tüm gözlemleri veri setinden silmek."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:2",
+    "question": "modelim <- kmeans (GAverisi, centers = 5, nstart = 25) Yukarıda verilen R kod satırı aşağıdaki hangi işlemin gerçekleştirilmesi için kullanılır?",
+    "options": [
+      "Veri setindeki örneklerin 25 gruba ayrıldığı bir kümeleme modeli oluşturulması.",
+      "Veri setindeki eksik değerlerin 5 ile tamamlanması.",
+      "Veri setindeki kategorik değişkenlerin nümerik forma dönüştürulerek sınıflandırma modeli kurulması.",
+      "Veri setindeki örneklerin 5 gruba ayrıldığı bir k-ortalamalar kümeleme modelinin oluşturulması.",
+      "Veri setinin ilk 25 satırı içinden rastgele 5 satırın seçilmesi."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:20",
+    "question": "Aşağıdakilerden hangisi apriori algoritmasının temel ilkesidir?",
+    "options": [
+      "Kaldıraç oranı (lift) l'e eşitse kural en güçlü kuraldır.",
+      "A ve B öğeleri her zaman aynı destek değerine sahiptir.",
+      "Çok elemanlı öğe kümeleri öncelikle tek tek kontrol edilir, sonra diğer küme bulunamaz.",
+      "Bir kuralın güveni düşükse destek değeri otomatik olarak yükselir.",
+      "Bir sık öğe kümesinin boş olmayan tüm alt kümeleri de sık olmak zorundadır."
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:21",
+    "question": "Bir web sitesi ziyaretçisinin siteyi ilk ziyaret ettiği sayfa aşağıdaki hangi veri türüne örnektir?",
+    "options": [
+      "Zaman serisi",
+      "Mantıksal",
+      "Karmaşık",
+      "Kategorik",
+      "Nümerik"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:3",
+    "question": "Yukarıda tanımlanan df adlı veri çerçevesinin (data frame) satır sayısını döndüren R kodu aşağıdakilerden hangisidir?",
+    "options": [
+      "cbind(df)",
+      "nrow(df)",
+      "df.nrow()",
+      "ncol(df)",
+      "rbind(df)"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:4",
+    "question": "names (table (web_data$Access Device)) [which .max (table (web_data$Access Device))] Yukarıda \"web_data\" veri setindeki erişim cihazı (AccessDevice) ile ilgili verilen R kod satırının kullanımındaki amaç aşağıdaki seçeneklerin hangisinde doğru şekilde verilmiştir?",
+    "options": [
+      "Hangi erişim cihazı kategorisinin en az kullanıldığını belirlemek.",
+      "Hangi erişim cihazı kategorisinin en fazla kullanıldığını belirlemek.",
+      "Tüm erişim cihazı kategorilerini listelemek.",
+      "Hangi erişim cihaz kategorisinde en az eksik değer olduğunu belirlemek.",
+      "Hangi erişim cihazı kategorisinde en fazla eksik değer olduğunu belirlemek."
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:5",
+    "question": "Yukarıda k-en yakın komşu algoritması ile verilen sınıflandırma modelinin performans değerlendirmesi sonuçlarına göre, modelin doğruluğu nedir?",
+    "options": [
+      "0.96",
+      "0.85",
+      "0.95",
+      "0.30",
+      "0.60"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:6",
+    "question": "Bir web sitesi, ziyaretçilerin davranışlarına göre \"donusum_yapan\" ve \"donusum_yapmayan\" olarak sınıflandıran bir modeli geliştirmiştir. Model performansını değerlendirmek için aşağıdaki R kod bloğu kullanılmaktadır: Analizde performans metriklerinin hesaplanmasında pozitif sınıfın \"donusum_yapan\" olarak belirlenmesi istenmektedir. Buna göre, ... ile gösterilen boşluğa aşağıdakilerden hangisi yazılmalıdır?",
+    "options": [
+      "negative = \"donusum_yapmayan\"",
+      "positive = \"donusum_yapan\"",
+      "\"positive\" = donusum_yapan",
+      "positive == \"donusum_yapan\"",
+      "\"donusum_yapan\" == positive"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:7",
+    "question": "Aşağıda verilen seçeneklerden hangisi kümeleme analizi sonucunda elde edilen bir Silhouette indeksi değeri olamaz?",
+    "options": [
+      "1",
+      "0.20",
+      "0.50",
+      "-0.20",
+      "-1.2"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:8",
+    "question": "Aşağıdaki hangisi \"hemen çıkma oranı\"nın (bounce rate) yüksek olmasının her zaman olumsuz bir durum olmadığını gösteren senaryolardan biridir?",
+    "options": [
+      "Ziyaretçilerin aradığı iletişim bilgisine hızlıca ulaştıktan sonra ek etkileşimde bulunmadan siteden ayrılması.",
+      "Sunucu hataları nedeniyle ziyaretçilerin siteden hemen çıkmak zorunda kalması.",
+      "Sitedeki satın alma formu uzun ve karmaşık olduğundan yarıda bırakılması.",
+      "Ziyaretçilerin ana sayfayı terk etmesi sonucu kullanıcı etkileşiminin düşük seviyede gerçekleşmesi.",
+      "Ziyaretçilerin sitede üç sayfa gezdikten sonra çıkması."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx:9",
+    "question": "Yukarıda verilen R kod bloğu ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "print(toplam) satırı kaldırılırsa, fonksiyon hiçbir değer döndürmez.",
+      "sonuc değişkenine fonksiyonun döndürdüğü değer atanır.",
+      "return(toplam) ifadesi fonksiyonun değer döndürmesini sağlar.",
+      "islem kullanıcı tarafından tanımlanmış bir fonksiyondur.",
+      "Fonksiyon çağrıldığında ekrana 10 değeri yazdırılır."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:10",
+    "question": "#10. Sunucu log dosyasında yer alabilecek parametrelerden hangisi kullanıcının tarayıcısını tanımlar?",
+    "options": [
+      "URL",
+      "İstek Türü (request type)",
+      "Başarı Oranı (success rate)",
+      "Ziyaret Yolu (visiting path)",
+      "Kullanıcı Aracısı (user agent)"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:11",
+    "question": "#11. Yukarıda bir bölümüne yer verilen çıktı “web_data” veri seti için aşağıdaki fonksiyonların hangisi ile elde edilmiş olabilir?",
+    "options": [
+      "names(web_data)",
+      "sum(web_data)",
+      "head(web_data)",
+      "str(web_data)",
+      "dim(web_data)"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:12",
+    "question": "#12. Web analitiğinde kullanılan metrik (metric) ve boyut (dimension) kavramları arasındaki temel fark aşağıdakilerden hangisidir?",
+    "options": [
+      "Metrikler yalnızca sosyal medya için kullanılır; boyutlar yalnızca web siteleri için kullanılır.",
+      "Boyutlar yalnızca yüzde ile ifade edilir; metrikler yalnızca tarih ile ifade edilir.",
+      "Metrikler metinseldir; boyutlar sayısaldır.",
+      "Metrikler yalnızca tekil kullanıcıları; boyutlar yalnızca oturumları temsil eder.",
+      "Metrikler \"Ne kadar?\" sorusuna nicel yanıt verir; boyutlar ölçümleri anlamlı gruplara ayıran niteliklerdir."
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:13",
+    "question": "#13. a <- c(3, TRUE, \"elif\") Yukarıdaki R kodu çalıştırıldığında aşağıdakilerden hangisi gerçekleşir?",
+    "options": [
+      "a içinde yalnızca nümerik (numeric) değerler kalır.",
+      "a içinde yalnızca mantıksal (logical) değerler oluşur.",
+      "a içindeki tüm elemanlar karakter (character) veri tipine dönüşür.",
+      "a bir matrix yapısına dönüşür.",
+      "mode(a) sonucu numeric döner."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:14",
+    "question": "#14. Yukarıda verilen ekran görüntüsüne göre veri setinde kaç adet gözlem kaç adet nitelik vardır?",
+    "options": [
+      "Gözlem sayısı = 100, Nitelik sayısı = 150",
+      "Gözlem sayısı = 15, Nitelik sayısı = 100",
+      "Gözlem sayısı = 1487, Nitelik sayısı = 1262",
+      "Gözlem sayısı = 150, Nitelik sayısı = 100",
+      "Gözlem sayısı = 100, Nitelik sayısı = 15"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:15",
+    "question": "#15. R programlama dilinde caret::preProcess() fonksiyonunda veriyi [0,1] aralığına getirmek için method parametresi nasıl verilmelidir?",
+    "options": [
+      "method = c(\"scale\")",
+      "method = c(\"normalize\")",
+      "method = c(\"range\")",
+      "method = c(\"center\")",
+      "method = c(\"standardize\")"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:16",
+    "question": "#16. kayit <- kayit[… ,] Yukarıdaki kod satırında amaç, kayit veri setindeki tekrarlayan satırları kaldırıp yalnızca benzersiz satırları bırakmaktır. Buna göre üç nokta (…) ile boş bırakılan yere hangisi getirilmelidir?",
+    "options": [
+      "unique(kayit)",
+      "!duplicated(kayit)",
+      "!is.na(kayit)",
+      "duplicated(kayit)",
+      "is.na(kayit)"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:17",
+    "question": "#17. Hemen çıkma oranı (bounce rate) ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Ortalama ziyaret süresini hesaplamak için kullanılan temel metriktir.",
+      "Web sitesine hiç ziyaret yapmamış kullanıcıların oranıdır.",
+      "Bir sayfaya girdikten sonra yapılan toplam çıkışların, toplam görüntülenme sayısına oranıdır.",
+      "Bir web sitesine girip başka sayfaları ziyaret etmeden çıkan kullanıcıların yüzdesidir.",
+      "Sadece satın alma tamamlandıktan sonra hesaplanan bir metriktir."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:18",
+    "question": "#18. Data frame (veri çerçevesi) ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Her sütundaki veri aynı veri tipinde olmalı; farklı sütunlarda farklı veri tipleri bulunabilir.",
+      "Tüm hücrelerinde aynı veri tipi olmak zorundadır.",
+      "Yalnızca sayısal veri içerebilir.",
+      "Sütun erişimi için # işareti kullanılır.",
+      "Üç boyutlu veri yapısıdır."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:19",
+    "question": "#19. vektor <- c(0,1,2,3,4,5) Yukarıda verilen R kod satırına göre vektor[2] ifadesi hangi değeri döndürür?",
+    "options": [
+      "4",
+      "0",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:2",
+    "question": "#2. Bir web analizi çalışmasında kullanıcıların siteye erişim kaynaklarına ait dağılım aşağıdaki gibi elde edilmiştir: •Organik arama (Google vb.): yüzde 41 •Sosyal medya: yüzde 33 •Doğrudan giriş: yüzde 16 •E-posta kampanyaları: yüzde 10 Analiz sonuçları, kullanıcıların büyük çoğunluğunun arama motorları üzerinden siteye ulaştığını göstermektedir. Yukarıdaki bilgilere göre aşağıdaki aksiyonlardan hangisinin yapılması en uygun olur?",
+    "options": [
+      "Arama motoru optimizasyonu (SEO) çalışmalarına öncelik vermek.",
+      "Sosyal medya paylaşımlarını tamamen durdurmak.",
+      "Site içeriklerini azaltarak sayfa sayısını düşürmek.",
+      "E-posta kampanyalarını tamamen kaldırmak.",
+      "Web sitesinin tasarımını yalnızca tablet cihazlara göre değiştirmek"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:20",
+    "question": "#20. Yukarıda verilen R kod bloğu çalıştırıldığında ekrana hangi çıktı yazdırılır?",
+    "options": [
+      "B D",
+      "A B D",
+      "A C D",
+      "D",
+      "A B"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:3",
+    "question": "#3. Yukarıdaki R kod bloğunda amaç, oran sütunundaki NA değerleri sütunun ortalaması ile tamamlamaktır. Üç nokta (…) ile boş bırakılan yere hangisi getirilmelidir?",
+    "options": [
+      "median(df$oran)",
+      "sum(df$oran, na.rm = TRUE)",
+      "median(df$oran, na.rm = TRUE)",
+      "mean(df$oran, na.rm = TRUE)",
+      "mean(df$oran)"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:4",
+    "question": "#4. Aşağıdakilerden hangisi web analitiği kavramını en iyi tanımlar?",
+    "options": [
+      "Sunucu donanımının performansını ölçmeye yönelik sistem geliştirme, izleme ve iyileştirme süreci.",
+      "Web sitesinde kullanılan programlama dillerini karşılaştırma, koda ilişkin gerekli açıklamaları raporlama süreci",
+      "Web sayfalarının grafik tasarım öğelerini iyileştirme ve elde edilen sonuçları raporlama süreci.",
+      "Dijital platformlardaki kullanıcı davranışlarını anlamak, ölçmek ve optimize etmek için veri toplama, analiz etme ve raporlama süreci.",
+      "Sadece \"hit\" sayılarına bakarak web sitesinin başarısını ölçme ve raporlama süreci."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:5",
+    "question": "#5. Yapay kodlama (dummy-coding) ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Sadece nümerik değişkenlere uygulanır, kategorik veriye uygulanamaz.",
+      "Veri setindeki tekrar eden gözlemleri tespit edilmesini sağlar.",
+      "Kategorik değişkenleri algoritmaların anlayabileceği sayısal değerlere dönüştürür.",
+      "n elemanlı sayısal bir değişkeni [0,1] aralığına indirgemek için kullanılır.",
+      "Multicollinearity probleminin üstesinden gelmek için tercih edilir."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:6",
+    "question": "#6. Yukarıda verilen R kodunun amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Her ziyaretçi segmenti (UserSegment) için toplam oturum gelirini (Session Revenue) hesaplamak.",
+      "Oturum geliri (SessionRevenue) değişkenini ziyaretçi segmentlerine (UserSegment) göre kategorik değişkene dönüştürmek.",
+      "Ziyaretçi segmentlerine (UserSegment) göre ortalama oturum gelirini (Session Revenue) hesaplamak.",
+      "Ziyaretçi segmentlerine (UserSegment) göre veri setindeki en yüksek oturum geliri (SessionRevenue) değerlerini bulmak.",
+      "Veri setinde ziyaretçi segmentlerine (UserSegment) göre oturum geliri (Session Revenue) değişkenindeki eksik değerleri bulmak ve silmek."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:7",
+    "question": "#7. NA ifadesi ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Eksik veya bilinmeyen değeri temsil eder ve vektörün boyutu korunur.",
+      "Veri setinden bir gözlemin otomatik olarak silindiğini ifade eder.",
+      "Vektör içinde eleman olarak bulunamaz.",
+      "İşlemlerde her zaman sıfır (0) gibi davranır.",
+      "Yalnızca karakter vektörlerde kullanılır."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:8",
+    "question": "#8. “web_data” adlı veri setinde yer alan erişim cihazı (AccessDevice) değişkeninde cihaz kullanım durumları tutulmaktadır. Erişim için en az kullanılan cihaz türünü elde etmek isteyen bir araştırmacı aşağıdaki R kodlarından hangisini kullanmalıdır?",
+    "options": [
+      "summary(which.min(table(web_data$AccessDevice)))",
+      "names(which.min(table(web_data$AccessDevice)))",
+      "summary(which.min(prop.table(web_data$AccessDevice)))",
+      "names(min.which(prop.table(web_data$AccessDevice)))",
+      "names(min.which(table(web_data$AccessDevice)))"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx:9",
+    "question": "#9. Web analitiği sürecine göre aşağıdaki adımlardan hangisi doğru sıralamayı en iyi temsil eder?",
+    "options": [
+      "Soruları yanıtlama → Veri toplama → Soru belirleme → Ön-işleme → Veri analizi",
+      "Soru belirleme → Veri toplama → Veriyi analize uygun hâle getirme (dönüştürme/ön-işleme) → Veri analizi ve yorumlama → Soruları yanıtlama",
+      "Veri analizi → Soru belirleme → Veri toplama → Ön-işleme → Soruları yanıtlama",
+      "Veri toplama → Veri analizi → Soru belirleme → Soruları yanıtlama → Ön-işleme",
+      "Ön-işleme → Veri toplama → Soru belirleme → Veri analizi → Soruları yanıtlama"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI/Web Analitiği Ve Zekâsı 2025-2026 Vize Soruları.xlsx"
+  }
+]

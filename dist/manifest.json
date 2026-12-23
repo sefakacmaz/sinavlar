@@ -1,4 +1,18 @@
 {
-  "version": 1,
-  "courses": {}
+  "version": 2,
+  "courses": {
+    "ATA AÖF/BİLGİSAYAR PROGRAMCILIĞI/ATATÜRK İLKELERİ VE İNKILAP TARİHİ 1": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/ATA%20A%C3%96F/B%C4%B0LG%C4%B0SAYAR%20PROGRAMCILI%C4%9EI/ATAT%C3%9CRK%20%C4%B0LKELER%C4%B0%20VE%20%C4%B0NKILAP%20TAR%C4%B0H%C4%B0%201.json",
+    "ATA AÖF/BİLGİSAYAR PROGRAMCILIĞI/İLETİŞİME GİRİŞ": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/ATA%20A%C3%96F/B%C4%B0LG%C4%B0SAYAR%20PROGRAMCILI%C4%9EI/%C4%B0LET%C4%B0%C5%9E%C4%B0ME%20G%C4%B0R%C4%B0%C5%9E.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/ATATÜRK İLKELERİ VE İNKILAP TARİHİ 2": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/ATAT%C3%9CRK%20%C4%B0LKELER%C4%B0%20VE%20%C4%B0NKILAP%20TAR%C4%B0H%C4%B0%202.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/GRAFİK TASARIM 1": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/GRAF%C4%B0K%20TASARIM%201.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/GRAFİK TASARIM 2": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/GRAF%C4%B0K%20TASARIM%202.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/GİRİŞİMCİLİK": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/G%C4%B0R%C4%B0%C5%9E%C4%B0MC%C4%B0L%C4%B0K.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/SUNUCU TABANLI PROGRAMLAMA": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/SUNUCU%20TABANLI%20PROGRAMLAMA.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/S%C4%B0BER%20G%C3%9CVENL%C4%B0K.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/SİSTEM YÖNETİMİ VE BULUT BİLİŞİM": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/S%C4%B0STEM%20Y%C3%96NET%C4%B0M%C4%B0%20VE%20BULUT%20B%C4%B0L%C4%B0%C5%9E%C4%B0M.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/TÜRK DİLİ 2": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/T%C3%9CRK%20D%C4%B0L%C4%B0%202.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/WEB ANALİTİĞİ VE ZEKASI": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/WEB%20ANAL%C4%B0T%C4%B0%C4%9E%C4%B0%20VE%20ZEKASI.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/YABANCI DİL 2": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/YABANCI%20D%C4%B0L%202.json",
+    "AUZEF/WEB TASARIM VE KODLAMA/İNTERNET VE SOSYAL MEDYA ORTAMINDA PAZARLAMA": "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/dist/courses/AUZEF/WEB%20TASARIM%20VE%20KODLAMA/%C4%B0NTERNET%20VE%20SOSYAL%20MEDYA%20ORTAMINDA%20PAZARLAMA.json"
+  }
 }

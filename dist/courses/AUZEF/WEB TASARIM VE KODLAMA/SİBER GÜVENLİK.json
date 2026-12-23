@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:10",
+    "question": "#9. I – Politik II – Coğrafi III – Ekonomik Yukarıdakilerden hangisi ya da hangileri bir saldırgana ait motivasyon değildir?",
+    "options": [
+      "I ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:11",
+    "question": "#10. Symantec Norton firması tarafından 2020 yılında sunulan rapora göre bir saldırı ile karşılaşan kullanıcıların aldığı önlemlerden en yüksek orana sahip olanı aşağıdakilerden hangisidir?",
+    "options": [
+      "Arkadaşlarından yardım istemeleri",
+      "İnternette çözüm aramaları",
+      "Hesabının ele geçirildiğini haber vermeleri",
+      "Hesap şifrelerini güçlendirmeleri",
+      "Çevrimiçi hesaplarını silmeleri"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:12",
+    "question": "#11. I. Bütünlük ilkesi II. Şeffaflık ilkesi III. Kullanılabilirlik ilkesi Yukarıda yer alan öncüllerden hangisi veya hangileri bilgi güvenliğinin temel ilkelerindendir?",
+    "options": [
+      "Yalnız I",
+      "I ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız II"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:13",
+    "question": "#12. Aşağıda yer alan üçlemelerden hangisinde CIA üçlemesi doğru olarak verilmiştir?",
+    "options": [
+      "Gizlilik-Bütünlük-Denetlenebilirlik",
+      "Gizlilik-Güvenlik-Denetlenebilirlik",
+      "Şeffaflık-Bütünlük-Erişilebilirlik",
+      "Gizlilik-Güvenlik-Erişilebilirlik",
+      "Gizlilik-Bütünlük-Erişilebilirlik"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:14",
+    "question": "#13. Aşağıdakilerden hangisi psikolojik sosyal mühendislik saldırısıdır?",
+    "options": [
+      "Sunucuya e-posta bombardımanı yaparak sunucu hizmetini engellemek",
+      "Tampon bellek taşması saldırısı yapmak",
+      "SOL enjeksiyonu ile bir veritabanından değerli veri çalmak",
+      "Gizli bilgileri ele geçirmek amacıyla çöpleri karıştırmak",
+      "Çağrı merkezini arayıp parola sıfırlamak isteyen bir kullanıcı rolüne bürünerek bilgi elde etmek"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:15",
+    "question": "#14. I. Siber uzayın güvenli olması II. Siber uzaya giriş engelinin bulunmaması III. Siber uzayın asimetrisi Yukarıdakilerden hangisi veya hangileri güvenlik açığı nedenlerindendir?",
+    "options": [
+      "I ve III",
+      "Yalnız II",
+      "I ve II",
+      "Yalnız III",
+      "II ve III"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:16",
+    "question": "#15. “Bilgiye ve bilgiyi barındıran sistemlere zarar verebilecek veya başka bir şekilde tehlikeye atabilecek kasıtlı veya kasıtsız eylemlere ..„,… denir.” Yukarıdaki verilen boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Tehdit",
+      "Koruma",
+      "Risk",
+      "Saldırı",
+      "Erişim"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:17",
+    "question": "#16. “Bu saldırı türünde saldırgan, hedef ana bilgisayara çok büyük boyutlu veriler gibi büyük miktarda bilgi içeren bir ICMP yankı istek paketi gönderir.” Yukarıda tanımı verilen saldırı türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Ping saldırısı",
+      "UDP fırtınası",
+      "TCP-SYN saldırısı",
+      "Tampon bellek taşması saldırısı",
+      "E-posta bombardımanı"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:18",
+    "question": "#17. “…… zararlısı, kullanıcı tarafından işletim sistemine gönderilen bir isteğin istenen programa ulaşmasını engeller ve sahte yanıtlarla cevap verir.” Yukarıdaki cümlede yer alan boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Solucan",
+      "Truva atı",
+      "Reklam yazılımı",
+      "Zombi",
+      "Rootkit"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:19",
+    "question": "#18. “…., genellikle kullanıcıların tarayıcı geçmişlerine bakmak ve alışkanlıklarını takip etmek amacıyla kullanıcıdan bilgilerini toplar ve bu bilgileri kullanıcının rızası olmadığı hâlde uzaktaki sunuculara gönderir.” Yukarıdaki cümlede yer alan boşluğa gelecek kavram aşağıdakilerden hangisidir?",
+    "options": [
+      "Casus yazılım",
+      "Zombi",
+      "Arka kapı",
+      "Korkuluk",
+      "Tavşan"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:2",
+    "question": "#1. Aşağıdakilerden hangisi ortadaki adam saldırılarının (MITM) türlerinden biri değildir?",
+    "options": [
+      "HTTP sahtekarlığı",
+      "E-posta ele geçirme",
+      "Wi-Fi ağının gizlice dinlenmesi",
+      "SSL ele geçirme",
+      "SQL enjeksiyonu"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:20",
+    "question": "#19. Aşağıdakilerden hangisi bir saldırı türü degildir?",
+    "options": [
+      "DDoS",
+      "Kaba Kuvvet",
+      "Rootkit",
+      "MITM",
+      "DoS"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:21",
+    "question": "#20. “………., bir sistemdeki tehditleri mümkün kılan ve tehdit unsurlarını bunlardan yararlanmaya teşvik eden boşluklar veya zayıf noktalardır.” Yukarıda verilen boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Karşı önlemler",
+      "Güvenlik açıkları",
+      "Siber saldırılar",
+      "Siber tehditler",
+      "Varlıklar"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:3",
+    "question": "#2. Aşağıdakilerden hangisi oltalama saldırısının amaçlarından birisi değildir?",
+    "options": [
+      "Sunucu hizmetini engellemek",
+      "Kullanıcı parolalarını ele geçirmek",
+      "Kullanıcıların ATM pin kodlarını ele geçirmek",
+      "Kullanıcının kredi kartı bilgilerini ele geçirmek",
+      "Kimlik avı yapmak"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi parola güvenliği açısından doğru olmayan bir yaklaşımdır?",
+    "options": [
+      "Kullanılan parolaları sık aralıklarla değiştirmek",
+      "Aynı parolayı birden fazla hesapta kullanmak",
+      "Karmaşık ve uzun parolalar tercih etmek",
+      "Düz metinden oluşmayan parolalar kullanmak",
+      "Önemli parolaları başkaları ile paylaşmamak"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:5",
+    "question": "#4. Aşağıdakilerden hangisi bir hizmet engelleme (Do5) saldırısında sunucuda anlamsız trafik oluşturacak istekler arasında yer almaz?",
+    "options": [
+      "Hatalı biçimlendirilmiş IP paketleri",
+      "Büyük miktarda bilgi içeren bir ICMP yankı istek paketi",
+      "Eksik TCP bağlantıları",
+      "Web sayfalarına yonelik botlar tarafından oluşturulan istekler",
+      "SOL komut dosyası"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:6",
+    "question": "#5. Aşağıdakilerden hangisi bir kimlik doğrulama yöntemi değildir?",
+    "options": [
+      "İki faktörlü kimlik doğrulama",
+      "Geometrik doğrulama",
+      "Çok faktörlü kimlik doğrulama",
+      "Tek kullanımlık parola",
+      "Biyometrik tanımlama"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:7",
+    "question": "#6. Aşağıdakilerden hangisi siber güvenliğin bileşenlerinden biridir?",
+    "options": [
+      "Verilerin boyutunun küçültülmesi",
+      "Verilerin şifrelenmesi",
+      "Verilerin boyutunun büyütülmesi",
+      "Verilerin benzerliğinin denetlenmesi",
+      "Verilerin farklılığının denetlenmesi"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:8",
+    "question": "#7. ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) güvenlik düzeyleri hakkında verilen aşağıdaki bilgilerden hangisi yanlıştır?",
+    "options": [
+      "2. seviye güvenlik düzeyinde sisteme erişmek için geçerli bir kimlik numarasına sahip olmak gerekir.",
+      "3. seviye güvenlik düzeyinde çok faktörlü kimlik doğrulama yapılır.",
+      "4. seviye güvenlik düzeyinde sistemlere kayıt aşaması denetlenmez.",
+      "1. seviye güvenlik düzeyi en düşük güvenlik seviyesine sahiptir.",
+      "1. seviye güvenlik düzeyinde güçlü kriptografik mekanizmalar gerekli değildir."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx:9",
+    "question": "#8. Aşağıdakilerden hangisi tarayıcı korsanından korunmak için alınabilecek önlemlerden değildir?",
+    "options": [
+      "İstenmeyen araç çubuklarını kaldırmak",
+      "Güvenli web sitelerini tercih etmek",
+      "İstenmeyen eklentileri kaldırmak",
+      "Ücretsiz indirmelerden kalkınmak",
+      "Güvenlik duvarı seviyesini en düşüğe ayarlamak"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:10",
+    "question": "#9. I. Sızma testini gerçekleştiren kişi ağ hakkında ayrıntılı bilgiye sahiptir II. Sızma testini gerçekleştiren kişi ağ hakkında sınırlı bilgiye sahiptir III. Kurum veya kuruluş içerisinde bulunan kişilerce gerçekleştirilmesinde sakınca yoktur Yukarıda verilen bilgilerden hangisi veya hangileri beyaz kutu sızma testi için doğrudur?",
+    "options": [
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "Yalnız I",
+      "II ve III"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:11",
+    "question": "#10. Kişisel Verilerin Korunması Kanununun (KVKK) temel amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Görüntülerin korunması",
+      "Gizli bilgilerin korunması",
+      "Kişilerin korunması",
+      "Ses kayıtlarının korunması",
+      "Ses dosyalarının korunması"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:12",
+    "question": "#11. Mehmet, Ahmet’e bir asimetrik şifreleme yöntemi kullanarak bir mesaj iletmek istemektedir. Bu durumda aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Ahmet, Mehmet’in gönderdiği şifreli mesajı Mehmet’in gizli anahtarı ile çözer.",
+      "Ahmet, Mehmet’in gönderdiği şifreli mesajı kendi açık anahtarı ile çözer.",
+      "Mehmet, şifrelemek istediği mesajı Ahmet’in açık anahtarı ile şifreler.",
+      "Mehmet, şifrelemek istediği mesajı kendi gizli anahtarını kullanarak şifreler.",
+      "Mehmet, şifrelemek istediği mesajı Ahmet’in gizli anahtarını kullanarak şifreler."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:13",
+    "question": "#12. DES yönteminde 56 bitlik anahtardan üretilen alt anahtarların bit adedi aşağıdakilerden hangisidir?",
+    "options": [
+      "48",
+      "24",
+      "12",
+      "36",
+      "56"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:14",
+    "question": "#13. Aşağıdakilerden hangisi klasik şifreleme tekniğidir?",
+    "options": [
+      "Çok alfabeli şifreleme",
+      "3DES",
+      "RC4",
+      "DES",
+      "AES"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:15",
+    "question": "#14. Bilgi güvenliğinin içerdiği temel ilke sayısı aşağıdakilerden hangisidir?",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "5",
+      "2"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:16",
+    "question": "#15. I. Evrensel Tak ve Çalıştır (uPnP) özelliği devreye alınmalıdır. II. Ağda güvenlik duvarları kullanılmalıdır. III. Kablosuz yönlendirici gizli moda alınmalıdır. Yukarıdakilerden hangisi veya hangileri güvenli bir kablosuz ağ oluşturmak için yapılması gerekenlerden değildir?",
+    "options": [
+      "I ve II",
+      "Yalnız III",
+      "II ve III",
+      "I ve III",
+      "Yalnız I"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:17",
+    "question": "#16. Piconet (çok küçük ağ) aşağıdaki teknolojilerin hangisi kullanılarak oluşturulan bir ağ türüdür?",
+    "options": [
+      "Wi-Fi",
+      "RFID",
+      "Kızılötesi",
+      "Bluetooth",
+      "NFC"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:18",
+    "question": "#17. Aşağıdaki matematiksel ifadelerden hangisi Türk alfabesi esas alındığında “k” anahtarına sahip Sezar şifreleme yönteminde şifreleme işlemini temsil etmektedir?",
+    "options": [
+      "E(k,P) = (k­P) mod 29",
+      "E(k,P) = (P+k) mod 29",
+      "E(k,P) = (P-k) mod 28",
+      "E(k,P) = (P+k) mod 28",
+      "E(k,P) = (P-k) mod 29"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:19",
+    "question": "#18. Aşağıdakilerden hangisi bir sızma testi öncesinde gerçekleştirilir?",
+    "options": [
+      "Güvenlik açıklarının kapatılması",
+      "Hali hazırdaki parolaların güçlendirilmesi",
+      "Ağa normalde kullanılmayan fazladan güvenlik önlemlerinin yerleştirilmesi",
+      "Raporlama",
+      "Sistem yöneticisinin isterlerinin belirlenmesi"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:2",
+    "question": "#1. Aşağıdakilerden hangisi bir saldırı düzeltme tedbiridir?",
+    "options": [
+      "Verileri düzenli olarak yedeklemek",
+      "Şüpheli kimlikleri ve İnternet Protokollerini (IP) engellemek",
+      "E-posta kullanım ilkelerine uymak",
+      "Tüm yazılımları ve araçları güncel tutmak",
+      "Saldırı tespit ve saldırı önleme sistemleri (IDS-IPS) kullanmak"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:20",
+    "question": "#19. Karşı tarafa ulaşan şifrelenmiş verinin veya metnin deşifre edilmesi (çözülmesi) işlemi aşağıdakilerden hangisidir?",
+    "options": [
+      "Kriptografi",
+      "Anahtarlama",
+      "Kaba kuvvet saldırısı",
+      "Kriptanaliz",
+      "Düz metin"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:21",
+    "question": "#20. 3DES yönteminde kullanılan ……… farklı anahtar birbiri ile aynı seçilirse, klasik DES yöntemi elde edilir. Yukarıda verilen cümlede boş bırakılan yere aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:3",
+    "question": "#2. …………., kişiler arasında internet kullanımı sırasında doğan hukuki durumları kapsamaktadır. Yukarıdaki cümlede yer alan boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Saldırı hukuku",
+      "Güvenlik hukuku",
+      "Bilişim etiği",
+      "İnternet hukuku",
+      "Bilgi teknolojisi hukuku"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi güvenli bir kablosuz ağ oluşturmak için yapılması gerekenlerden değildir?",
+    "options": [
+      "Evrensel Tak ve Çalıştır (uPnP) özelliğinin devre dışı bırakılması",
+      "Periyodik olarak ağda sahte AP (Access Point - Erişim Noktası) denetimi gerçekleştirilmesi",
+      "SSID (Service Set Identifier – Servis Kümesi Belirleyici)’lerin güvenlik politikasını desteklemek adına mümkün olduğunca uzun bir biçimde oluşturulması",
+      "Yönlendiricilerin SSID (Service Set Identifier – Servis Kümesi Belirleyici) bilgilerini yayınlamaması için kablosuz yönlendiricinin gizli moda alınması",
+      "Wi-Fi Korumalı Kurulum (WPS) özelliğinin devreye alınması"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:5",
+    "question": "#4. I. Kullanıcıların kimlik bilgilerinin ele geçirilmesi II. Bir web sitesine veya çevrimiçi hizmete erişememe durumu III. Web sitelerinde dosya açılışında büyük gecikmelerin yaşanması durumu Yukarıda yer alan maddelerden hangisi ya da hangileri DoS saldırısına uğrayan bir ağ sistemi için kullanıcıların maruz kalabileceği durumları içermektedir?",
+    "options": [
+      "I ve III",
+      "I ve II",
+      "Yalnız III",
+      "II ve III",
+      "Yalnız I"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:6",
+    "question": "#5. Aşağıdaki seçeneklerden hangisinde kullanıcının izlediği yöntem daha güçlü parola oluşturmasını sağlar?",
+    "options": [
+      "Parola içerisinde anlamlı kelimeler kullanmak",
+      "Düz metinden oluşan bir parola tercih etmek",
+      "Parola içerisinde tekrarlı kelimeler kullanmak",
+      "Parola içerisinde kelimeleri tersten yazmak",
+      "Parola içerisinde özel karakterler kullanmak"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:7",
+    "question": "#6. Aşağıdakilerden hangisi Avrupa Siber Suç Sözleşmesi’ne göre bilgisayar veri ve sistemlerinin gizliliğine ve bütünlüğüne yönelik suçlardan birisi değildir?",
+    "options": [
+      "Verilere müdahale",
+      "Sahtekarlık eylemleri",
+      "Cihazların kötüye kullanımı",
+      "Sistemlere müdahale",
+      "Yasadışı erişim"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:8",
+    "question": "#7. I. Siber uzayın güvenli olması II. Siber uzaya giriş engelinin bulunmaması III. Siber uzayın asimetrisi Yukarıdakilerden hangisi veya hangileri güvenlik açığı nedenlerindendir?",
+    "options": [
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I ve II",
+      "Yalnız II"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx:9",
+    "question": "#8. Aşağıdakilerden hangisi casus yazılımın sistemde yarattığı etkilerden biri değildir?",
+    "options": [
+      "Mavi ekran hatası alma",
+      "İnternet bant genişliğinin daralması",
+      "Sistem performansının yavaşlaması",
+      "Tarayıcı araç çubuğu ve eklentilerinde değişiklikler olması",
+      "Ekranda sürekli olarak reklamların görünmesi"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:10",
+    "question": "#9. I. Düzenli olarak sızma testlerinin gerçekleştirilmesi II. Açık alanlarda verilen Wi­Fi hizmeti üzerinden banka ve ticaret işlemleri yapmamak III. Sistem veya yazılımın sürekli güncel tutulması Yukarıda yer alan maddelerden hangisi veya hangileri sıfırıncı gün sömürüsünün önüne geçebilmek amaçlı uygulanabilecek önlemlerdendir?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I ve III"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:11",
+    "question": "#10. Bir işletmedeki verilerin yetkisiz bir kullanıcı tarafından izinsiz olarak değiştirilmesi bilgi güvenliğinin hangi ilkesine aykırıdır?",
+    "options": [
+      "Gizlilik ilkesi",
+      "Kontrol ilkesi",
+      "Şeffaflık ilkesi",
+      "Erişilebilirlik ilkesi",
+      "Bütünlük ilkesi"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:12",
+    "question": "#11. “Bilgiye ve bilgiyi barındıran sistemlere zarar verebilecek veya başka bir şekilde tehlikeye atabilecek kasıtlı veya kasıtsız eylemlere …….. denir.” Yukarıdaki verilen boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Tehdit",
+      "Risk",
+      "Koruma",
+      "Saldırı",
+      "Erişim"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:13",
+    "question": "#12. Aşağıdakilerden hangisi oltalama saldırısının amaçlarından birisi değildir?",
+    "options": [
+      "Kullanıcının kredi kartı bilgilerini ele geçirmek",
+      "Kullanıcı parolalarını ele geçirmek",
+      "Sunucu hizmetini engellemek",
+      "Kimlik avı yapmak",
+      "Kullanıcıların ATM pin kodlarını ele geçirmek"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:14",
+    "question": "#13. Aşağıdakilerden hangisi siber güvenliğin yedi katmanından biridir?",
+    "options": [
+      "Sunucu katmanı",
+      "Uygulama güvenliği katmanı",
+      "Bilgisayar katmanı",
+      "Yönlendirici katmanı",
+      "Saldırı katmanı"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:15",
+    "question": "#14. Bir sistemin kullanılabilirliği aşağıda verilen matematiksel ifadelerden hangisiyle hesaplanabilir?",
+    "options": [
+      "(Toplam Kesinti Süresi) / (Toplam Çalışma Süresi - Toplam Kesinti Süresi)",
+      "(Toplam Çalışma Süresi) / (Toplam Kesinti Süresi)",
+      "(Toplam Çalışma Süresi) / (Toplam Çalışma Süresi + Toplam Kesinti Süresi)",
+      "(Toplam Kesinti Süresi) / (Toplam Çalışma Süresi + Toplam Kesinti Süresi)",
+      "(Toplam Çalışma Süresi) / (Toplam Çalışma Süresi - Toplam Kesinti Süresi)"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:16",
+    "question": "#15. ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) güvenlik düzeyleri hakkında verilen aşağıdaki bilgilerden hangisi yanlıştır?",
+    "options": [
+      "1. seviye güvenlik düzeyinde güçlü kriptografik mekanizmalar gerekli değildir.",
+      "4. seviye güvenlik düzeyinde sistemlere kayıt aşaması denetlenmez.",
+      "3. seviye güvenlik düzeyinde çok faktörlü kimlik doğrulama yapılır.",
+      "1. seviye güvenlik düzeyi en düşük güvenlik seviyesine sahiptir.",
+      "2. seviye güvenlik düzeyinde sisteme erişmek için geçerli bir kimlik numarasına sahip olmak gerekir."
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:17",
+    "question": "#16. Aşağıdakilerden hangisi bir hizmet engelleme (DoS) saldırısında sunucuda anlamsız trafik oluşturacak istekler arasında yer almaz?",
+    "options": [
+      "Web sayfalarına yönelik botlar tarafından oluşturulan istekler",
+      "Hatalı biçimlendirilmiş IP paketleri",
+      "Büyük miktarda bilgi içeren bir ICMP yankı istek paketi",
+      "SQL komut dosyası",
+      "Eksik TCP bağlantıları"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:18",
+    "question": "#17. Aşağıdakilerden hangisi ortadaki adam saldırılarının (MITM) türlerinden biri değildir?",
+    "options": [
+      "SQL enjeksiyonu",
+      "Wi-Fi ağının gizlice dinlenmesi",
+      "HTTP sahtekarlığı",
+      "E-posta ele geçirme",
+      "SSL ele geçirme"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:19",
+    "question": "#18. Aşağıdakilerden hangisi parola güvenliği açısından doğru olmayan bir yaklaşımdır?",
+    "options": [
+      "Aynı parolayı birden fazla hesapta kullanmak",
+      "Karmaşık ve uzun parolalar tercih etmek",
+      "Düz metinden oluşmayan parolalar kullanmak",
+      "Önemli parolaları başkaları ile paylaşmamak",
+      "Kullanılan parolaları sık aralıklarla değiştirmek"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:2",
+    "question": "#1. “………., bir sistemdeki tehditleri mümkün kılan ve tehdit unsurlarını bunlardan yararlanmaya teşvik eden boşluklar veya zayıf noktalardır.” Yukarıda verilen boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Karşı önlemler",
+      "Güvenlik açıkları",
+      "Siber tehditler",
+      "Siber saldırılar",
+      "Varlıklar"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:20",
+    "question": "#19. Aşağıda verilen bilgilerden hangisi solucan için doğrudur?",
+    "options": [
+      "Yararlı yazılım gibi davranarak bilgisayara yüklenen zararlı koddur.",
+      "Bilgisayarda virüs tehdidi olduğuna dair uyarı penceresi açan zararlı bir türdür.",
+      "Bilgisayar sistemine yerleştikten sonra aktif hale gelmek için tetiklenmeye ihtiyaç duymaz.",
+      "Birkaç farklı zararlı türünün karakteristik özelliklerini bir arada barındırabilen zararlı türdür.",
+      "Kullanıcıların bilgisi dahilinde olmadan tarayıcı ayarlarını değiştiren bir zararlı türdür."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisi bir saldırı türü değildir?",
+    "options": [
+      "DDoS",
+      "Rootkit",
+      "DoS",
+      "MITM",
+      "Kaba Kuvvet"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:3",
+    "question": "#2. “İnternet üzerinden gerçekleştirilen kimlik doğrulama işlemlerinde geleneksel olarak ……ve …… kullanılır.” Yukarıdaki cümlede yer alan boşluklara sırasıyla aşağıdaki ikililerden hangisi getirilmelidir?",
+    "options": [
+      "Kullanıcı adı / parmak izi",
+      "Kullanıcı adı / biyometrik doğrulama",
+      "Retina okuma / parola",
+      "Parola / parmak izi",
+      "Kullanıcı adı / parola"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:4",
+    "question": "#3. Aşağıda yer alan üçlemelerden hangisinde CIA üçlemesi doğru olarak verilmiştir?",
+    "options": [
+      "Gizlilik – Bütünlük – Erişilebilirlik",
+      "Şeffaflık – Bütünlük – Erişilebilirlik",
+      "Gizlilik – Bütünlük – Denetlenebilirlik",
+      "Gizlilik – Güvenlik – Denetlenebilirlik",
+      "Gizlilik – Güvenlik – Erişilebilirlik"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:5",
+    "question": "#4. Symantec Norton firması tarafından 2020 yılında sunulan rapora göre bir saldırı ile karşılaşan kullanıcıların aldığı önlemlerden en yüksek orana sahip olanı aşağıdakilerden hangisidir?",
+    "options": [
+      "İnternet’te çözüm aramaları",
+      "Çevrimiçi hesaplarını silmeleri",
+      "Hesap şifrelerini güçlendirmeleri",
+      "Hesabının ele geçirildiğini haber vermeleri",
+      "Arkadaşlarından yardım istemeleri"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:6",
+    "question": "#5. “………., genellikle kullanıcıların tarayıcı geçmişlerine bakmak ve alışkanlıklarını takip etmek amacıyla kullanıcıların bilgilerini toplar ve bu bilgileri kullanıcının rızası olmadığı hâlde uzaktaki sunuculara gönderir.” Yukarıdaki cümlede yer alan boşluğa gelecek kavram aşağıdakilerden hangisidir?",
+    "options": [
+      "Casus yazılım",
+      "Korkuluk",
+      "Arka kapı",
+      "Tavşan",
+      "Zombi"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:7",
+    "question": "#6. Aşağıdakilerden hangisi tarayıcı korsanından korunmak için alınabilecek önlemlerden değildir?",
+    "options": [
+      "İstenmeyen eklentileri kaldırmak",
+      "Ücretsiz indirmelerden kaçınmak",
+      "İstenmeyen araç çubuklarını kaldırmak",
+      "Güvenlik duvarı seviyesini en düşüğe ayarlamak",
+      "Güvenli web sitelerini tercih etmek"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:8",
+    "question": "#7. “…… zararlısı, kullanıcı tarafından işletim sistemine gönderilen bir isteğin istenen programa ulaşmasını engeller ve sahte yanıtlarla cevap verir.” Yukarıdaki cümlede yer alan boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Truva atı",
+      "Zombi",
+      "Rootkit",
+      "Reklam yazılımı",
+      "Solucan"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx:9",
+    "question": "#8. I. Politik II. Coğrafi III. Ekonomik Yukarıdakilerden hangisi ya da hangileri bir saldırgana ait motivasyon değildir?",
+    "options": [
+      "II ve III",
+      "I ve II",
+      "I ve III",
+      "Yalnız II",
+      "Yalnız I"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2023-2024 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:10",
+    "question": "#9. Aşağıdakilerden hangisi adli bilişim sürecinde yer alan adımlardandır?",
+    "options": [
+      "Tespit etme",
+      "Raporlama",
+      "Sorgulama",
+      "Özetleme",
+      "Denetleme"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:11",
+    "question": "#10. “Bluetooth cihazları, veri aktarımı için….. bir ağ oluşturma ilkesine dayalı biçimde hareket ederler.” Yukarıdaki cümlede yer alan boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "zayıf",
+      "hareketli",
+      "geçici",
+      "sağlam",
+      "kalıcı"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:12",
+    "question": "#11. “Bir ağda yer alan ….., bir dizi sunucuya gelen yükü alırlar ve yükün çeşitli faktörlere bağlı olarak sunucular arasında veya sunucular arasında dengelenmesini sağlarlar.” Yukarıdaki cümlede yer alan boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "ana bilgisayar",
+      "ayrıştırıcı",
+      "sunucu",
+      "yük dengeleyici",
+      "güvenlik duvarı"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:13",
+    "question": "#12. Aşağıdakilerden hangisi Wi-Fi güvenliği için geliştirilmiş bir şifreleme protokoldür?",
+    "options": [
+      "WPS2",
+      "WPA3",
+      "WEP2",
+      "WPS3",
+      "WEP3"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:14",
+    "question": "#13. Sezar şifreleme yöntemi için kaç farklı anahtar kullanılabilir?",
+    "options": [
+      "Kullanılan alfabedeki harf sayısının iki katı kadar",
+      "Kullanılan alfabedeki harf sayısının bir fazlası kadar",
+      "Kullanılan alfabedeki harf sayısının yarısı kadar",
+      "Kullanılan alfabedeki harf sayısı kadar",
+      "Kullanılan alfabedeki harf sayısının bir eksiği kadar"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangisi adli bilişimin alt disiplinlerinden biridir?",
+    "options": [
+      "GPS adli bilişim",
+      "Veritabanı adlı bilişim",
+      "Sunucu adli bilişim",
+      "İstemci adli bilişim",
+      "Basın-yayın adli bilişim"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:16",
+    "question": "#15. Aşağıdakilerden hangisi bir saldırı tespit yaklaşımıdır?",
+    "options": [
+      "Paket karşılaştırma",
+      "Veri çaprazlama",
+      "Başlık sınama",
+      "İçerik denetleme",
+      "Anomali tespiti"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:17",
+    "question": "#16. Karşı tarafa ulaşan şifrelenmiş verinin veya metnin deşifre edilmesi (çözülmesi) işlemi aşağıdakilerden hangisidir?",
+    "options": [
+      "Kriptografi",
+      "Anahtarlama",
+      "Kaba kuvvet saldırısı",
+      "Kriptanaliz",
+      "Düz metin"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:18",
+    "question": "#17. Aşağıdakilerden hangisi bilgisayar kullanımı ile ilgili etik ilkeleri ihlal etme niteliğindedir?",
+    "options": [
+      "Bedeli ödenmeyen bir yazılımın kullanılmaması",
+      "Bilgisayarın hırsızlık amacıyla kullanılmaması",
+      "Bilgisayar üzerinden yalan bilgi yayılması",
+      "Program yazan birinin, yazdığı programın toplumsal hayata etkisini dikkate alması",
+      "Başka insanların bilgisayar ortamında dosyalarını karıştırmamak"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:19",
+    "question": "#18. Aşağıdakilerden hangisi oltalama saldırısının amaçlarından birisi değildir?",
+    "options": [
+      "Kimlik avı yapmak",
+      "Sunucu hizmetini engellemek",
+      "Kullanıcıların ATM pin kodlarını ele geçirmek",
+      "Kullanıcının kredi kartı bilgilerini ele geçirmek",
+      "Kullanıcı parolalarını ele geçirmek"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:2",
+    "question": "#1. I. Politik II. Coğrafi III. Ekonomik Yukarıdakilerden hangisi ya da hangileri bir saldırgana ait motivasyon değildir?",
+    "options": [
+      "Yalnız II",
+      "I ve II",
+      "Yalnız I",
+      "II ve III",
+      "I ve III"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:20",
+    "question": "#19. DES yönteminde 56 bitlik anahtardan üretilen alt anahtarların bit adedi aşağıdakilerden hangisidir?",
+    "options": [
+      "36",
+      "56",
+      "24",
+      "12",
+      "48"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:21",
+    "question": "#20. ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) güvenlik düzeyleri hakkında verilen aşağıdaki bilgilerden hangisi yanlıştır?",
+    "options": [
+      "1. seviye güvenlik düzeyi en düşük güvenlik seviyesine sahiptir.",
+      "2. seviye güvenlik düzeyinde sisteme erişmek için geçerli bir kimlik numarasına sahip olmak gerekir.",
+      "4. seviye güvenlik düzeyinde sistemlere kayıt aşaması denetlenmez.",
+      "1. seviye güvenlik düzeyinde güçlü kriptografik mekanizmalar gerekli değildir.",
+      "3. seviye güvenlik düzeyinde çok faktörlü kimlik doğrulama yapılır."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:3",
+    "question": "#2. Bir sistemde bir miktar trafiğe izin veren ancak diğer trafiği reddeden cihaz veya hizmete verilen ad aşağıdakilerden hangisidir?",
+    "options": [
+      "Ağ",
+      "Güvenlik duvarı",
+      "Anti virüs yazılımı",
+      "Yönlendirici",
+      "Sunucu"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi asimetrik şifreleme yöntemlerinden biridir?",
+    "options": [
+      "AES",
+      "DES",
+      "3DES",
+      "RSA",
+      "RC4"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:5",
+    "question": "#4. Bilgi güvenliğinin içerdiği temel ilke sayısı aşağıdakilerden hangisidir?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "1",
+      "5"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:6",
+    "question": "#5. Virüsler çoğunlukla aşağıdaki programlama dillerinden hangisi ile yazılırlar?",
+    "options": [
+      "Visual Basic",
+      "Java",
+      "Phyton",
+      "C++",
+      "Assembly"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:7",
+    "question": "#6. I. Vijener şifreleme II. DES III. AES Yukarıda yer alan şifreleme yöntemlerinden hangisi veya hangileri klasik şifreleme yöntemlerindendir?",
+    "options": [
+      "Yalnız I",
+      "II ve III",
+      "I ve II",
+      "Yalnız II",
+      "I ve III"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:8",
+    "question": "#7. DES şifreleme tekniğinde 2.adım işlem tekrarı (raunt) adedi aşağıdakilerden hangisidir?",
+    "options": [
+      "56",
+      "48",
+      "16",
+      "64",
+      "32"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx:9",
+    "question": "#8. Pasif saldırılarda, bir bilgisayar korsanı sadece kablosuz iletişimin gelen ve giden trafiğini….. Yukarıda verilen cümlede boş bırakılan yere aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "karıştırır",
+      "parçalar",
+      "değiştirir",
+      "yönlendirir",
+      "dinler"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:10",
+    "question": "#9. “…………… genellikle kullanıcıların tarayıcı geçmişlerine bakmak ve alışkanlıklarını takip etmek amacıyla kullanıcıların bilgilerini toplar ve bu bilgileri kullanıcının rızası olmadığı hâlde uzaktaki sunuculara gönderir.” Yukarıdaki cümlede yer alan boşluğa gelecek kavram aşağıdakilerden hangisidir?",
+    "options": [
+      "Casus yazılım",
+      "Zombi",
+      "Arka kapı",
+      "Tavşan",
+      "Korkuluk"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:11",
+    "question": "#10. Aşağıdakilerden hangisi bir kimlik doğrulama yöntemi değildir?",
+    "options": [
+      "İki faktörlü kimlik doğrulama",
+      "Tek kullanımlık parola",
+      "Çok faktörlü kimlik doğrulama",
+      "Biyometrik tanımlama",
+      "Geometrik doğrulama"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:12",
+    "question": "#11. I. Politik II. Coğrafi III. Ekonomik Yukarıdakilerden hangisi ya da hangileri bir siber saldırgana ait motivasyon değildir?",
+    "options": [
+      "I ve III",
+      "Yalnız I",
+      "I ve II",
+      "Yalnız II",
+      "II ve III"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:13",
+    "question": "#12. I. Siber uzayın güvenli olması II. Siber uzaya giriş engelinin bulunmaması III. Siber uzayın asimetrisi Yukarıdakilerden hangisi veya hangileri güvenlik açığı nedenlerindendir?",
+    "options": [
+      "I ve III",
+      "II ve III",
+      "Yalnız II",
+      "I ve II",
+      "Yalnız III"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:14",
+    "question": "#13. “Ping saldırısında saldırgan, hedef ana bilgisayara çok büyük boyutlu veriler gibi büyük miktarda bilgi içeren bir …….. yankı istek paketi gönderir.” Yukarıdaki cümlede yer alan boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "DoS",
+      "MITM",
+      "SMTP",
+      "ICMP",
+      "IPS"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:15",
+    "question": "#14. ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) güvenlik düzeyleri hakkında verilen aşağıdaki bilgilerden hangisi yanlıştır?",
+    "options": [
+      "2. seviye güvenlik düzeyinde sisteme erişmek için geçerli bir kimlik numarasına sahip olmak gerekir.",
+      "4. seviye güvenlik düzeyinde sistemlere kayıt aşaması denetlenmez.",
+      "1. seviye güvenlik düzeyinde güçlü kriptografik mekanizmalar gerekli değildir.",
+      "1. seviye güvenlik düzeyi en düşük güvenlik seviyesine sahiptir.",
+      "3. seviye güvenlik düzeyinde çok faktörlü kimlik doğrulama yapılır."
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:16",
+    "question": "#15. “Bilgiye ve bilgiyi barındıran sistemlere zarar verebilecek veya başka bir şekilde tehlikeye atabilecek kasıtlı veya kasıtsız eylemlere …………… denir.” Yukarıdaki verilen boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "koruma",
+      "erişim",
+      "saldırı",
+      "tehdit",
+      "risk"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:17",
+    "question": "#16. “…………., sunucu üzerinde kayıtlı olan ve istenilen kaynaklara erişmek veya fiziksel erişimi sağlamak için tekrar tekrar kullanılan kodlardır.” Yukarıda boş bırakılan yere gelecek kavram aşağıdakilerden hangisidir?",
+    "options": [
+      "Karmaşık şifreler",
+      "Dinamik şifreler",
+      "Tek kullanımlık şifreler",
+      "Basit şifreler",
+      "Statik şifreler"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:18",
+    "question": "#17. “….. bilgi sistemini ve içinde depolanan verileri koruyan faaliyetlerin toplamıdır.” Yukarıda verilen boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Sistem bütünlüğü",
+      "Kullanılabilirlik ilkesi",
+      "Bilgi güvenliği",
+      "Güvenlik açığı",
+      "Gizlilik ilkesi"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:19",
+    "question": "#18. I. Bütünlük ilkesi II. Şeffaflık ilkesi III. Kullanılabilirlik ilkesi Yukarıda yer alan öncüllerden hangisi veya hangileri bilgi güvenliğinin temel ilkelerindendir?",
+    "options": [
+      "Yalnız II",
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I ve III"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:2",
+    "question": "#1. “…………….. birkaç farklı zararlı türünün karakteristik özelliklerini bir arada barındırabilen zararlı türleridir.” Yukarıda verilen boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Virüsler",
+      "Truva atları",
+      "Melezler",
+      "Solucanlar",
+      "Zombiler"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:20",
+    "question": "#19. I. Kullanıcıların kimlik bilgilerinin ele geçirilmesi II. Bir web sitesine veya çevrimiçi hizmete erişememe durumu III. Web sitelerinde dosya açılışında büyük gecikmelerin yaşanması durumu Yukarıda yer alan maddelerden hangisi ya da hangileri DoS saldırısına uğrayan bir ağ sistemi için kullanıcıların maruz kalabileceği durumları içermektedir?",
+    "options": [
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "Yalnız I"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisi hizmet engelleme (DoS) saldırılarına örnek olarak verilemez?",
+    "options": [
+      "E-posta bombardımanı",
+      "Tampon bellek taşması saldırısı",
+      "Ping saldırısı",
+      "UDP fırtınası",
+      "TCP-SYN saldırısı"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:3",
+    "question": "#2. “…….. kullanılarak gerçekleştirilen kimlik doğrulama verilerin değiştirilmediğinden ve göndericinin alıcının veri almak istediği kişi olduğundan emin olmak için mesajın bir tür kimlik doğrulamasıdır.” cümlesinde yer alan boşluğa aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Çırpı fonksiyonu",
+      "Telnet",
+      "UDP",
+      "SMTP",
+      "TCP"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:4",
+    "question": "#3. I. Sunucu katmanı II. Saldırı katmanı III. Ağ katmanı Yukarıda yer alan seçeneklerden hangisi veya hangileri siber güvenliğin 7 katmanından biri değildir?",
+    "options": [
+      "I ve II",
+      "Yalnız III",
+      "II ve III",
+      "I ve III",
+      "Yalnız I"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:5",
+    "question": "#4. I. Düzenli olarak sızma testlerinin gerçekleştirilmesi II. Açık alanlarda verilen Wi-Fi hizmeti üzerinden banka ve ticaret işlemleri yapmamak III. Sistem veya yazılımın sürekli güncel tutulması Yukarıda yer alan maddelerden hangisi veya hangileri sıfırıncı gün sömürüsünün önüne geçebilmek amaçlı uygulanabilecek önlemlerdendir?",
+    "options": [
+      "II ve III",
+      "I ve III",
+      "Yalnız I",
+      "I ve II",
+      "Yalnız II"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:6",
+    "question": "#5. Aşağıdakilerden hangisi siber güvenlik çalışma konuları içerisinde yer almaz?",
+    "options": [
+      "Verinin boyutunun küçültülmesi",
+      "Bilgisayar sistemlerine yapılan saldırılar",
+      "Gönderilmekte olan verilerin izinsiz değiştirilmesi",
+      "Kullanıcıların gizli bilgilerinin çalınması",
+      "Bir ağda bulunan verilerin dinlenmesi"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:7",
+    "question": "#6. Bir sistemin kullanılabilirliği aşağıda verilen matematiksel ifadelerden hangisiyle hesaplanabilir?",
+    "options": [
+      "(Toplam Kesinti Süresi)/(Toplam Çalışma Süresi - Toplam Kesinti Süresi)",
+      "(Toplam Kesinti Süresi) / (Toplam Çalışma Süresi + Toplam Kesinti Süresi)",
+      "(Toplam Çalışma Süresi) / (Toplam Çalışma Süresi + Toplam Kesinti Süresi)",
+      "(Toplam Çalışma Süresi) / (Toplam Kesinti Süresi)",
+      "(Toplam Çalışma Süresi) / (Toplam Çalışma Süresi - Toplam Kesinti Süresi)"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:8",
+    "question": "#7. Aşağıdakilerden hangisi casus yazılımın sistemde yarattığı etkilerden biri değildir?",
+    "options": [
+      "İnternet bant genişliğinin daralması",
+      "Ekranda sürekli olarak reklamların görünmesi",
+      "Tarayıcı araç çubuğu ve eklentilerinde değişiklikler olması",
+      "Sistem performansının yavaşlaması",
+      "Mavi ekran hatası alma"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx:9",
+    "question": "#8. Virüsler çoğunlukla aşağıdaki programlama dillerinden hangisi ile yazılırlar?",
+    "options": [
+      "Phyton",
+      "Visual Basic",
+      "C++",
+      "Assembly",
+      "Java"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/SİBER GÜVENLİK/Siber Güvenlik 2025-2026 Vize Soruları.xlsx"
+  }
+]

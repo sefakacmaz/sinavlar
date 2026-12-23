@@ -204,7 +204,11 @@ def parse_labeled_option(value: str):
 
 def row_question(values, columns, headers, source, row_number):
     question_index = columns["question"]
-    question = values[question_index].strip() if question_index is not None else ""
+    question = (
+        values[question_index].strip()
+        if question_index is not None and question_index < len(values)
+        else ""
+    )
     if not question:
         if any(value.strip() for value in values):
             warn(f"{source} satır {row_number}: soru boş, satır atlandı.")
@@ -224,18 +228,22 @@ def row_question(values, columns, headers, source, row_number):
             options[letter] = text
 
     for letter, index in columns["options"].items():
-        if index is not None:
+        if index is not None and index < len(values):
             parsed_letter, text = parse_labeled_option(values[index])
             add_option(parsed_letter or letter, text, headers[index])
 
-    answer_raw = values[columns["answer"]].strip() if columns["answer"] is not None else ""
+    answer_raw = (
+        values[columns["answer"]].strip()
+        if columns["answer"] is not None and columns["answer"] < len(values)
+        else ""
+    )
     answer_letter, answer_text = parse_labeled_option(answer_raw)
     if answer_letter:
         add_option(answer_letter, answer_text, headers[columns["answer"]])
 
     unlabelled_wrong = []
     for index in columns["wrong"]:
-        raw = values[index].strip()
+        raw = values[index].strip() if index < len(values) else ""
         if not raw:
             continue
         letter, text = parse_labeled_option(raw)
