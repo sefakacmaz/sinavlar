@@ -1,12 +1,12 @@
 [
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:10",
-    "question": "#9. Çoğunlukla kurumun adından oluşan ve kurumu, ürünü veya hizmeti temsil etmek üzere sistemli biçimde kullanılan tipografik ögeye ne denir?",
+    "question": "#9. Bir kurumu, ürünü ya da hizmeti simgelemesi amacıyla sistematik olarak kullanılan ve genellikle kurumun adı olan tipografik eleman aşağıdakilerden hangisidir?",
     "options": [
       "Grid",
       "Logotayp",
       "İkona",
-      "Majüskül",
+      "Majiskül",
       "Tasarım"
     ],
     "answer": "B",
@@ -14,7 +14,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:11",
-    "question": "#10. Bürokratik yapılarda yazılı iletişimin seçilmesinin başlıca nedenleri aşağıdakilerden hangileridir?\nI. Yazılı belge kalıcıdır ve arşivlenebilir.\nII. Konu bütünlük içinde anlatılıp iletilir.\nIII. Samimiyet hissi verir, resmiyeti düşürür.\nIV. İnsanların ulaşamadığı yerlere ulaşabilir.\nV. Uygun zamanda yazılıp okunabildiği için zaman yönünden elverişlidir.",
+    "question": "#10. I. Yazılı belgenin arşiv değeri vardır ve daha kalıcıdır.\nII. Konu bir bütünlük içinde ifade edilir ve iletilebilir.\nIII. Resmiyeti azaltır ve samimi hissettirir.\nIV. Kişilerin gidemeyeceği yerlere gidebilir.\nV. Zaman açısından daha elverişlidir; uygun olunduğu zaman yazılabilir ve okunabilir.\nYukarıdakilerden hangileri bürokratik bir yapının içinde yazılı iletişimi tercih etmenin başlıca nedenlerindendir?",
     "options": [
       "I, II ve III",
       "I, II, III ve IV",
@@ -27,7 +27,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:12",
-    "question": "#11. Bütün iletişiminde tek bir görsel karakter ve tek bir isim kullanan kurumun kimlik türü hangisidir?",
+    "question": "#11. Kurumun tüm iletişiminde tek isim ve görsel karakter kullanılan kimlik türü aşağıdakilerden hangisidir?",
     "options": [
       "Monolitik kimlik",
       "Marka kimliği",
@@ -40,11 +40,11 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:13",
-    "question": "#12. Adı, faaliyet gösterdiği alanın adı hâline gelmiş markalara jenerik marka denir. Hangisi böyle bir markadır?",
+    "question": "#12. Jenerik Marka, isimlerini faaliyet alanlarına vermiş kurumlara ait markalardır.\nYukarıdaki ifadeye göre aşağıdaki markalardan hangisi jenerik markadır?",
     "options": [
       "Doğan",
       "Kodak",
-      "THY",
+      "Thy",
       "Mudo",
       "Vileda"
     ],
@@ -53,7 +53,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:14",
-    "question": "#13. Bir kurumun gelenekleri, inançları, ortak değerleri ve benimsediği davranış biçimleri hangi kavramla karşılanır?",
+    "question": "#13. Kurumun oluşturduğu davranış biçimleri, ortak değerleri, inançları ve geleneklerine ne ad verilir?",
     "options": [
       "Kurum kimliği",
       "Kurumsal işleyiş",
@@ -66,7 +66,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:15",
-    "question": "#14. Cevap alanları yatay ya da dikey kutular hâlinde düzenlenen form türü hangisidir?",
+    "question": "#14. Aşağıdakilerden hangisi beklenilen cevaplar için ayrılan alanların dikey ya da yatay kutulardan oluşturulduğu form tasarımlarıdır?",
     "options": [
       "Çizgi formlar",
       "Kutu formlar",
@@ -79,7 +79,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:16",
-    "question": "#15. Gestalt teorileri arasında hangisi yer almaz?",
+    "question": "#15. Aşağıdakilerden hangisi Gestalt teorilerinden biri değildir?",
     "options": [
       "Kapalılık (closure)",
       "Benzerlik (similarity)",
@@ -92,11 +92,11 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:17",
-    "question": "#16. Tipografi uygulamasını iyi bilen ve yazıyı kullanarak tasarım yapan kişiye ne denir?",
+    "question": "#16. Yazıyla tasarım yapan ve tipografi pratiği hakkında iyi bir çalışma bilgisine sahip olan kişilere ne ad verilir?",
     "options": [
       "Dizgici",
       "Tipograf",
-      "Karakter tasarımcısı",
+      "Karakteri tasarımcısı",
       "Afiş tasarımcısı",
       "Görsel tasarımcı"
     ],
@@ -105,7 +105,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:18",
-    "question": "#17. Dünya genelinde ortak bir sembol dili kurmayı hedefleyen, kullanım alanı çok geniş uluslararası iletişim sistemi hangisidir?",
+    "question": "#17. Tüm dünyada ortak bir sembol dili oluşturmak adıyla tasarlanmış oldukça geniş kullanım alanlarına yayılan uluslararası iletişim sistemi aşağıdakilerden hangisidir?",
     "options": [
       "WYSIWYG",
       "A4 ve A3",
@@ -118,7 +118,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:19",
-    "question": "#18. Model kütüphanelerine dair aşağıdaki ifadelerden hangisi ya da hangileri doğrudur?\nI. Çoğu zaman bileşen kütüphaneleriyle aynı anlamda anılsa da kapsamı ve işlevi farklıdır.\nII. Bileşen kütüphaneleri menü ögesi ve buton gibi küçük parçalarla ilgilenir; model kütüphaneleri ise bunların birlikte işlediği daha büyük grup ve yerleşimlerle.\nIII. Daha esnek olmaları da onları bileşen kütüphanelerinden ayırır.",
+    "question": "#18. I. Genellikle bileşen kütüphaneleri ile eş anlamlı olarak kullanılırlar fakat işlev ve kapsam olarak birbirlerinden ayrışırlar.\nII. Bileşen kütüphaneleri butonlar, menü öğeleri gibi daha küçük görsel elemanlara odaklanırken model kütüphaneleri bu elemanların birlikte çalıştığı daha geniş çaplı gruplara ya da yerleşimlere odaklanırlar.\nIII. Bileşen kütüphanelerinden ayrıştığı bir diğer nokta ise daha esnek olmalarıdır.\nModel Kütüphaneleri ile ilgili aşağıdaki ifadelerden hangisi/hangileri doğrudur?",
     "options": [
       "Yalnızca I",
       "Yalnızca II",
@@ -131,7 +131,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:2",
-    "question": "#1. Standart üretim bandıyla yapılan seri üretimde ürüne ya da kişiye özgü değişikliklere imkân tanıyan, yapı bloklarından kurulu sistemler hangileridir?",
+    "question": "#1. Seri üretimin standartlaşan üretim bandı biçiminde kişiye özel müdahalelere olanak veren, kişiye veya ürüne özel müdahalelere olanak sağlayan yapı bloklarından oluşan sistemlere ne ad verilir?",
     "options": [
       "Modüler sistemler",
       "Olasılık sistemleri",
@@ -144,7 +144,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:20",
-    "question": "#19. Tasarım sistemlerinde stil rehberini izleyen adım sayılan ve tasarım paydaşlarının bu sistemlerle en çok özdeşleştirdiği bileşen hangisidir?",
+    "question": "#19. Stil rehberinin bir sonraki adımı olarak konumlandırılabilir. Pek çok tasarım iştirakçisinin tasarım sistemleriyle en sık ilişkilendiği bileşenlerden oluşur.\nYukarıdaki anlatılan tasarım sistemi bileşeni aşağıdakilerden hangisidir?",
     "options": [
       "Bileşen Kütüphaneleri",
       "Model Kütüphaneleri",
@@ -157,7 +157,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:21",
-    "question": "#20. Girdilere uygun yanıtlar üreterek karar sürecini yeniden kuran; nesne ya da tasarım bileşenlerinin değişen koşullarda otomasyonla farklı davranmasını hedefleyen yaklaşım hangisidir?",
+    "question": "#20. Verilen herhangi bir girdiye uygun şekilde yanıt vererek, tasarımda karar verme sürecini yeniden yaratan, objelerin ya da tasarım bileşenlerinin farklı şartlarda bir otomasyona bağlı biçimde farklı davranışlar geliştirebilmesini amaçlayan yaklaşım aşağıdakilerden hangisidir?",
     "options": [
       "UI/UX",
       "Fonksiyonlar",
@@ -170,7 +170,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:3",
-    "question": "#2. Penguin Books kapaklarının dünyaca bilinen kimliğini ilk defa standartlaştıran İsviçreli tasarımcı kimdir?",
+    "question": "#2. Penguin Books’un dünyaca tanınan kapak kimliğine ilk kez bir standart getiren İsviçreli tasarımcı aşağıdakilerden hangisidir?",
     "options": [
       "Paula Scher",
       "Wolfgang Weingart",
@@ -183,7 +183,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:4",
-    "question": "#3. Çok sayfalı tasarımlarda grid çizgileri dikeyde sütunlar oluşturuyor ve karşılıklı sayfalar birbirini aynadaki gibi yansıtıyorsa hangi grid türü kullanılmıştır?",
+    "question": "#3. Çoklu sayfa tasarımlarında, grid çizgi yerleşimlerinin dikey alanlarda sütunlar oluşturacak bir biçimde ve karşılıklı sayfalarda birbirinin ayna yansımaları şeklinde düzenlendiği grid sistemi türü aşağıdakilerden hangisidir?",
     "options": [
       "Serifli grid",
       "Zıt grid",
@@ -196,7 +196,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:5",
-    "question": "#4. Bilgi panolarına dair aşağıdaki ifadelerden hangisi ya da hangileri doğrudur?\nI. Yerleştirildikleri yer için özel tasarlanan, çerçevesi belirli ürünlerdir.\nII. İçeriklerinin sınırı bellidir; görselleştirme de bu içeriğe göre yapılır.\nIII. Birçok ortamda ve farklı amaçlarla kullanılmaya elverişlidir.\nIV. İçeriği kullanıcının kavrayacağı biçimde görselleştiren bir iletişim aracıdır.",
+    "question": "#4. I. Bilgi panoları, çerçevesi çizilen ve konumlandırıldığı yere özel olarak hazırlanan tasarım ürünleridir.\nII. Taşıdıkları içeriğin sınırları bellidir ve bu içeriğe göre görselleştirilir.\nIII. Bilgi panoları pek çok ortamda pek çok amaçla kullanılabilir.\nIV. Bilgi panoları taşıdığı içeriğin kullanıcının anlayacağı şekilde görselleştirildiği bir iletişim mecrasıdır.\nBilgi panoları ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
     "options": [
       "Yalnız I",
       "Yalnız IV",
@@ -209,7 +209,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:6",
-    "question": "#5. Bir fikrin, ürünün veya eserin değişik iletişim kanallarından kullanıcıya ya da izleyiciye en yalın hâliyle ulaştırılmasına ne denir?",
+    "question": "#5. En yalın biçimiyle bir eser, ürün ya da fikrin izleyiciye/kullanıcıya çeşitli iletişim kanallarıyla aktarımına ne ad verilir?",
     "options": [
       "Etkinlik",
       "PowerPoint",
@@ -222,7 +222,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:7",
-    "question": "#6. Sergileme tasarımında sanatsal, ticari ya da kavramsal bir mesajın izleyiciye ulaştırılması istenir; bu içerik bir kompozisyon yazar gibi planlanıp üzerinde çalışılmalıdır. Sözü edilen kavram hangisidir?",
+    "question": "#6. Sergileme tasarımında -----, kavramsal, sanatsal ya da ticari düzlemde izleyiciye iletilmesi istenen mesajdır. Üzerinde çalışılması ve bir kompozisyon kaleme alır gibi planlanması gereken içeriktir.\nYukarıdaki cümlede boş boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
       "anlatı",
       "portfolyo",
@@ -235,7 +235,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:8",
-    "question": "#7. Sergilere dair aşağıdaki ifadelerden hangisi ya da hangileri doğrudur?\nI. Sanat sergileri temelde kişisel, karma ve temalı olmak üzere üçe ayrılır.\nII. Sanat eserlerinin halka açık biçimde gösterilmesine sanat sergisi denir.\nIII. Ticari sergilerde farklı sektörlerin hizmet ve ürünleri tanıtılır.",
+    "question": "#7. I. Üç ana sanat sergisi türü vardır: kişisel sergiler, karma sergiler ve temalı sergiler.\nII. Sanat sergileri, halka sunulan sanat eserlerinin sergilenmesidir.\nIII. Ticari sergiler, çeşitli sektörlerden ürün ve hizmetlerin gösterime çıktığı mekânlardır.\nSergiler ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
     "options": [
       "Yalnızca I",
       "Yalnızca II",
@@ -248,7 +248,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:9",
-    "question": "#8. Bir veya birden çok sunum için önceden kurulan, değişik boyutlarda malzemelerden oluşan, kendi başına işleyebilen, geliştirilebilir ve esnek yapılara ne denir?",
+    "question": "#8. Sunum ya da sunumlara yönelik önceden hazırlanmış, tek başına çalışan, esnek ve geliştirilebilme özelliği bulunan, farklı boyutta materyallerden hazırlanan yapılara ne ad verilir?",
     "options": [
       "Tasarım",
       "Kurumsal kimlik sistemi",
@@ -261,7 +261,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:10",
-    "question": "#9. Uğur Tanyeli'nin editörlüğünde ilk kez Şubat 1989'da çıkan, önceleri Arredamento Dekorasyon, daha sonra Arredamento Mimarlık adını taşıyan derginin kapaklarını hangi ünlü grafik tasarımcı hazırlamıştır?",
+    "question": "#9. Editörlüğünü Uğur Tanyeli’nin yaptığı ve ilk sayısı Şubat 1989 yılında yayımlanan (önce Arredamento Dekorasyon, 1989’dan itibaren ise Arredamento Mimarlık) dergilerin kapak tasarımlarını üstlenen ünlü grafik tasarımcı aşağıdakilerden hangisidir?",
     "options": [
       "Bülent Erkmen",
       "Esen Karol",
@@ -274,7 +274,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:11",
-    "question": "#10. Seri tasarıma dair aşağıdaki ifadelerden hangisi ya da hangileri doğrudur?\nI. Markanın kimlik bütünlüğünü korur, ürün gruplarına görsel tutarlılık ve devamlılık kazandırır; tüketici alışkanlıkları bakımından da olumludur.\nII. Tasarımcının kararları ürünün içeriğine, markasına ve bağlı bulunduğu kuruma göre şekillenir.\nIII. Köklü markaların oturmuş kimliğine aidiyet değeri kazandırmaz.",
+    "question": "#10. I. Seri tasarım anlayışı, bir markanın kimlik bütünlüğünü koruyup marka altında çıkan ürün gruplarının (veya serisinin) görsel tutarlılığını ve devamlılığını sağlar. Bu metot, tüketici alışkanlıkları açısından olumlu bir hamledir.\nII. Seri tasarım mantığı doğrultusunda tasarımcının vereceği tüm kararlar, tasarımı yapılacak ürünün markasına, ait olduğu kuruma ve içeriğine bağlıdır.\nIII. Seri tasarım yaklaşımının köklü bir markanın yerleşmiş olan kimliğine aidiyet değeri katmada katkısı yoktur.\nSeri tasarım ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
     "options": [
       "Yalnız I",
       "Yalnız II",
@@ -287,7 +287,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:12",
-    "question": "#11. Grid sistemini mimarlıkta en etkili kullananlardan biri olan ve altın oranı 1946'da kendi geliştirdiği \"Modulor\" sistemine uygulayan İsviçreli mimar kimdir?",
+    "question": "#11. Mimari alanında grid sistemini en etkili biçimde kullanan isimlerin başında gelen ve 1946 yılında altın oranı kendi tanımladığı “Modüler (Modulor)” tasarım sistemine uyarlayan İsviçreli mimar aşağıdakilerden hangisidir?",
     "options": [
       "Antoni Gaudí",
       "Frank Gehry",
@@ -300,12 +300,12 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:13",
-    "question": "#12. Atina'da bulunan Parthenon Tapınağı hangi oran temel alınarak ölçülendirilmiştir?",
+    "question": "#12. Atina’daki ünlü Parthenon Tapınağı’nın ölçüleri aşağıdaki oran türlerinden hangisine dayandırılmıştır?",
     "options": [
       "Grid sistemi",
       "Altın oran",
       "Modüler oran",
-      "Sütun oranı",
+      "Sütün oranı",
       "Simetrik oran"
     ],
     "answer": "B",
@@ -313,7 +313,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:14",
-    "question": "#13. Çok sayfalı bir tasarımda karşılıklı iki sayfanın grid çizgileri birbirinden farklı yerleştiriliyorsa hangi düzenleme biçimi kullanılmış olur?",
+    "question": "#13. Çoklu sayfa tasarımlarında, karşılıklı sayfalardaki grid çizgi yerleşimlerinin birbirinden farklı kullanıldığı sayfa düzenleme biçimi aşağıdakilerden hangisidir?",
     "options": [
       "Modüler grid",
       "Altın oran",
@@ -326,7 +326,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:15",
-    "question": "#14. Harf hatlarının uçlarında yer alan yatay çıkıntılar nasıl adlandırılır?",
+    "question": "#14. Bir yazı karakterinin hatlarının uç yapısında bulunan yatay çıkıntılara ne ad verilir?\n[Görsel: uçlarındaki çıkıntılar kırmızı daireyle işaretlenmiş R harfi]",
     "options": [
       "Perspektif",
       "Serif",
@@ -339,7 +339,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:16",
-    "question": "#15. Sayfada gridin dışında kalan, iç çevreyi saran ve sayfa numarası koymaya en elverişli olan negatif boşluklar nasıl adlandırılır?",
+    "question": "#15. Sayfanın iç çevresinde bulunan, gridin dışında kalan ve sayfa numaralarını yerleştirmek için en uygun alan olan negatif boşluklara ne ad verilir?",
     "options": [
       "Modül",
       "Yatay çizgi",
@@ -352,7 +352,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:17",
-    "question": "#16. Bir haritadaki çizgi ve renklerin anlamlarını topluca açıklayan bölümün adı nedir?",
+    "question": "#16. Haritada hangi rengin veya çizginin ne anlama geldiğini toplu olarak gösteren açıklama kısmına ne ad verilir?",
     "options": [
       "Sözlük",
       "Atlas",
@@ -365,7 +365,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:18",
-    "question": "#17. Haritaya aktarılacak alanı küçültme ya da büyütme işleminin adı nedir?",
+    "question": "#17. Haritada yansıtılacak alanın büyütme ve küçültme işlemine ne ad verilir?",
     "options": [
       "Ölçeklendirme",
       "Bilgilendirme",
@@ -378,7 +378,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:19",
-    "question": "#18. Haritalara dair aşağıdaki ifadelerden hangisi ya da hangileri doğrudur?\nI. Başlıca amaçları ilgili içeriği iletmektir.\nII. Coğrafi özellikler dışında bir şey gösteremezler.\nIII. Kullanıcıyla, iletmek istedikleri içeriğe uygun bir iletişim kurarlar.",
+    "question": "#18. I. Haritanın temel amacı ilgili içeriği aktarmaktır.\nII. Haritalarda yalnızca coğrafi özellikler gösterilebilir.\nIII. Haritalar kullanıcılarıyla aktarmak istedikleri içeriklerine paralel biçimde iletişim kurarlar.\nHaritalarla ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
     "options": [
       "Yalnız I",
       "Yalnız II",
@@ -391,7 +391,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:2",
-    "question": "#1. Bir modelin ya da sistemin parçaları birbiriyle çok sayıda yoldan etkileştiğinde; hiyerarşi, gelişme ve kolektif dinamiğe ilişkin yerel kurallara bağlı, gelişigüzel ve doğrusal olmayan bir davranış ortaya çıkar. Bu davranışa ne denir?",
+    "question": "#1. -----, bir sistem veya modelin ait bileşenlerinin pek çok yolla etkileşimde olduğu ve doğrusal olmayan, gelişigüzel, kolektif dinamiğe, hiyerarşiye ve gelişime yönelik yerel kuralları izleyen davranışı olarak nitelendirilir.\nYukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
       "Kompleksite",
       "Kompozisyon",
@@ -404,9 +404,9 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:20",
-    "question": "#19. Hangi alanda yönlendirme ve işaretleme sistemlerinden yararlanılmaz?",
+    "question": "#19. Aşağıdakilerden hangisi yönlendirme ve işaretleme sistemlerinin kullanıldığı alanlardan biri değildir?",
     "options": [
-      "Kültürel mekânlar",
+      "Kültürel mekanlar",
       "Evlerin içi",
       "Ulaştırma birimleri",
       "Kamusal binalar",
@@ -417,7 +417,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:21",
-    "question": "#20. New York metrosunun yönlendirme ve işaretleme sistemini geliştirmesiyle tanınan tasarımcı kimdir?",
+    "question": "#20. New York metrosu için geliştirdiği yönlendirme ve işaretleme sistemiyle ünlü tasarımcı aşağıdakilerden hangisidir?",
     "options": [
       "Lance Wyman",
       "Esen Karol",
@@ -430,7 +430,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:3",
-    "question": "#2. Tasarımın temel çalışma alanları sayıldığında hangi seçenek dışarıda kalır?",
+    "question": "#2. Aşağıdakilerden hangisi tasarımın temel çalışma alanları arasında yer almaz?",
     "options": [
       "Endüstriyel tasarım",
       "İç mimarlık",
@@ -443,7 +443,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:4",
-    "question": "#3. Evrensel bir renk dili sunarak tasarımcı ile üretici arasında renk kararlarının doğru verilmesine imkân tanıyan sistem hangisidir?",
+    "question": "#3. Aşağıdakilerden hangisi tasarımcıların, üreticilerle renk konusunda verilen kararları doğru şekilde alabilmesini sağlayan, evrensel bir renk dili ortaya koyan sistemdir?",
     "options": [
       "Venn",
       "Isotype",
@@ -456,20 +456,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:5",
-    "question": "#4. Sistemler türlerine ayrılırken hangi seçenekteki ayrım kullanılmaz?",
+    "question": "#4. Aşağıdakilerden hangisi sistem türlerinden biri değildir?",
     "options": [
       "Açık ve Kapalı Sistemler",
       "Fiziksel (Somut) veya Soyut Sistemler",
       "Uzun ve Kısa Sistemler",
       "Kalıcı ve Geçici Sistemler",
-      "Doğal ve Yapay Sistemler"
+      "Doğal ve Yapay Sistem"
     ],
     "answer": "C",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:6",
-    "question": "#5. Kavramları, işleyişleri, yerleri, nesneleri ve eşyaları sadeleştirip görsel olarak anlatan sembollerin adı nedir?",
+    "question": "#5. Bir eşyayı, bir objeyi, bir yeri, bir işleyişi veya bir kavramı yalınlaştırarak görsel yolla temsil eden sembollere ne ad verilir?",
     "options": [
       "Piktogram",
       "ISO",
@@ -482,7 +482,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:7",
-    "question": "#6. Metis Yayınları'nın \"Ötekini Dinlemek\" dizisinin kapaklarını hangi tasarımcı hazırlamıştır?",
+    "question": "#6. Metis Yayınlarının \"Ötekini Dinlemek\" adlı yayın serisinin kapak tasarımını yapan tasarımcı aşağıdakilerden hangisidir?\n[Görsel: serinin kitap kapaklarının fotoğrafı]",
     "options": [
       "Yeşim Demir",
       "Yetkin Başarır",
@@ -495,20 +495,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:8",
-    "question": "#7. Mimarı Rem Koolhaas olan Porto'daki müzik merkezi Casa da Musica'nın kapsamlı kimliği hangi tasarımcının elinden çıkmıştır?",
+    "question": "#7. Portekiz’in liman kenti Porto’da yer alan ve mimari tasarımı Rem Kohlhaas’a ait olan müzik merkezi Casa da Musica'nın kapsamlı kimlik tasarımını yapan tasarımcı aşağıdakilerden hangisidir?",
     "options": [
       "Ellen Lupton",
       "Paul Rand",
       "Stefan Sagmeister",
       "Irma Boom",
-      "Wolfgang Weingart"
+      "Wolfgang Weignart"
     ],
     "answer": "C",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:9",
-    "question": "#8. II. Dünya Savaşı'ndan sonra İsviçre'de doğup İngiltere ve Almanya'da da benimsenen, öncüleri arasında Jan Tschichold'un yer aldığı tasarım anlayışı hangisidir?",
+    "question": "#8. İkinci Dünya Savaşı sonrası Avrupa, İsviçre’den başlayıp Almanya ve İngiltere’de karşılığını bulan, Jan Tschichold'un da öncülerinden olduğu tasarım anlayışı aşağıdakilerden hangisidir?",
     "options": [
       "Minimalizm",
       "Modernizm",
@@ -521,7 +521,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:10",
-    "question": "#9. Sprite, Fanta ve Coca-Cola'da görüldüğü üzere, alt kurumların bağımsız davrandığı ve birbirini doğrudan etkilemediği kimlik türü hangisidir?",
+    "question": "#9. Coca-Cola, Fanta ve Sprite markaları örneğinde olduğu gibi, birbirine doğrudan etki etmeyen ve her bir alt kurumun birbirinden bağımsız olarak hareket ettiği kimlik türü aşağıdakilerden hangisidir?",
     "options": [
       "Desteklenmiş kimlik",
       "Monolitik kimlik",
@@ -534,7 +534,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:11",
-    "question": "#10. Kurum kimliği dört temel aşamadan oluşur. Hangisi bu aşamalar arasında yer almaz?",
+    "question": "#10. Aşağıdakilerden hangisi kurum kimliğinin dört temel aşamasından biri değildir?",
     "options": [
       "Kurumsal Felsefe",
       "Kurumsal Grafik",
@@ -547,7 +547,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:12",
-    "question": "#11. Bir kurumun gelenekleri, inançları, ortak değerleri ve benimsediği davranış biçimleri hangi kavramla karşılanır?",
+    "question": "#11. Kurumun oluşturduğu davranış biçimleri, ortak değerleri, inançları ve geleneklerine ne ad verilir?",
     "options": [
       "Kurumsal işleyiş",
       "Kurum logosu",
@@ -560,7 +560,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:13",
-    "question": "#12. Form tasarımında yaygın olarak kullanılan biçimler arasında hangisi bulunmaz?",
+    "question": "#12. Aşağıdakilerden hangisi form tasarımında sıklıkla kullanılan tasarım biçimlerinden biri değildir?",
     "options": [
       "Daire formlar",
       "Çizgi formlar",
@@ -573,20 +573,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:14",
-    "question": "#13. Hangi durum, kurum kimliğinin oluşturulmasını ya da yenilenmesini gerektiren ihtiyaçlardan sayılmaz?",
+    "question": "#13. Aşağıdakilerden hangisi bir kurumun kimliğini oluşturma/yenileme ihtiyaçlarından biri değildir?",
     "options": [
-      "Yeni bir ürün veya hizmetin eklenmesi",
-      "Kurumun 25 yaşını doldurması",
-      "Kurumların birleşmesi (evlilik)",
-      "Yönetimin değişmesi",
-      "Kurumun yeni kurulması"
+      "Yeni ürün/hizmet eklenmesi",
+      "Kuruluşundan bu yana 25 yıl süre geçmiş olması",
+      "Kurum evlilikleri",
+      "Yönetim değişimi",
+      "Yeni kurulmuş olması"
     ],
     "answer": "B",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:15",
-    "question": "#14. Cevap alanları yatay ya da dikey kutular hâlinde düzenlenen form türü hangisidir?",
+    "question": "#14. Aşağıdakilerden hangisi beklenilen cevaplar için ayrılan alanların dikey ya da yatay kutulardan oluşturulduğu form tasarımlarıdır?",
     "options": [
       "Yazınsal formlar",
       "Dikey formlar",
@@ -599,7 +599,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:16",
-    "question": "#15. Model kütüphanelerine dair aşağıdaki ifadelerden hangisi ya da hangileri doğrudur?\nI. Çoğu zaman bileşen kütüphaneleriyle aynı anlamda anılsa da kapsamı ve işlevi farklıdır.\nII. Bileşen kütüphaneleri menü ögesi ve buton gibi küçük parçalarla ilgilenir; model kütüphaneleri ise bunların birlikte işlediği daha büyük grup ve yerleşimlerle.\nIII. Daha esnek olmaları da onları bileşen kütüphanelerinden ayırır.",
+    "question": "#15. I. Genellikle bileşen kütüphaneleri ile eş anlamlı olarak kullanılırlar fakat işlev ve kapsam olarak birbirlerinden ayrışırlar.\nII. Bileşen kütüphaneleri butonlar, menü öğeleri gibi daha küçük görsel elemanlara odaklanırken model kütüphaneleri bu elemanların birlikte çalıştığı daha geniş çaplı gruplara ya da yerleşimlere odaklanırlar.\nIII. Bileşen kütüphanelerinden ayrıştığı bir diğer nokta ise daha esnek olmalarıdır.\nModel Kütüphaneleri ile ilgili aşağıdaki ifadelerden hangisi/hangileri doğrudur?",
     "options": [
       "Yalnızca I",
       "Yalnızca II",
@@ -612,7 +612,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:17",
-    "question": "#16. Tipografi uygulamasını iyi bilen ve yazıyı kullanarak tasarım yapan kişiye ne denir?",
+    "question": "#16. Yazıyla tasarım yapan ve tipografi pratiği hakkında iyi bir çalışma bilgisine sahip olan kişilere ne ad verilir?",
     "options": [
       "Afiş tasarımcısı",
       "Tipograf",
@@ -625,7 +625,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:18",
-    "question": "#17. 1900'lerde Alman ve Avusturyalı psikologların çalışmalarından doğan; görsel bilgiyi nasıl algıladığımızı, sınıflandırdığımızı ve düzenlediğimizi bilimsel yoldan açıklayan, tasarım problemlerinde de çok kullanılan kuramlar bütünü hangisidir?",
+    "question": "#17. 1900’lerde Avusturyalı ve Alman psikologların çalışmalarıyla ortaya çıkan, görsel bilginin algılanması, sınıflandırılması ve organizasyonunu bilimsel olarak açıklayan tasarım problemlerinin çözümünde de sıklıkla kullanılan kuramların bütününe verilen isimdir.\nYukarıda anlatılan kuram/teori aşağıdakilerden hangisidir?",
     "options": [
       "Gestalt teorisi",
       "Tipografi kuramı",
@@ -638,7 +638,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:19",
-    "question": "#18. İşlem adımlarını ve görsel ögeleri azaltarak \"hafif\" ara birimler ortaya koyan; arayüzü yalın, hızlı ve kolay anlaşılır kılan tasarım türü hangisidir?",
+    "question": "#18. Daha az görsel öge ve işlem adımı ile daha anlaşılır, yalın ve kolay kullanılır 'hafif' ara birimler tasarlamayı amaçlayan, bu sayede arayüzleri çok daha hızlı, anlaşılır ve yalın hale getirebilen arayüz tasarım türüne ne ad verilir?",
     "options": [
       "Düz (flat)",
       "Tipografik",
@@ -651,7 +651,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:2",
-    "question": "#1. Bir modelin ya da sistemin parçaları birbiriyle çok sayıda yoldan etkileştiğinde; hiyerarşi, gelişme ve kolektif dinamiğe ilişkin yerel kurallara bağlı, gelişigüzel ve doğrusal olmayan bir davranış ortaya çıkar. Bu davranışa ne denir?",
+    "question": "#1. -----, bir sistem veya modelin ait bileşenlerinin pek çok yolla etkileşimde olduğu ve doğrusal olmayan, gelişigüzel, kolektif dinamiğe, hiyerarşiye ve gelişime yönelik yerel kuralları izleyen davranışı olarak nitelendirilir.\nYukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
       "Yaratıcı düşünce",
       "Açık sistemler",
@@ -664,7 +664,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:20",
-    "question": "#19. Dünya genelinde ortak bir sembol dili kurmayı hedefleyen, kullanım alanı çok geniş uluslararası iletişim sistemi hangisidir?",
+    "question": "#19. Tüm dünyada ortak bir sembol dili oluşturmak adıyla tasarlanmış oldukça geniş kullanım alanlarına yayılan uluslararası iletişim sistemi aşağıdakilerden hangisidir?",
     "options": [
       "A4 ve A3",
       "Logometre",
@@ -677,7 +677,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:21",
-    "question": "#20. İnsanla makine arasındaki fiziksel ve grafik etkileşimin tümünü sezgisel, kolay ve verimli kılmayı amaçlayan, XEROX PARC gibi laboratuvarlarda yürütülen çalışmaların adı nedir?",
+    "question": "#20. XEROX PARC ve benzeri laboratuvarlarda yapılan, temel amacı makineler ve insanlar arasında olan tüm grafik ve fiziksel etkileşimleri verimli, kolay ve sezgisel hale getirmek olan çalışmalara ne ad verilir?",
     "options": [
       "Taşınabilir Dosya Formatı (PDF)",
       "Etkileşim Parkı (EP)",
@@ -690,11 +690,11 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:3",
-    "question": "#2. Atina'da bulunan Parthenon Tapınağı hangi oran temel alınarak ölçülendirilmiştir?",
+    "question": "#2. Atina’daki ünlü Parthenon Tapınağı’nın ölçüleri aşağıdaki oran türlerinden hangisine dayandırılmıştır?",
     "options": [
       "Simetrik oran",
       "Modüler oran",
-      "Sütun oranı",
+      "Sütün oranı",
       "Grid sistemi",
       "Altın oran"
     ],
@@ -703,7 +703,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:4",
-    "question": "#3. Seri tasarıma dair aşağıdaki ifadelerden hangisi ya da hangileri doğrudur?\nI. Markanın kimlik bütünlüğünü korur, ürün gruplarına görsel tutarlılık ve devamlılık kazandırır; tüketici alışkanlıkları bakımından da olumludur.\nII. Tasarımcının kararları ürünün içeriğine, markasına ve bağlı bulunduğu kuruma göre şekillenir.\nIII. Köklü markaların oturmuş kimliğine aidiyet değeri kazandırmaz.",
+    "question": "#3. I. Seri tasarım anlayışı, bir markanın kimlik bütünlüğünü koruyup marka altında çıkan ürün gruplarının (veya serisinin) görsel tutarlılığını ve devamlılığını sağlar. Bu metot, tüketici alışkanlıkları açısından olumlu bir hamledir.\nII. Seri tasarım mantığı doğrultusunda tasarımcının vereceği tüm kararlar, tasarımı yapılacak ürünün markasına, ait olduğu kuruma ve içeriğine bağlıdır.\nIII. Seri tasarım yaklaşımının köklü bir markanın yerleşmiş olan kimliğine aidiyet değeri katmada katkısı yoktur.\nSeri tasarım ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
     "options": [
       "Yalnız I",
       "Yalnız II",
@@ -716,7 +716,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:5",
-    "question": "#4. Haritaya aktarılacak alanı küçültme ya da büyütme işleminin adı nedir?",
+    "question": "#4. Haritada yansıtılacak alanın büyütme ve küçültme işlemine ne ad verilir?",
     "options": [
       "Ölçümleme",
       "UX",
@@ -729,7 +729,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:6",
-    "question": "#5. 1961'de ziyarete açılan ve 37 yıl boyunca kapanmayan, soyut bir alan olan matematiği izleyiciyle etkileşim kurarak anlatan sergiyi kim tasarlamıştır?",
+    "question": "#5. Tamamen soyut bir kavram olan matematik üzerine anlatımlar içeren, izleyiciyle etkileşimin öne çıktığı, 1961’de açılıp tam 37 yıl açık kalan serginin tasarımcısı aşağıdakilerden hangisidir?",
     "options": [
       "Simon ve Garfunkel",
       "Charles ve Ray Eames",
@@ -742,7 +742,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:7",
-    "question": "#6. Bir veya birden çok sunum için önceden kurulan, değişik boyutlarda malzemelerden oluşan, kendi başına işleyebilen, geliştirilebilir ve esnek yapılara ne denir?",
+    "question": "#6. Sunum ya da sunumlara yönelik önceden hazırlanmış, tek başına çalışan, esnek ve geliştirilebilme özelliği bulunan, farklı boyutta materyallerden hazırlanan yapılara ne ad verilir?",
     "options": [
       "Portfolyo sistemi",
       "Grid sistemi",
@@ -755,20 +755,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:8",
-    "question": "#7. Sergi türlerine dair aşağıdaki ifadelerden hangisi ya da hangileri doğrudur?\nI. Sanatçı, kişisel sergide çalışmalarını derinlemesine gösterme imkânı bulur.\nII. Karma sergide sanatçılar bütün eserlerini birden sergileyebilir.\nIII. Temalı sergi, belirli tema ve fikirlerin araştırılmasına ortam hazırlayarak entelektüel diyaloğu ve eleştirel düşünmeyi destekler.",
+    "question": "#7. I. Kişisel sergiler, sanatçılara çalışmalarını derinlemesine sergileme fırsatı sunar.\nII. Karma sergiler, sanatçıların tüm eserlerini aynı anda sergilemelerine olanak tanır.\nIII. Temalı sergiler, sanatçılara belirli fikirleri veya temaları keşfetmeleri için bir platform sağlayarak eleştirel düşünmeyi ve entelektüel diyaloğu teşvik eder.\nSergi türleri ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
     "options": [
       "Yalnız I",
       "Yalnız II",
       "I ve III",
       "II ve III",
-      "I, II ve III"
+      "I, II, III"
     ],
     "answer": "C",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:9",
-    "question": "#8. Las Vegas'taki Tüketici Elektroniği Fuarı (CES) ile Uluslararası Otomobil Fuarı hangi sergi türüne girer?",
+    "question": "#8. Uluslararası Otomobil Fuarı ve Las Vegas’ta düzenlenen Tüketici Elektroniği Fuarı (CES) aşağıdaki sergi türlerinden hangisine bir örnektir?",
     "options": [
       "Karma",
       "Kişisel",
@@ -781,7 +781,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:10",
-    "question": "#9. Bilim, felsefe, politika ve savaş üzerine öncü ve radikal yazarların kurgu dışı metinlerini bir araya getiren, David Pearson tasarımı Great Ideas dizisi \"sistem içerisinde serbestlik\" anlayışının başarılı bir örneğidir. Bu diziyi hangi yayınevi çıkarmıştır?",
+    "question": "#9. David Pearson tarafından tasarlanan Great Ideas serisi “sistem içerisinde serbestlik” tanımının en iyi örneklerinden sayılabilir. Seri, felsefe, politika, bilim ve savaş gibi konuları içeren, radikal, öncü ve geleceği öngören yazarların ürettiği kurgusal olmayan metinleri içerir.\nYukarıdaki paragrafta anlatılan tasarımlar aşağıdaki hangi yayınevi tarafından üretilmiştir?",
     "options": [
       "Penguin Books",
       "D&R",
@@ -794,7 +794,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:11",
-    "question": "#10. Uğur Tanyeli'nin editörlüğünde ilk kez Şubat 1989'da çıkan, önceleri Arredamento Dekorasyon, daha sonra Arredamento Mimarlık adını taşıyan derginin kapaklarını hangi ünlü grafik tasarımcı hazırlamıştır?",
+    "question": "#10. Editörlüğünü Uğur Tanyeli’nin yaptığı ve ilk sayısı Şubat 1989 yılında yayımlanan (önce Arredamento Dekorasyon, 1989’dan itibaren ise Arredamento Mimarlık) dergilerin kapak tasarımlarını üstlenen ünlü grafik tasarımcı aşağıdakilerden hangisidir?",
     "options": [
       "Yurdaer Altıntaş",
       "Esen Karol",
@@ -807,7 +807,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:12",
-    "question": "#11. Aşağıdakilerden hangisi ya da hangileri tasarlanırken altın orana başvurulmuştur?\nI. Parthenon Tapınağı\nII. Albert Dürer'in alfabe sistemleri\nIII. Orta Çağ'a ait birçok el yazmasının kenar boşlukları ve sütunları",
+    "question": "#11. I. Parthenon Tapınağında\nII. Albert Dürer'in tasarladığı alfabe sistemlerinde\nIII. Orta Çağ el yazmalarının pek çoğunun sütün ve kenar boşluklarının belirlenmesinde\nYukarıdakilerden hangisi/hangilerinin tasarımında altın orandan faydalanılmıştır?",
     "options": [
       "Yalnız I",
       "Yalnız II",
@@ -820,7 +820,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:13",
-    "question": "#12. Çok sayfalı bir tasarımda karşılıklı iki sayfanın grid çizgileri birbirinden farklı yerleştiriliyorsa hangi düzenleme biçimi kullanılmış olur?",
+    "question": "#12. Çoklu sayfa tasarımlarında, karşılıklı sayfalardaki grid çizgi yerleşimlerinin birbirinden farklı kullanıldığı sayfa düzenleme biçimi aşağıdakilerden hangisidir?",
     "options": [
       "Simetrik grid",
       "Modüler grid",
@@ -833,7 +833,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:14",
-    "question": "#13. Harf hatlarının uçlarında yer alan yatay çıkıntılar nasıl adlandırılır?",
+    "question": "#13. Bir yazı karakterinin hatlarının uç yapısında bulunan yatay çıkıntılara ne ad verilir?",
     "options": [
       "Grid",
       "Modül",
@@ -846,7 +846,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:15",
-    "question": "#14. Sayfada gridin dışında kalan, iç çevreyi saran ve sayfa numarası koymaya en elverişli olan negatif boşluklar nasıl adlandırılır?",
+    "question": "#14. Sayfanın iç çevresinde bulunan, gridin dışında kalan ve sayfa numaralarını yerleştirmek için en uygun alan olan negatif boşluklara ne ad verilir?",
     "options": [
       "Modül",
       "Kenar boşlukları",
@@ -859,7 +859,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:16",
-    "question": "#15. Harflerin kapalı alan boşlukları, x-yüksekliği ve hat kalınlığı gibi etkenlere bağlı olan; Futura, Helvetica, Garamond ve Times New Roman gibi karakterlerle örneklenen, yazı karakteri tasarımına ilişkin kavram hangisidir?",
+    "question": "#15. -----, yazı karakterinin tasarımı ile ilgilidir. Yazı karakterinin hat kalınlığı, x-yüksekliği, harflerin kapalı alan boşluklarının tasarımları yazı karakterinin etkileyen faktörlerdendir. Garamond, Times New Roman, Helvetica, Futura gibi yazı karakterleri, bu tür yazı karakterlerine örnek olarak verilebilir.\nYukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tanımlar?",
     "options": [
       "Okunurluk",
       "Ölçü",
@@ -872,7 +872,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:17",
-    "question": "#16. Bir haritadaki çizgi ve renklerin anlamlarını topluca açıklayan bölümün adı nedir?",
+    "question": "#16. Haritada hangi rengin veya çizginin ne anlama geldiğini toplu olarak gösteren açıklama kısmına ne ad verilir?",
     "options": [
       "Kolofon",
       "Sözlük",
@@ -885,9 +885,9 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:18",
-    "question": "#17. Hangi alanda yönlendirme ve işaretleme sistemlerinden yararlanılmaz?",
+    "question": "#17. Aşağıdakilerden hangisi yönlendirme ve işaretleme sistemlerinin kullanıldığı alanlardan biri değildir?",
     "options": [
-      "Kültürel mekânlar",
+      "Kültürel mekanlar",
       "Evlerin içi",
       "Kurum kimlik uygulamaları",
       "Kamusal binalar",
@@ -898,7 +898,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:19",
-    "question": "#18. Ulaşılan yeri isimlik gibi görsel bir işaretle belirten tasarım türü hangisidir?",
+    "question": "#18. ----- varılan noktayı gösteren isimlik, bir başka deyişle görsel işarettir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
       "Ambalaj tasarımı",
       "Sergileme tasarımı",
@@ -911,7 +911,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:2",
-    "question": "#1. Evrensel bir renk dili sunarak tasarımcı ile üretici arasında renk kararlarının doğru verilmesine imkân tanıyan sistem hangisidir?",
+    "question": "#1. Aşağıdakilerden hangisi tasarımcıların, üreticilerle renk konusunda verilen kararları doğru şekilde alabilmesini sağlayan, evrensel bir renk dili ortaya koyan sistemdir?",
     "options": [
       "ISO",
       "Pantone",
@@ -924,7 +924,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:20",
-    "question": "#19. Bilgi panolarına dair aşağıdaki ifadelerden hangisi ya da hangileri doğrudur?\nI. Yerleştirildikleri yer için özel tasarlanan, çerçevesi belirli ürünlerdir.\nII. İçeriklerinin sınırı bellidir; görselleştirme de bu içeriğe göre yapılır.\nIII. Birçok ortamda ve farklı amaçlarla kullanılmaya elverişlidir.\nIV. İçeriği kullanıcının kavrayacağı biçimde görselleştiren bir iletişim aracıdır.",
+    "question": "#19. I. Bilgi panoları, çerçevesi çizilen ve konumlandırıldığı yere özel olarak hazırlanan tasarım ürünleridir.\nII. Taşıdıkları içeriğin sınırları bellidir ve bu içeriğe göre görselleştirilir.\nIII. Bilgi panoları pek çok ortamda pek çok amaçla kullanılabilir.\nIV. Bilgi panoları taşıdığı içeriğin kullanıcının anlayacağı şekilde görselleştirildiği bir iletişim mecrasıdır.\nBilgi panoları ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
     "options": [
       "Yalnız I",
       "Yalnız IV",
@@ -937,7 +937,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:21",
-    "question": "#20. Haritaların başlıca görsel unsurları arasında hangisi bulunmaz?",
+    "question": "#20. Aşağıdakilerden hangisi haritanın başlıca görsel unsurlardan biri değildir?",
     "options": [
       "Sembol ve işaretler",
       "Renk",
@@ -950,7 +950,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:3",
-    "question": "#2. Kullanıcının dijital ya da nesnel bir ürünle ilk karşılaştığı andan son ana kadar yaşadıklarını konu edinen, bilgi düzenlemeyle de yakından ilgili tasarım alanı hangi kısaltmayla anılır?",
+    "question": "#2. Bilgiyi düzenlemekten bahsederken aynı zamanda tasarımın genel bir konusu olan kullanıcı deneyiminden de bahsetmek gerekir. Nesnel veya dijital ürünlerde kullanıcının ürünle karşılaşma anının başından sonuna kadar olan deneyimini konu alan bu alana kullanıcı deneyimi adı verilir.\nYukarıda anlatılan tasarım alanının kısaltması aşağıdakilerden hangisidir?",
     "options": [
       "UX",
       "UI",
@@ -963,20 +963,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:4",
-    "question": "#3. Sistemler türlerine ayrılırken hangi seçenekteki ayrım kullanılmaz?",
+    "question": "#3. Aşağıdakilerden hangisi sistem türlerinden biri değildir?",
     "options": [
       "Fiziksel (Somut) veya Soyut Sistemler",
       "Açık ve Kapalı Sistemler",
       "Uzun ve Kısa Sistemler",
       "Kalıcı ve Geçici Sistemler",
-      "Doğal ve Yapay Sistemler"
+      "Doğal ve Yapay Sistem"
     ],
     "answer": "C",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:5",
-    "question": "#4. Tasarımın temel çalışma alanları sayıldığında hangi seçenek dışarıda kalır?",
+    "question": "#4. Aşağıdakilerden hangisi tasarımın temel çalışma alanları arasında yer almaz?",
     "options": [
       "Endüstriyel tasarım",
       "İç mimarlık",
@@ -989,20 +989,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:6",
-    "question": "#5. Tekrar ve devamlılık taşıyan mecralar için grafik tasarımda seri mantığıyla ürünler hazırlanır. Hangi ürün bu mantığa örnek olmaz?",
+    "question": "#5. Grafik tasarım, doğasında tekrar ve devamlılık içeren mecralarda ürünler sunar.\nYukarıdaki cümleye göre aşağıdaki ifadelerden hangisi bu tür seri tasarım mantığında üretilen ürünlere bir örnek değildir?",
     "options": [
-      "Bir deterjan markasının beyaz ve renkli çamaşır ürünlerinin, küçük etiket farklarıyla ayrılması",
-      "Bir yayınevinin yazarlarına ait kitapların, baştan belirlenmiş şablonlara göre yapılan kapakları",
-      "Tek bir çikolata markasının sade, fındıklı ve bademli ambalajları",
-      "Bir tiyatronun değişik oyunları için hazırlanan afişler",
-      "Tanınmış bir beyaz eşya markasının logotype'ı"
+      "Beyazlar için olan bir çamaşır deterjanı markasının renkliler için olan ürününü birbirinden ayırt edebilmemiz için etiketinde küçük farklar taşıması.",
+      "Bir yayınevine bağlı yazarların kitapları, önceden karar verilmiş belli şablonlar dâhilinde tasarlanmış kapakları.",
+      "Aynı marka çikolata ambalajının bademli, fındıklı ve sade çeşitleri.",
+      "Bir tiyatro salonunun farklı oyunları tanıtan afişleri.",
+      "Ünlü bir beyaz eşya markasının logotype tasarımı."
     ],
     "answer": "E",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:7",
-    "question": "#6. Bütün olayların önceden tam olarak kestirilebildiği, belli bir andaki durumu bilindiğinde sonraki durumunun da rahatça öngörülebildiği sisteme ne ad verilir?",
+    "question": "#6. ----- bir sistem, tüm olayların oluşumunun tamamen tahmin edilebilir olduğu sistemdir. Belirli bir zamandaki sistem durumunun açıklamasını alırsak, bir sonraki durum kolayca tahmin edilebilir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
       "Olasılıkçı",
       "Fiziksel",
@@ -1015,7 +1015,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:8",
-    "question": "#7. \"Pat Metheny Trio 99 → 00\" albümünün kapağında görülen \"sonsuz olasılıklı sistem\" kimin tasarımıdır?",
+    "question": "#7. [Görsel: albüm kapağı]\n\"Pat Metheny Trio 99 → 00\" albüm kapağındaki \"sonsuz olasılıklı sistem\" aşağıdaki tasarımcılardan hangisi tarafından tasarlanmıştır?",
     "options": [
       "Stefan Sagmeister",
       "Umut Altıntaş",
@@ -1028,7 +1028,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:9",
-    "question": "#8. Penguin Books kapaklarının dünyaca bilinen kimliğini ilk defa standartlaştıran İsviçreli tasarımcı kimdir?",
+    "question": "#8. Penguin Books’un dünyaca tanınan kapak kimliğine ilk kez bir standart getiren İsviçreli tasarımcı aşağıdakilerden hangisidir?",
     "options": [
       "Milton Glaser",
       "Jan Tschichold",
@@ -1041,7 +1041,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:10",
-    "question": "#9. Çoğunlukla kurumun adından oluşan ve kurumu, ürünü veya hizmeti temsil etmek üzere sistemli biçimde kullanılan tipografik ögeye ne denir?",
+    "question": "#9. Bir kurumu, ürünü ya da hizmeti simgelemesi amacıyla sistematik olarak kullanılan ve genellikle kurumun adı olan tipografik eleman aşağıdakilerden hangisidir?",
     "options": [
       "Majüskül",
       "Tasarım",
@@ -1054,7 +1054,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:11",
-    "question": "#10. Sergileme tasarımında sanatsal, ticari ya da kavramsal bir mesajın izleyiciye ulaştırılması istenir; bu içerik bir kompozisyon yazar gibi planlanıp üzerinde çalışılmalıdır. Sözü edilen kavram hangisidir?",
+    "question": "#10. Sergileme tasarımında -----, kavramsal, sanatsal ya da ticari düzlemde izleyiciye iletilmesi istenen mesajdır. Üzerinde çalışılması ve bir kompozisyon kaleme alır gibi planlanması gereken içeriktir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
       "anlatı",
       "mizanpaj",
@@ -1067,7 +1067,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:12",
-    "question": "#11. \"USAir\" ve \"Türk Hava Yolları\" adları, kurumun yaptığı işi doğrudan anlatır. Bu adlar hangi isim türüne girer?",
+    "question": "#11. Bir kurumun adının “Türk Hava Yolları” veya “USAir” gibi doğrudan yaptığı işi yansıtması aşağıdaki hangi isim türüne örnektir?",
     "options": [
       "Birleşim ismi",
       "Anlamsız isim",
@@ -1080,33 +1080,33 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:13",
-    "question": "#12. \"Duyarlı logo (responsive logo)\" ne demektir?",
+    "question": "#12. Aşağıdakilerden hangisi “duyarlı logo (responsive logo)” kavramının tanımıdır?",
     "options": [
-      "Kurumun yalnızca dijital mecralarda yer verdiği logo",
-      "Ortam değişse de hiç değişmeyen, sabit logo",
-      "Kimlik yapısının sürekliliğini koruyup tutarlı biçimde dönüşebilen kurumsal semboller",
-      "Ürün ambalajına özgü logo biçimi",
-      "Rengi değişebilen dinamik logolar"
+      "Kurumun sadece dijital ortamlarda kullandığı logodur.",
+      "Farklı ortamlarda sabit kalan, değişmez logo türüdür.",
+      "Aynı kimlik yapısının sürekliliğini sağlayarak tutarlı şekilde dönüşen kurumsal sembollerdir.",
+      "Ürün ambalajlarında kullanılan özel logo biçimidir.",
+      "Renk değiştirebilen dinamik logolardır."
     ],
     "answer": "C",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:14",
-    "question": "#13. Formlarda kullanıcıya nazik ve iş birliğine açık bir dille seslenmenin örneği hangisidir?",
+    "question": "#13. Aşağıdakilerden hangisi form tasarımında kullanıcıya karşı nezaketli ve iş birliğine açık bir dil kullanımına örnektir?",
     "options": [
-      "Boşlukların doldurulması gerekir.",
-      "Formun tümünün doldurulması zorunludur.",
-      "Lütfen boşlukları doldurunuz.",
-      "Bilgisi eksik olan formlar işleme konmaz.",
-      "Boşluğu eksik bırakmadan doldur."
+      "Aşağıdaki boşluklar doldurulmalı.",
+      "Formun tamamını doldurmak zorunludur.",
+      "Lütfen aşağıdaki boşlukları doldurunuz.",
+      "Eksik bilgi verilen formlar işleme alınmaz.",
+      "Boşluğu eksiksiz doldur."
     ],
     "answer": "C",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:15",
-    "question": "#14. Tipografi uygulamasını iyi bilen ve yazıyı kullanarak tasarım yapan kişiye ne denir?",
+    "question": "#14. Yazıyla tasarım yapan ve tipografi pratiği hakkında iyi bir çalışma bilgisine sahip olan kişilere ne ad verilir?",
     "options": [
       "Afiş tasarımcısı",
       "Tipograf",
@@ -1119,46 +1119,46 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:16",
-    "question": "#15. Kutu formları doğru anlatan seçenek hangisidir?",
+    "question": "#15. Kutu formlar ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
     "options": [
-      "Baştan sona yazışma dilinden oluşur.",
-      "Yazı alanlarıyla kodlama alanları bir aradadır.",
-      "Kullanıcının serbest metin yazması beklenir.",
-      "Açık uçlu sorular için çizgili alanlar içerir.",
-      "Yatay veya dikey kutulardan oluşan cevap alanları işaretlemeye elverişlidir."
+      "Tamamı yazışma diliyle oluşturulur.",
+      "Kodlama alanları ve yazı alanları birlikte bulunur.",
+      "Kullanıcıdan serbest metinle yanıt bekler.",
+      "Soruların açık uçlu biçimde yanıtlandığı çizgili alanlara sahiptir.",
+      "Cevap alanları dikey veya yatay kutulardan oluşur, işaretlemeye uygundur."
     ],
     "answer": "E",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:17",
-    "question": "#16. Stil rehberine ilişkin hangi bilgi doğrudur?",
+    "question": "#16. Stil rehberi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
     "options": [
-      "Kurumsal yazılım kodlarını geliştirmeye yarayan kapalı bir sistemdir.",
-      "Ürünlerin fiyat politikası bu son aşamada belirlenir.",
-      "Kullanıcı davranışını kontrol ve tahmin etmeyi kapsar.",
-      "Markanın renk skalası, tipografi tercihleri, fotoğraf kullanımı ve layout (grafik düzen) önerileri gibi kararlar bu aşamada alınır.",
-      "Donanım sistemleri bu aşamada hayata geçirilir."
+      "Kurumsal yazılım kodlarını geliştirmekte yararlanılan kapalı bir sistemdir.",
+      "Ürün fiyat politikalarını belirlemek bu son aşamaya dahildir.",
+      "Kullanıcı davranışlarını tahmin etmek kontrol etmek gibi davranışları içerir.",
+      "Marka ile ilgili tipografik kullanım tercihleri, renk skalaları, layout(grafik düzen) önerileri, fotoğraf kullanımı gibi kararlar bu aşamada verilir.",
+      "Donanım sistemleri bu aşamada gerçekleşir."
     ],
     "answer": "D",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:18",
-    "question": "#17. Resmî yazı tasarımında hiyerarşi ilkesi ne işe yarar?",
+    "question": "#17. Aşağıdakilerden hangisi resmî yazıların tasarımında kullanılan hiyerarşi ilkesinin işlevidir?",
     "options": [
-      "Görsel ögeleri önemine göre sıralayıp bilgiyi düzenler",
-      "Biçim ve renkleri gelişigüzel dizer",
-      "Bilgiye erişimi güçleştirip dikkat toplar",
-      "Daha çok sayıda yazı karakteri kullanılmasını sağlar",
-      "Yazıyı sayfaya asimetrik biçimde dağıtır"
+      "Görsel öğelerin önem sırasını belirleyerek bilgiyi düzenlemek",
+      "Renk ve biçim unsurlarını rastgele sıralamak",
+      "Bilgiye ulaşımı zorlaştırarak dikkat çekmek",
+      "Yazı karakterlerinin çeşitliliğini artırmak",
+      "Yazının sayfa içinde asimetrik biçimde dağılmasını sağlamak"
     ],
     "answer": "A",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:19",
-    "question": "#18. Hayley Hughes'un Tasarım Sistemleri Piramidi'nde en üst katmanda aşağıdakilerden hangileri bulunur?\nI. Hikâyeler\nII. Değerler\nIII. Bileşenler",
+    "question": "#18. I. Hikayeler\nII. Değerler\nIII. Bileşenler\nYukarıdakilerden hangileri Hayley Hugher’ın Tasarım Sistemleri Piramidinde en üst katmanında yer alan ilkelerdendir?",
     "options": [
       "Yalnız I",
       "Yalnız II",
@@ -1171,7 +1171,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:2",
-    "question": "#1. Tasarımın temel çalışma alanları sayıldığında hangi seçenek dışarıda kalır?",
+    "question": "#1. Aşağıdakilerden hangisi tasarımın temel çalışma alanları arasında yer almaz?",
     "options": [
       "Moda tasarımı",
       "Endüstriyel tasarım",
@@ -1184,7 +1184,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:20",
-    "question": "#19. Dünya genelinde ortak bir sembol dili kurmayı hedefleyen, kullanım alanı çok geniş uluslararası iletişim sistemi hangisidir?",
+    "question": "#19. Tüm dünyada ortak bir sembol dili oluşturmak adıyla tasarlanmış oldukça geniş kullanım alanlarına yayılan uluslararası iletişim sistemi aşağıdakilerden hangisidir?",
     "options": [
       "Grid sistemi",
       "Logometre",
@@ -1197,20 +1197,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:21",
-    "question": "#20. Skemorfik tasarımın temelinde hangi amaç yatar?",
+    "question": "#20. Aşağıdakilerden hangisi skemorfik tasarım yaklaşımının temel amacıdır?",
     "options": [
-      "Arayüzlerde bütünüyle soyut biçimleri özendirmek",
-      "Donanımı daha sade tasarlamak",
-      "Tipografik kontrastla görsel hiyerarşiyi kuvvetlendirmek",
-      "Yeni dijital dünyada kullanıcıların yabancılık çekmesini önlemek",
-      "Fiziksel dünyayı geri çevirip dijital estetiği vurgulamak"
+      "Arayüzlerde tamamen soyut biçimlerin kullanımını teşvik etmek",
+      "Donanım tasarımını sadeleştirmek",
+      "Görsel hiyerarşiyi tipografik kontrastlarla güçlendirmek",
+      "Kullanıcıların yeni dijital dünyada kendilerini yabancı hissetmemelerini sağlamak",
+      "Fiziksel dünyayı reddederek dijital estetiği öne çıkarmak"
     ],
     "answer": "D",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:3",
-    "question": "#2. Metis Yayınları'nın \"Ötekini Dinlemek\" dizisinin kapaklarını hangi tasarımcı hazırlamıştır?",
+    "question": "#2. Metis Yayınlarının \"Ötekini Dinlemek\" adlı yayın serisinin kapak tasarımını yapan tasarımcı aşağıdakilerden hangisidir?\n[Görsel: serinin kitap kapaklarının fotoğrafı]",
     "options": [
       "Bülent Erkmen",
       "Yetkin Başarır",
@@ -1223,9 +1223,9 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:4",
-    "question": "#3. Haritaya aktarılacak alanı küçültme ya da büyütme işleminin adı nedir?",
+    "question": "#3. Haritada yansıtılacak alanın büyütme ve küçültme işlemine ne ad verilir?",
     "options": [
-      "Ölçeklendirme",
+      "Ölçekleme",
       "Bilgilendirme",
       "Yönlendirme",
       "UX",
@@ -1236,9 +1236,9 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:5",
-    "question": "#4. Atina'da bulunan Parthenon Tapınağı hangi oran temel alınarak ölçülendirilmiştir?",
+    "question": "#4. Atina’daki ünlü Parthenon Tapınağı’nın ölçüleri aşağıdaki oran türlerinden hangisine dayandırılmıştır?",
     "options": [
-      "Sütun oranı",
+      "Sütün oranı",
       "Modüler oran",
       "Simetrik oran",
       "Grid sistemi",
@@ -1249,20 +1249,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:6",
-    "question": "#5. Klasik sergilemeyle karşılaştırıldığında modern sergilemenin ayırt edici yönü nedir?",
+    "question": "#5. Modern sergileme yöntemleri aşağıdaki hangi özelliğiyle klasik sergilemeden ayrılır?",
     "options": [
-      "Sadece cam vitrinlerden yararlanması",
-      "İzleyiciyi sürecin etkin bir parçası yapması",
-      "Açıklamaları tek dilde vermesi",
-      "Nesneleri hiçbir metinle desteklememesi",
-      "Mekânı kişisel estetik kaygılara göre düzenlemesi"
+      "Yalnızca cam vitrinlerin kullanılmasıyla",
+      "İzleyiciyi aktif olarak sürece katmasıyla",
+      "Tek dilde açıklamalar yapılmasıyla",
+      "Nesnelerin hiçbir şekilde metinle desteklenmemesiyle",
+      "Mekânın kişisel estetik kaygılarla düzenlenmesiyle"
     ],
     "answer": "B",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:7",
-    "question": "#6. Sergileme tasarımını başlattığı kabul edilen \"Sovyet Pavyonu\" hangi tasarımcının eseridir?",
+    "question": "#6. Sergileme tasarımının başlangıcı kabul edilen “Sovyet Pavyonu” aşağıdaki tasarımcılardan hangisine aittir?",
     "options": [
       "El Lissitzky",
       "Ai Weiwei",
@@ -1275,20 +1275,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:8",
-    "question": "#7. Hangi seçenek sanat sergilerinin amaçları arasında sayılmaz?",
+    "question": "#7. Aşağıdakilerden hangisi sanat sergilerinin amaçlarından biri değildir?",
     "options": [
-      "Sanatçıların eserlerinin tanınmasına katkı vermek",
-      "Gelişme aşamasındaki sanatçılara eserlerini gösterebilecekleri bir ortam sunmak",
-      "Değişik geçmişlerden gelen kişileri sanat çevresinde buluşturup entelektüel ve kültürel diyaloğu beslemek",
-      "Çeşitli sanat stilleri ve akımları konusunda halkı bilgilendirmek",
-      "Sergiyi gezen herkesi profesyonel sanatçıya dönüştürmek"
+      "Sanatçıların çalışmalarını tanıtmaya hizmet etmek",
+      "Gelişmekte olan sanatçılara çalışmalarını sergilemeleri için bir platform sağlamak",
+      "Farklı geçmişlere sahip insanları sanatla ilgilenmeleri için bir araya getirerek kültürel ve entelektüel diyaloğun gelişmesine katkıda bulunmak",
+      "Halkı farklı sanat akımları ve stilleri hakkında bilgilendirmek",
+      "Her izleyicinin profesyonel sanatçı olmasını sağlamak"
     ],
     "answer": "E",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:9",
-    "question": "#8. Rekabette öne geçmek, değişen dünyaya ayak uydurmak ve hedef kitlesiyle bağını tazelemek isteyen bir kurumun mevcut kimliği üzerinde yürüttüğü süreç hangisidir?",
+    "question": "#8. Bir kurumun var olan kimliğinin hedef kitleyle kurduğu ilişkiyi güncellemek, değişen dünyaya uyum sağlamak ve rekabet avantajı elde etmek amacıyla yürüttüğü süreç aşağıdakilerden hangisidir?",
     "options": [
       "Kurumsal İletişim",
       "Görsel Kodlama Yenileme",
@@ -1301,20 +1301,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:10",
-    "question": "#9. \"Penguin Books Great Ideas\" dizisi tasarlanırken hangi ilkeye uyulmuştur?",
+    "question": "#9. Aşağıdakilerden hangisi “Penguin Books Great Ideas” serisinin tasarım ilkelerinden biridir?",
     "options": [
-      "Logoya yer vermemek",
-      "Kapakları birbirinden bağımsız ve rastlantısal yapmak",
-      "Sadece illüstrasyondan yararlanmak",
-      "Sistemin içinde serbest davranmak",
-      "Yalnızca siyah beyaz çalışmak"
+      "Logo kullanılmaması",
+      "Her kapağın rastlantısal ve bağımsız olması",
+      "Yalnızca illüstrasyon kullanılması",
+      "Sistem içerisinde serbestlik anlayışı",
+      "Sadece siyah beyaz tasarımlar kullanılması"
     ],
     "answer": "D",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:11",
-    "question": "#10. Uğur Tanyeli'nin editörlüğünde ilk kez Şubat 1989'da çıkan, önceleri Arredamento Dekorasyon, daha sonra Arredamento Mimarlık adını taşıyan derginin kapaklarını hangi ünlü grafik tasarımcı hazırlamıştır?",
+    "question": "#10. Editörlüğünü Uğur Tanyeli’nin yaptığı ve ilk sayısı Şubat 1989 yılında yayımlanan (önce Arredamento Dekorasyon, 1989’dan itibaren ise Arredamento Mimarlık) dergilerin kapak tasarımlarını üstlenen ünlü grafik tasarımcı aşağıdakilerden hangisidir?",
     "options": [
       "Yurdaer Altıntaş",
       "Yeşim Demir",
@@ -1327,20 +1327,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:12",
-    "question": "#11. Sayfa tasarımında grid hangi amaçla kullanılır?",
+    "question": "#11. Aşağıdakilerden hangisi grid'in sayfa tasarımına dâhil edilme amacıdır?",
     "options": [
-      "Sadece tipografiyle ilgili seçimleri belirlemek",
-      "Yazılımın yerini almak",
-      "Sayfada düzen kurup devamlılık duygusu oluşturmak",
-      "Daha az görsel öge kullanmak",
-      "Baskı öncesi prova yapmak"
+      "Yalnızca tipografik seçimleri belirlemek",
+      "Yazılım kullanımının yerine geçmek",
+      "Sayfa tasarımına düzen getirip devamlılık hissi yaratmak için",
+      "Görsel eleman kullanımını azaltmak",
+      "Baskı öncesi prova"
     ],
     "answer": "C",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:13",
-    "question": "#12. Grid sistemini mimarlıkta en etkili kullananlardan biri olan ve altın oranı 1946'da kendi geliştirdiği \"Modulor\" sistemine uygulayan İsviçreli mimar kimdir?",
+    "question": "#12. Mimari alanında grid sistemini en etkili biçimde kullanan isimlerin başında gelen ve 1946 yılında altın oranı kendi tanımladığı “Modüler (Modulor)” tasarım sistemine uyarlayan İsviçreli mimar aşağıdakilerden hangisidir?",
     "options": [
       "Le Corbusier",
       "Frank Gehry",
@@ -1353,12 +1353,12 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:14",
-    "question": "#13. Rahat okunabilmesi için bir satırda kaç kelime bulunması önerilir?",
+    "question": "#13. Bir satırda uygun okuturluk için önerilen kelime sayısı aralığı aşağıdakilerden hangisidir?",
     "options": [
       "1-2",
       "3-4",
       "4-6",
-      "7-10",
+      "7–10",
       "10-14"
     ],
     "answer": "D",
@@ -1366,20 +1366,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:15",
-    "question": "#14. Çok parçalı işlerde grid kullanmak tasarımcıya ne kazandırır?",
+    "question": "#14. Aşağıdakilerden hangisi gridin çok parçalı tasarım ürünlerinde tasarımcıya sağladığı avantajlardan biridir?",
     "options": [
-      "Değişik yazılım efektleri ekleme",
-      "Düzenli, birbirini izleyen kompozisyonlar oluşturma",
-      "Okunurluğun azalması",
-      "Rengin sabitlenmesi",
-      "Baskının ucuzlaması"
+      "Farklı yazılım efektleri eklemek",
+      "Düzen getirerek ardışık kompozisyonlar kurmak",
+      "Okunurluğu düşürmek",
+      "Rengi sabitlemek",
+      "Baskı maliyetini düşürmek"
     ],
     "answer": "B",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:16",
-    "question": "#15. Harf hatlarının uçlarında yer alan yatay çıkıntılar nasıl adlandırılır?",
+    "question": "#15. Bir yazı karakterinin hatlarının uç yapısında bulunan yatay çıkıntılara ne ad verilir?\n[Görsel: uçlarındaki çıkıntılar kırmızı daireyle işaretlenmiş R harfi]",
     "options": [
       "Grid",
       "Modulor",
@@ -1392,20 +1392,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:17",
-    "question": "#16. Yönlendirme sistemleri temelde neyi hedefler?",
+    "question": "#16. Aşağıdakilerden hangisi yönlendirme sistemlerinin temel amacıdır?",
     "options": [
-      "İnsanların bulundukları çevreden daha çabuk ayrılmasını",
-      "Estetik bir görüntü elde etmeyi",
-      "Mekânları daha küçük hâle getirmeyi",
-      "Reklam için alan açmayı",
-      "İnsanların mekânda doğru biçimde hareket etmesini kolaylaştırmayı"
+      "İnsanların çevreyi daha hızlı terk etmesini sağlamak",
+      "Estetik bir görünüm sağlamak",
+      "Mekânları küçültmek",
+      "Reklam alanı oluşturmak",
+      "İnsanların mekân içinde doğru hareket etmelerini kolaylaştırmak"
     ],
     "answer": "E",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:18",
-    "question": "#17. Yönlendirme ve işaretleme tasarımı incelenirken hangi alan kapsam dışında kalır?",
+    "question": "#17. Aşağıdakilerden hangisi yönlendirme ve işaretleme tasarımlarının incelendiği alanlardan biri değildir?",
     "options": [
       "Kültürel Mekânlar",
       "Kent",
@@ -1418,7 +1418,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:19",
-    "question": "#18. Ulaşılan yeri isimlik gibi görsel bir işaretle belirten tasarım türü hangisidir?",
+    "question": "#18. ----- varılan noktayı gösteren isimlik, bir başka deyişle görsel işarettir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
       "Haritalandırma tasarımı",
       "İşaretleme tasarımı",
@@ -1431,7 +1431,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:2",
-    "question": "#1. Kişi (kullanıcı) ile insan eliyle yapılmış çevrenin etkileşimine odaklanan; işlevsel, estetik, kültürel, toplumsal ve bağlamsal yönleri gözeten bir disiplin biçimindeki tasarım tanımı hangi kuruma aittir?",
+    "question": "#1. Tasarımı “estetik, işlevsel, bağlamsal, kültürel ve toplumsal hususları dikkate alarak, bir kişi (bir kullanıcı) ile insan yapımı çevre arasındaki etkileşime odaklanan bir çalışma ve uygulama disiplini” olarak tanımlayan kurum aşağıdakilerden hangisidir?",
     "options": [
       "Grafik Tasarımcılar Meslek Kuruluşu (GMK)",
       "Uluslararası Tasarım Konseyi (ICoD)",
@@ -1444,20 +1444,20 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:20",
-    "question": "#19. Bilgi panosu tasarımının kolay takip edilebilmesi için yapılması gereken en önemli işlerden biri hangisidir?",
+    "question": "#19. Aşağıdakilerden hangisi bilgi panoları tasarımın rahat takip edilmesi için yapılması gereken en önemli işlemlerden biridir?",
     "options": [
-      "İçerik aşamasında derlenen ham metinleri öz ve kısa hâle getirmek",
-      "Uygun mali tabloyu hesaplamak",
-      "Sembol tasarımının dilini geliştirmek",
-      "Haritaları ölçeklendirmek",
-      "Doğru kaynaklarla görüşmek"
+      "İçerik aşamasında toplanan ham metinlerin kısa ve öz metinlere dönüştürülmesi",
+      "Uygun mali tablonun hesaplanması",
+      "Sembol tasarımının dilinin geliştirilmesi",
+      "Haritaların ölçeklendirilmesi",
+      "Doğru kaynaklar ile görüşülmesi"
     ],
     "answer": "A",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:21",
-    "question": "#20. Bir haritadaki çizgi ve renklerin anlamlarını topluca açıklayan bölümün adı nedir?",
+    "question": "#20. Haritada hangi rengin veya çizginin ne anlama geldiğini toplu olarak gösteren açıklama kısmına ne ad verilir?",
     "options": [
       "Kolofon",
       "Sözlük",
@@ -1470,7 +1470,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:3",
-    "question": "#2. Somut, yani fiziksel sistemlere hangi seçenek örnek gösterilebilir?",
+    "question": "#2. Aşağıdakilerden hangisi Fiziksel (somut) sistemlere bir örnektir?",
     "options": [
       "Fikir fırtınası",
       "Ekonomik modeller",
@@ -1483,7 +1483,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:4",
-    "question": "#3. Kâğıt ölçüleri için tasarımcıların sık başvurduğu standart hangisidir?",
+    "question": "#3. Aşağıdakilerden hangisi tasarımcıların sıklıkla kullandığı kağıt ölçüsü standardıdır?",
     "options": [
       "ISO216",
       "ISO528",
@@ -1496,7 +1496,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:5",
-    "question": "#4. Bir modelin ya da sistemin parçaları birbiriyle çok sayıda yoldan etkileştiğinde; hiyerarşi, gelişme ve kolektif dinamiğe ilişkin yerel kurallara bağlı, gelişigüzel ve doğrusal olmayan bir davranış ortaya çıkar. Bu davranışa ne denir?",
+    "question": "#4. -----, bir sistem veya modelin ait bileşenlerinin pek çok yolla etkileşimde olduğu ve doğrusal olmayan, gelişigüzel, kolektif dinamiğe, hiyerarşiye ve gelişime yönelik yerel kuralları izleyen davranışı olarak nitelendirilir.\nYukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
     "options": [
       "Yaratıcı düşünce",
       "Kompozisyon",
@@ -1509,7 +1509,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:6",
-    "question": "#5. Aşağıdakilerden hangileri açık sistem örneğidir?\nI. Ekosistemler\nII. Ekonomi\nIII. Matematiksel denklemler\nIV. Sosyal sistemler",
+    "question": "#5. I. Ekosistemler\nII. Ekonomi\nIII. Matematiksel denklemler\nIV. Sosyal sistemler\nYukarıdakilerden hangileri açık sistemlere örnektir?",
     "options": [
       "Yalnız I",
       "I ve II",
@@ -1522,7 +1522,7 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:7",
-    "question": "#6. Yetkin Başarır'ın Metis Yayınları için hazırladığı \"Ötekini Dinlemek\" projesi hangi sistemle tasarlanmıştır?",
+    "question": "#6. Metis Yayınları için Yetkin Başarır tarafından tasarlanan “Ötekini Dinlemek” projesinde uygulanmış sistem aşağıdakilerden hangisidir?",
     "options": [
       "Benmerkezci sistem",
       "Seri ve sıralı sistem",
@@ -1535,26 +1535,26 @@
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:8",
-    "question": "#7. Umut Altıntaş, Can Yayınları'nın beyaz serisine alternatif olan \"Can Lab\" kapaklarında nasıl bir yöntem izlemiştir?",
+    "question": "#7. Can Yayınları’nın beyaz serisine alternatif olarak Umut Altıntaş tarafından gerçekleştirilen “Can Lab” serisine ait kapak tasarımlarında kullanılan yöntem aşağıdakilerden hangisidir?",
     "options": [
-      "Her kapak için ayrı bir illüstrasyon çizmek",
-      "Yalnızca tipografiye dayanan bir düzen kurmak",
-      "Fotoğraf kolajlarından yararlanmak",
-      "Başka yayınevlerinin kapak anlayışını kopyalamak",
-      "Klasik beyaz kapağı ters çevirip yeniden düzenlemek"
+      "Kapakların her birine özgün illüstrasyon çizilmesi",
+      "Tamamen tipografik bir düzen kullanılması",
+      "Fotoğraf kolajlarının tercih edilmesi",
+      "Farklı yayınevlerinin kapak anlayışlarının kopyalanması",
+      "Klasik beyaz kapak tasarımının baş aşağı çevrilip yeniden düzenlenmesi"
     ],
     "answer": "E",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
   },
   {
     "id": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:9",
-    "question": "#8. Mimarı Rem Koolhaas olan Porto'daki müzik merkezi Casa da Musica'nın kapsamlı kimliği hangi tasarımcının elinden çıkmıştır?",
+    "question": "#8. Portekiz’in liman kenti Porto’da yer alan ve mimari tasarımı Rem Kohlhaas’a ait olan müzik merkezi Casa da Musica'nın kapsamlı kimlik tasarımını yapan tasarımcı aşağıdakilerden hangisidir?",
     "options": [
       "Stefan Sagmeister",
       "Paul Rand",
       "Ellen Lupton",
       "Irma Boom",
-      "Wolfgang Weingart"
+      "Wolfgang Weignart"
     ],
     "answer": "A",
     "sourceFile": "ANADOLU AÖF/GÖRSEL İLETİŞİM TASARIMI/GÖRSEL SİSTEM TASARIMLARI/Görsel Sistem Tasarımları Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
