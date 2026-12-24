@@ -1,0 +1,2589 @@
+[
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:10",
+    "question": "#9. Bir web sayfasında koordinatları kesişen elemanların üst üste gelmeleri durumunda hangi elemanın üstte veya altta görüneceğinin ayarlanması için hangi CSS özelliğinden yararlanılmaktadır?",
+    "options": [
+      "float",
+      "z-index",
+      "top",
+      "overflow",
+      "order"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:11",
+    "question": "#10. Aşağıdakilerden hangisi HTML5 sürümü ile gelen etiketlerden biri değildir?",
+    "options": [
+      "footer",
+      "main",
+      "nav",
+      "header",
+      "div"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:12",
+    "question": "#11. <form action=\"/action_page.php\">\n<input type=\"text\"\nmaxlength=\"40\">\n</form>\nYukarıdaki form ile ilgili aşağıdaki ifadelerden hangisi doğrudur ?",
+    "options": [
+      "En fazla 40 karakter girilebilecek bir telefon alanı oluşturur.",
+      "En az 40 karakter girilebilecek bir metin alanı oluşturur.",
+      "En fazla 40 karakter girilebilecek bir metin kutusu oluşturur.",
+      "En fazla 40 karakter girilebilecek bir şifre alanı oluşturur.",
+      "En fazla 40 karakter girilebilecek bir WEB sitesi adresi alanı oluşturur."
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:13",
+    "question": "#12. Formların kullanım amaçları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Bir web sitesine kayıt sırasında kullanıcı adı ve şifrenin belirlenmesinde form kullanılır.",
+      "HTML5 ifadesinin form elemanları ile kullanımı amaçlanmaktadır.",
+      "İnternet üzerinden alışveriş yapılırken (örneğin, ayakkabı numarasını belirlemede) formlardan faydalanılır.",
+      "Formlar, kullanıcıların WEB sayfalarında veri girişi ya da seçim yapmalarını sağlar.",
+      "Sosyal medyada mesajlaşırken mesajın girildiği kutucuk bir form elemanıdır."
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:14",
+    "question": "#13. Bootstrap sisteminde sayfaya kayan resimler eklemek için hangi araç kullanılır?",
+    "options": [
+      "carousel",
+      "img-fluid",
+      "nav",
+      "jumbotron",
+      "form"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:15",
+    "question": "#14. XML ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Yapılandırılmış belge ve verilerin evrensel formatıdır.",
+      "Metin tabanlı işaretleme dilidir ve veri alış verişinde kullanılan bir standart’tır.",
+      "Bilginin yapısını tanımlamak için kullanılan bir teknolojidir.",
+      "Verinin yapılandırılması ve tanımlanması için kullanılan bir teknolojidir.",
+      "Yalnızca HTML benzeri bir işaretleme dilidir."
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:16",
+    "question": "#15. Bootstrap'ın sitelerdeki yönlendirmeler için sunduğu menü seçenekleri ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Menüler ul elementlerine uygulanan sınıflar yoluyla oluşturulmaktadır.",
+      "Sekmeli menüler, internet tarayıcılarında sayfalar arası geçişlere olanak sağlayan sekmelere benzer.",
+      "Bir sekmeli menü, sekmeler, içerikler ve bölümler olmak üzere üç bölümden oluşur.",
+      "Kullanılabilecek bir diğer menü ise sitelerde ana menü olarak kullanılan menü çubuklarıdır.",
+      "Menü çubuğunda formlar, ikonlar, butonlar gibi pek çok element kullanılabilir."
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:17",
+    "question": "#16. Aşağıdaki Bootstrap ile hazırlanan tabloların sınıfları ve tanımları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "table-striped - Tablo satırlarını bir koyu, bir açık olacak şekilde boyar.",
+      "table-bordered - Tablonun dış kenarlıklarını ekler.",
+      "table-hover - Fare üzerine geldiğinde tablo satırlarını vurgular.",
+      "table-condensed - Tablo satırlarını semantik olarak tanımlar.",
+      "table-bordered - Tablonun hücreler arasındaki dikey kenarlıklarını ekler."
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:18",
+    "question": "#17. Aşağıdakilerden hangisi Bootstrap projelerinin temel bileşenleri arasında yer almaz?",
+    "options": [
+      "Javascript Dokümanları",
+      "CSS Dokümanı",
+      "Simgeler",
+      "HTML Dokümanı",
+      "CGI (Common Gateway Interface) Standardı"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:19",
+    "question": "#18. Bir alana ait kavramlar kümesini ve kavramlar arasındaki ilişkilerin biçimsel olarak tanımlanmasına ne ad verilir?",
+    "options": [
+      "Web 1.0",
+      "Web 2.0",
+      "Bilişim",
+      "Ontoloji",
+      "Bulut Bilişim"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:2",
+    "question": "#1. Stil kullanımında class seçici ve id seçici için sırasıyla aşağıdaki işaretlerden hangileri kullanılır?",
+    "options": [
+      ". (nokta) ve # (diyez)",
+      ". (nokta) ve $ (dolar)",
+      "% (yüzde) ve # (diyez)",
+      "% (yüzde) ve . (nokta)",
+      "? (soru işareti) ve ; (noktalı virgül)"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:20",
+    "question": "#19. Mobil teknolojilerin internet erişimi bağlamında kullanıcılara sunduğu en önemli olanak aşağıdakilerden hangisidir?",
+    "options": [
+      "Gerçek anlamda zamandan ve yerden bağımsız olması",
+      "İletişimin düşük maliyetli olması",
+      "Sosyal ağlara sürekli olarak erişebilmesi",
+      "Masaüstü bilgisayarlar üzerinden internet erişimine göre daha kolay kullanıma sahip olması",
+      "Kablosuz ağların yaygınlaşması"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:21",
+    "question": "#20. Mobil teknolojiler ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Mobil teknolojiler bireylere bankacılık, alışveriş vb. pek çok işlemi gerçekleştirmeye fırsat sunmaktadır.",
+      "Mobil teknolojiler kullanıcılara “zaman ve yerden bağımsız” olabilmeye olanak sunmaktadır.",
+      "Mobil teknolojilerin gelişimi ve yaygınlaşması ile birlikte bireyler arası iletişim mobil iletişim boyutuna taşınmıştır.",
+      "Mobil teknolojiler bireyler arası iletişimi engellemektedir.",
+      "Mobil iletişim araçları sayesinde bireyler taşınabilir aygıtlar ve kablosuz ağlar aracılığı ile iletişimlerini sürdürmektedir."
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:3",
+    "question": "#2. Web sayfasına harita konum bilgisi eklemek için aşağıdaki etiketlerden hangisi kullanılır?",
+    "options": [
+      "<iframe>",
+      "<audio>",
+      "<video>",
+      "<poster>",
+      "<autoplay>"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:4",
+    "question": "#3. Macintosh bilgisayarlar için geliştirilen ilk web tarayıcısı aşağıdakilerden hangisidir?",
+    "options": [
+      "Unix",
+      "Erwise",
+      "Opera",
+      "Viola",
+      "Samba"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:5",
+    "question": "#4. HTML tablolarında yapılacak hangi CSS tanımlaması tablodaki hücre kenarlığı çizgileri arasında 5 piksellik boşluk bırakılmasını sağlar?",
+    "options": [
+      "empty-border:5px;",
+      "text-align:5px;",
+      "border: 5px;",
+      "border-spacing:5px;",
+      "width:5px;"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:6",
+    "question": "#5. Grid yapısının kullanımı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Bir çok web sayfası tasarımında grid yapısı kullanılmaktadır.",
+      "CSS kütüphanesi grid kullanımını destekleyecek araçlar sunmaktadır.",
+      "Grid kullanımı ile genel olarak sayfa genişliği 6 eşit parçaya bölünür.",
+      "Grid kullanımında tarayıcı penceresinin tüm genişliği kullanılır.",
+      "Grid kullanımı tasarım öğelerini sayfa içinde yerleştirmeyi kolaylaştırır."
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:7",
+    "question": "#6. Bir form elemanının mutlaka doldurulması gerektiğini belirleyen özellik aşağıdakilerden hangisidir?",
+    "options": [
+      "readonly",
+      "required",
+      "size",
+      "src",
+      "value"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:8",
+    "question": "#7. Bir web sayfasındaki bir resmin genişliğinin tarayıcı penceresinin genişliğini veya bulunduğu bloğun genişliğini geçmemesi için aşağıdaki CSS komutlarından hangisi kullanılmalıdır?\n(Resmin genişliği tarayıcı penceresinin genişliğinden veya bulunduğu bloğun genişliğinden daha küçük olabilmelidir.)",
+    "options": [
+      "width:100%;",
+      "max-width: 100%;",
+      "max-width: 100;",
+      "min-width:100%;",
+      "width: 100;"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:9",
+    "question": "#8. Bir alışveriş sitesinde müşteri bilgilerinin toplanarak sunucuya gönderileceği bir form\" tasarlayacağınızı düşünelim;\nSunucuya gönderilmek üzere tasarlanan; müsterinin ad soyad, telefon ve adres bilgilerini zorunlu olarak elde edeceğiniz bir formda aşağıda yer alan form elemanlarından hangilerini sırasıyla kullanılmaktadır?",
+    "options": [
+      "text-number-textarea-reset",
+      "text-textarea-number-submit",
+      "text-tel-textarea-submit",
+      "textarea-tel-text-button",
+      "number-text-reset"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:10",
+    "question": "#9. <font color= “#d73b3e” size=“14” face=“tahoma”> şeklindeki bir kullanım ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Birden fazla özellik aynı anda değiştirilmiştir.",
+      "Yazı için başlık tanımlanmıştır.",
+      "Yazının büyüklüğü tanımlanmıştır.",
+      "Yazı tipi ayarlanmıştır.",
+      "Renk tanımlaması yapılmıştır."
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:12",
+    "question": "#11. <video> </video> etiketi arasında tarayıcının belirtilen dosyayı desteklememesi durumunda diğer bir dosyayı açması için kullanılması gereken parametre aşağıdakilerden hangisidir?",
+    "options": [
+      "<otherwise>",
+      "<failure>",
+      "<source>",
+      "<else>",
+      "<use>"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:13",
+    "question": "#12. Aşağıdakilerden hangisi tabloların temel bileşenlerinden biri değildir?",
+    "options": [
+      "Hücre",
+      "Satır",
+      "Sütun",
+      "Veri",
+      "Şema"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:14",
+    "question": "#13. Resim üzerinde farklı bölgeler oluşturmak için kullanılan etiket aşağıdakilerden hangisidir?",
+    "options": [
+      "<shape>",
+      "<source>",
+      "<src>",
+      "<embed>",
+      "<area>"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:15",
+    "question": "#14. Tablonun oluşturulması sırasında kullanılan \"background-color: red;\" ifadesi aşağıdaki işlevlerden hangisini yerine getirmektedir?",
+    "options": [
+      "Hücrelerdeki metin rengini kırmızı yapar.",
+      "Kenarlık rengini kırmızı yapar.",
+      "Tablonun arka-plan rengini kırmızı yapar.",
+      "Tablonun arka-plan rengini mor yapar.",
+      "Hücreye başlık ekler."
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:16",
+    "question": "#15. Resmin üzerine gelinmesi durumunda görüntülenmesi istenilen metin için kullanılacak <img> parametresi aşağıdakilerden hangisidir?",
+    "options": [
+      "usemap",
+      "border",
+      "align",
+      "src",
+      "alt"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:17",
+    "question": "#16. Bir siteye flash video eklemek isteyen tasarımcı için aşağıdaki kullanımlardan hangisi hatalı değildir?",
+    "options": [
+      "<include src=”animasyonlar/devre.swf ” >",
+      "<use src=”animasyonlar/devre.swf ” >",
+      "<embed src=”animasyonlar/devre.swf ” >",
+      "<video src=”animasyonlar/devre.swf ” >",
+      "<a href=”animasyonlar/devre.swf ” >"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:18",
+    "question": "#17. <img> etiketinin alabileceği parametrelerden biri olan width resmin hangi özelliğini ayarlamaktadır?",
+    "options": [
+      "Kaynak adresini",
+      "Genişliğini",
+      "Arka plan desenini",
+      "Altındaki metni",
+      "Kalitesini"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:19",
+    "question": "#18. Aşağıdaki ifadelerden hangisi tablo genişliğinin web sayfasının tamamını kaplamasını sağlar?",
+    "options": [
+      "<table style=\"width:100%\">",
+      "<table width:full>",
+      "<table style=\"width:0.8%\">",
+      "<table#t01 {width: 4/5%;}>",
+      "table#t01 {width: seksen%;}"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:2",
+    "question": "#1. Aşağıdakilerden hangisi 1984 yılında ortaya konulan ve web ağına bağlı her sisteme ait internet protokol adreslerinin kolay ve akılda kalıcı internet adresleri ile eşleştirildiği sistemdir?",
+    "options": [
+      "Domain Name System",
+      "Transmission Control Protokol",
+      "Interface Message Processors",
+      "World Wide Web",
+      "File Transfer Protocol"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:20",
+    "question": "#19. Aşağıdakilerden hangisi bir hücrenin sütun genişliğini beşe çıkartmaktadır?",
+    "options": [
+      "td, th, tr {rowspan:#”;}",
+      "rowspan=üç;",
+      "<th rowspan=3> </th>",
+      "<th colspan=\"5\">Telefon Numarası</th>",
+      "tr {rowspan=3; td}"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisinde stil tanımlaması yapılmaktadır?",
+    "options": [
+      "<td>Mahmut</td>",
+      "<table id=\"m07\">",
+      "<h1>2017 Yılı İllere Göre Yağış Dağılımları</h1>",
+      "th { border: 2.5px dashed red;}",
+      "</Style>"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:3",
+    "question": "#2. Aşağıdakilerden hangisi Web teknolojisinin gelişimiyle paralel olarak kullanılmaya başlayan sunuculardan biri değildir?",
+    "options": [
+      "FTP sunucusu",
+      "Ethernet sunucusu",
+      "WEB sunucusu",
+      "Proxy sunucusu",
+      "DNS sunucusu"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:4",
+    "question": "#3. Web ağına bağlanan kullanıcıların web üzerindeki sitelerle bağlantı kurmak için kullandıkları yazılımlara ne ad verilir?",
+    "options": [
+      "Web sayfası",
+      "Web sunucusu",
+      "Web sitesi",
+      "Web protokolü",
+      "Web tarayıcısı"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:5",
+    "question": "#4. Metin özelliklerinin belirlenmesi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "<i> seçilen metni altı çizili yapar.",
+      "<b> seçilen metnin kalın harflerle yazılmasını sağlar.",
+      "<h> başlıkları belirlemede kullanılır.",
+      "<font> yazı rengini belirlemek için kullanılır.",
+      "<font> yazı büyüklüğünü belirlemek için kullanılır."
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:6",
+    "question": "#5. Stil kullanımında class seçici ve id seçici için sırasıyla aşağıdaki işaretlerden hangileri kullanılır?",
+    "options": [
+      ". (nokta) ve # (diyez)",
+      ". (nokta) ve $ (dolar)",
+      "% (yüzde) ve # (diyez)",
+      "% (yüzde) ve . (nokta)",
+      "? (soru işareti) ve ; (noktalı virgül)"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:7",
+    "question": "#6. Web ağına bağlı her bir sistemin birbirlerine veri gönderip almak için kullandıkları numaralara ne ad verilir?",
+    "options": [
+      "Dosya transfer protokolü",
+      "Alan adı sistemi",
+      "İnternet protokolü adresi",
+      "İnternet servis sağlayıcısı",
+      "İletim kontrol sistemi"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:8",
+    "question": "#7. Temel görevi internet trafiğinin daha verimli kullanılabilmesini ve aynı sayfayı görüntülemek isteyen kullanıcıların hızlı bir biçimde web sayfasına erişimini sağlamak olan sunucular aşağıdakilerden hangisidir?",
+    "options": [
+      "E-posta sunucusu",
+      "FTP sunucusu",
+      "Web sunucusu",
+      "Proxy sunucusu",
+      "DNS sunucusu"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx:9",
+    "question": "#8. <a href=”resimler/balik.jpg”>balıklardır. </a>\nYukarıdaki kullanım ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Bir link verme işlemi gerçekleştirilmiştir.",
+      "Alt klasörde bir tanımlama yapılmıştır.",
+      "Tasarımda metin gösterimi söz konusudur.",
+      "Sayfaya balık resmi eklenmiştir.",
+      "Özellik belirli bir kullanım sonrasında sonlandırılmıştır."
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2021 - 2022 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:10",
+    "question": "#9. Bir bölümün genişliğinin en fazla 700px olması ve cep telefonu gibi ekran genişliği daha küçük olan cihazlarda bu bölümün genişliğinin tarayıcının sayfa genişliği ile aynı olacak şekilde otomatik olarak ayarlanması durumunda, bölüm etiketi için hangi CSS özelliğinden yararlanılmalıdır?",
+    "options": [
+      "auto",
+      "height",
+      "min-width",
+      "max-width",
+      "width"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:11",
+    "question": "#10. Bir HTML öğesinin sayfa içindeki konumunu ayarlamak için aşağıdaki özelliklerden hangisi kullanılır?",
+    "options": [
+      "margin",
+      "position",
+      "padding",
+      "width",
+      "height"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:12",
+    "question": "#11. Aşağıdakilerden hangisi web sayfası içinde bölüm oluşturmak için kullanılan etiketlerden biri değildir?",
+    "options": [
+      "title",
+      "header",
+      "div",
+      "footer",
+      "aside"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:13",
+    "question": "#12. Aşağıdaki HTML etiketlerinden hangisi oluşturduğu yapının üzerine JavaScript kodlarıyla çizim yapılmasını sağlar?",
+    "options": [
+      "nav",
+      "body",
+      "media",
+      "canvas",
+      "header"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:14",
+    "question": "#13. Bootstrap’ın varsayılan kullanımında aşağıdaki sınıflardan hangisi butonu mavi renkte gösterir?",
+    "options": [
+      "btn-secondary",
+      "btn-warning",
+      "btn-success",
+      "btn-info",
+      "btn-danger"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangisi sunucu taraflı bir web çatısıdır?",
+    "options": [
+      "Ruby on Rails",
+      "AngularJS",
+      "Bootstrap",
+      "EmberJS",
+      "Backbone.js"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:16",
+    "question": "#15. Bootstrap’ın hangi hizalama sınıfı metnin alanına sığmaması halinde alt satıra inmesini engeller?",
+    "options": [
+      "text-nowrap",
+      "text-right",
+      "text-justify",
+      "text-left",
+      "text-rigid"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:17",
+    "question": "#16. Bootstrap sisteminde kayan resim oluşturmak için kullanılan bileşen aşağıdakilerden hangisidir?",
+    "options": [
+      "Navbar",
+      "Container",
+      "Carousel",
+      "Input",
+      "Form"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:18",
+    "question": "#17. Verilerin yapılandırılması ve tanımlanması için kullanılan işaretleme diline ne ad verilir?",
+    "options": [
+      "FTP",
+      "XML",
+      "SMTP",
+      "IRC",
+      "HTTP"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:19",
+    "question": "#18. I. OWL\nII. RDF\nIII. PHP\nYukarıdakilerden hangisi/hangileri ontoloji geliştirme dilidir?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:2",
+    "question": "#1. HTML sayfalarına ait meta veriler aşağıdaki etiketlerden hangisinin arasında tanımlanmaktadır?",
+    "options": [
+      "<table>…</table>",
+      "<head>…</head>",
+      "<p>…</p>",
+      "<body>…</body>",
+      "<a>…</a>"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:20",
+    "question": "#19. HTML dili aşağıdaki kurumlardan hangisi tarafından geliştirilmiştir?",
+    "options": [
+      "NASA",
+      "Pentagon",
+      "CERN",
+      "MIT",
+      "Oxford"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:21",
+    "question": "#20. Yapay zeka ile desteklenen akıllı ve etkileşimli web sürümüne ne ad verilir?",
+    "options": [
+      "Semantik Web",
+      "Web 1.0",
+      "Web 2.0",
+      "Arama Motoru",
+      "Mobil Web"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:3",
+    "question": "#2. Stil kullanımında class seçici ve id seçici için sırasıyla aşağıdaki işaretlerden hangileri kullanılır?",
+    "options": [
+      ". (nokta) ve $ (dolar)",
+      "? (soru işareti) ve ; (noktalı virgül)",
+      "% (yüzde) ve # (diyez)",
+      "% (yüzde) ve . (nokta)",
+      ". (nokta) ve # (diyez)"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi <video> etiketinin alabileceği parametrelerden biri değildir?",
+    "options": [
+      "poster",
+      "width",
+      "autoplay",
+      "controls",
+      "img"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:5",
+    "question": "#4. \"th { background-color: red; color: white; }\" ifadesi aşağıdakilerden hangisini gerçekleştirir?",
+    "options": [
+      "Tablo hücresinin arka plan rengini kırmızı, yazı rengini beyaz yapar.",
+      "Tablo başlığının arka plan rengini kırmızı yapar.",
+      "Tablo başlığının yazı rengini beyaz yapar.",
+      "Tablo başlığının arka plan rengini kırmızı, yazı rengini beyaz yapar.",
+      "Tablo hücresinin yazı rengini beyaz yapar."
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:6",
+    "question": "#5. Aşağıdaki form elemanı özelliklerinden hangisi yüklenebilecek dosya türü ve formatını belirlemek için kullanılır?",
+    "options": [
+      "alt",
+      "step",
+      "pattern",
+      "checked",
+      "accept"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:7",
+    "question": "#6. [Görsel: içinde \"İsminiz\" yazan metin kutusu, altında \"Gönder\" düğmesi]\nYukarıdaki metin kutusu aşağıdaki etiketlerden hangisi ile oluşturulabilir?",
+    "options": [
+      "<input type=\"İsminiz\" name=\"isim\" placeholder=\"text\">",
+      "<input type=\"submit\" name=\"isim\" placeholder=\"text\">",
+      "<input type=\"checkbox\" name=\"isim\" placeholder=\"text\">",
+      "<input type=\"text\" name=\"isminiz\" placeholder=\"isim\">",
+      "<input type=\"text\" name=\"isim\" placeholder=\"İsminiz\">"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:8",
+    "question": "#7. Web formlarında kullanılan method özelliği aşağıdaki değerlerden hangisini alabilir?",
+    "options": [
+      "video",
+      "on",
+      "post",
+      "off",
+      "parent"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:9",
+    "question": "#8. Web formundaki butonların etkisiz hale gelmesi için hangi özellik kullanılır?",
+    "options": [
+      "passive",
+      "disabled",
+      "value",
+      "reset",
+      "autofocus"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:10",
+    "question": "#9. Aşağıdakilerden hangisi \"stil.css\" dosyasındaki özellikleri sayfaya dahil etmek için kullanılır?",
+    "options": [
+      "import-stil.css",
+      "a href=”stil.css”",
+      "link href=”stil.css”",
+      "link rel=”stylesheet” type=”text/css” href=”stil.css”",
+      "include rel=”stylesheet” type=”text/css” src=”stil.css”"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:11",
+    "question": "#10. HTML'de kullanılan \"<li>\" etiketi aşağıdakilerden hangisini gerçekleştirir?",
+    "options": [
+      "Bölümleme",
+      "Maddeleme",
+      "Saydamlaştırma",
+      "Boyutlandırma",
+      "Çerçeveleme"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:12",
+    "question": "#11. Web sayfasının içine entegre edilen bir ses dosyasının döngüsel olarak tekrarlaması için aşağıdaki parametrelerden hangisi kullanılır?",
+    "options": [
+      "return",
+      "autoplay",
+      "controls",
+      "embed",
+      "loop"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:13",
+    "question": "#12. Video etiketinin alabileceği stil özellikleri ile sahip olduğu işlevler aşağıdakilerin hangisinde yanlış eşleştirilmiştir?",
+    "options": [
+      "Encoder - video kenarlığının köşesini yuvarlar.",
+      "Background-color - zemin rengini ayarlar.",
+      "Border - videoya kenarlık ekler.",
+      "Height - video yüksekliğini belirler.",
+      "Box-shadow - çizilen kutuya gölge ekler."
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:14",
+    "question": "#13. Önceden hazırlanmış bir flash uygulamasını web sayfasının içeriğine dahil etmek için aşağıdaki etiketlerden hangisi diğerlerine göre daha uygundur?",
+    "options": [
+      "table",
+      "img",
+      "a",
+      "frame",
+      "embed"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:15",
+    "question": "#14. I. Circle\nII. Rect\nIII. Curve\nYukarıdakilerden hangisi/hangileri resim haritalamak için kullanılabilecek parametrelerdendir?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:16",
+    "question": "#15. <img> etiketinin alabileceği parametrelerden biri olan width resmin hangi özelliğini ayarlamaktadır?",
+    "options": [
+      "Kaynak adresini",
+      "Genişliğini",
+      "Kalitesini",
+      "Altındaki metni",
+      "Arka plan desenini"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:17",
+    "question": "#16. I. rowspan\nII. collapse\nIII. colspan\nYukarıdakilerden hangisi/hangileri tablolarda yer alan satır ve sütunların bölünmesi amacıyla kullanılır?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:18",
+    "question": "#17. Tablo içeriklerinin yer alabileceği kutucuklara ne ad verilir?",
+    "options": [
+      "Bütün",
+      "Satır",
+      "Veri",
+      "Sütun",
+      "Hücre"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:19",
+    "question": "#18. Aşağıdakilerden hangisi tablo genişliğinin web sayfasının tamamını kaplamasını sağlar?",
+    "options": [
+      "<table#t01 {width: 4/5%;}>",
+      "<table style=\"width:100%\">",
+      "table#t01 {width: seksen%;}",
+      "<table width:full>",
+      "<table style=\"width:0.8%\">"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:2",
+    "question": "#1. İnternet üzerinden dosyaların iletilmesi amacıyla kullanılan protokol aşağıdakilerden hangisidir?",
+    "options": [
+      "Http",
+      "Smtp",
+      "Tcp",
+      "Ftp",
+      "Dnsp"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:20",
+    "question": "#19. HTML'de tablolar için stil tanımlanırken kullanılabilecek olan border collapse ifadesi \"collapse\" değerini aldığında aşağıdakilerden hangisini gerçekleştirir?",
+    "options": [
+      "Tablo kenarlığını kaldırır.",
+      "Tablonun etrafındaki boşlukları kaldırır.",
+      "Tablo genişliğini sayfa genişliğine ayarlar.",
+      "Tablonun mininum genişlikte olmasını sağlar.",
+      "Tablo kenarlıklarını kalınlaştırır."
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:21",
+    "question": "#20. Aşağıdaki CSS tanımlamalarından hangisi hücre kenarlığı çizgileri arasındaki boşluğu ayarlamak için kullanılır?",
+    "options": [
+      "text-align",
+      "width",
+      "border-collapse",
+      "padding",
+      "border-spacing"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:3",
+    "question": "#2. Web tarayıcıları aracılığıyla herhangi bir web sayfası görüntülenmek istendiğinde, web tarayıcıları aşağıdaki dillerden hangisi ile oluşturulmuş dosyaları çözümlemektedir?",
+    "options": [
+      "Asp",
+      "Html",
+      "Basic",
+      "Php",
+      "Perl"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:4",
+    "question": "#3. Kullanıcıların internet ağına kendi altyapıları üzerinden bağlanmasını sağlayan ticari kuruluşlara ne ad verilir?",
+    "options": [
+      "İnternet protokolü tanımlayıcıları",
+      "Web sunucuları",
+      "İnternet servis sağlayıcıları",
+      "Web tarayıcı üreticileri",
+      "Proxy sunucuları"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:5",
+    "question": "#4. Web sayfalarının iletimini sağlamak için kullanılan protokol aşağıdakilerden hangisidir?",
+    "options": [
+      "Html",
+      "News",
+      "Udp",
+      "Http",
+      "Smtp"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:6",
+    "question": "#5. Web teknolojisinin atası olarak sayılan Arpanet, hangi yıl hayata geçmiştir?",
+    "options": [
+      "1961",
+      "1962",
+      "1969",
+      "1982",
+      "1990"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:7",
+    "question": "#6. HTML'de fazladan boşluk vermek için kullanılan karakter aşağıdakilerden hangisidir?",
+    "options": [
+      "&nbsp;",
+      "&lt;",
+      "&gt;",
+      "&amp;",
+      "&quot;"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:8",
+    "question": "#7. Metin özelliklerinin belirlenmesi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "<i> seçilen metni altı çizili yapar.",
+      "<b> seçilen metni koyu yapar.",
+      "<h> başlıkları belirlemede kullanılır.",
+      "<font> yazı rengini belirlemek için kullanılır.",
+      "<font> yazı büyüklüğünü belirlemek için kullanılır."
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx:9",
+    "question": "#8. I. color : blue;\nII. font-family: 300px;\nIII. text-align: left;\nIV. background-color: red;\nStil parametrelerinin alabileceği örnek değerler için yukarıdakilerden hangisi/hangileri doğrudur?",
+    "options": [
+      "Yanlız I",
+      "Yanlız II",
+      "I ve III",
+      "I, III ve IV",
+      "II, III ve IV"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2022 - 2023 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:10",
+    "question": "#9. Aşağıdaki HTML etiketlerinden hangisi menü oluşturmak için kullanılır?",
+    "options": [
+      "<article>",
+      "<content>",
+      "<title>",
+      "<header>",
+      "<nav>"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:11",
+    "question": "#10. Aşağıdakilerden hangisi sayfa içerisindeki yerleşimi ayarlamak amacıyla kullanılan CSS özelliğidir?",
+    "options": [
+      "border",
+      "background-color",
+      "display",
+      "max-width",
+      "max-height"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:12",
+    "question": "#11. Web sayfası içinde çizim, etkileşimli canlandırma, oyun veya 3 boyutlu çalışmalar yapmak için kullanılan tuval oluşturma etiketi aşağıdakilerden hangisidir?",
+    "options": [
+      "context",
+      "stroke",
+      "canvas",
+      "input",
+      "head"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:13",
+    "question": "#12. Aşağıdakilerden hangisi HTML5 sürümü ile gelen etiketlerden biri değildir?",
+    "options": [
+      "div",
+      "nav",
+      "header",
+      "footer",
+      "main"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:14",
+    "question": "#13. I. HTML\nII. CSS\nIII. Django\nBootstrap'in temelinde yukarıdaki web teknolojilerinden hangisi/hangileri bulunur?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangisi Ruby dilinin yeteneklerini geliştirmek için hazırlanmış bir web çatısıdır?",
+    "options": [
+      "DJango",
+      "Rails",
+      "BootStrap",
+      "ASP.NET",
+      "Laravel"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:16",
+    "question": "#15. Bootstrap sisteminde resimleri bir daire içinde göstermek için hangi sınıf kullanılır?",
+    "options": [
+      "img-circle",
+      "img-rounded",
+      "img-thumbnail",
+      "img",
+      "img-primary"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:17",
+    "question": "#16. Aşağıdaki BootStrap sınıflarından hangisi metni iki yana yaslamak için kullanılır?",
+    "options": [
+      "text-center",
+      "text-right",
+      "text-left",
+      "text-justify",
+      "text-nowrap"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:18",
+    "question": "#17. Aşağıdakilerden hangisi bulut bilişim teknolojisinin sınırlılıklarındandır?",
+    "options": [
+      "Maliyet",
+      "Esneklik",
+      "Kullanım kolaylığı",
+      "Erişilebilirlik",
+      "Veri gizliliği"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:19",
+    "question": "#18. XML ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Yapılandırılmış belge ve verilerin evrensel formatıdır.",
+      "Metin tabanlı işaretleme dilidir ve veri alış verişinde kullanılan bir standart'tır.",
+      "Bilginin yapısını tanımlamak için kullanılan bir teknolojidir.",
+      "Verinin yapılandırılması ve tanımlanması için kullanılan bir teknolojidir.",
+      "İşlemci taraflı bir script dilidir."
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:2",
+    "question": "#1. Web sitelerinde Stil tanımlamak için kullanılan ------- hem web sayfası içerisinde bağımsız olarak hem de tüm sayfaları etkileyecek biçimde bağlantılı olarak tanımlanabilmektedir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+    "options": [
+      "PHP",
+      "ASP",
+      "JavaScript",
+      "CSS",
+      "Python"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:20",
+    "question": "#19. I. TypeScript\nII. OWL\nIII. RDF\nYukarıdaki dillerden hangisi/hangileri semantik web teknolojisi içerisinde yer alır?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:21",
+    "question": "#20. Semantik Web(Anlamsal Web) aşağıdaki web teknolojilerinden hangisinin yerine kullanılan bir kavramdır?",
+    "options": [
+      "Metaverse",
+      "Web 3.0",
+      "Web 2.0",
+      "Etkileşimli Web",
+      "Metaverse"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:3",
+    "question": "#2. HTML'de link (bağlantı) vermek için kullanılan etiket aşağıdakilerden hangisidir?",
+    "options": [
+      "<img>",
+      "<dl>",
+      "<br>",
+      "<li>",
+      "<a>"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:4",
+    "question": "#3. HTML5'te sayfaya video eklenirken video kontrollerinin görünür olması için kullanılan parametre aşağıdakilerden hangisidir?",
+    "options": [
+      "buttons",
+      "controls",
+      "hidden",
+      "autoplay",
+      "border"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:5",
+    "question": "#4. Aşağıdakilerden hangisinde tablo başlığının rengi mavi olarak tanımlanmıştır?",
+    "options": [
+      "table th { color: blue; }",
+      "table td { color: blue; }",
+      "table th { color: white }",
+      "table tr { color: blue; }",
+      "table tbody { color: #blue }"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:6",
+    "question": "#5. Ahmet Bey, kişisel verilerini kaydetmek amacıyla bir HTML form sayfası hazırlıyor. Bu sayfaya tüm bilgilerini girdikten sonra bu bilgilerin sunucuya kaydedilmesini istiyor.\nBuna göre Ahmet Bey'in verilerinin sunucuya aktarılma sürecini başlatmak için kullanması gereken input elemanı aşağıdakilerden hangisidir?",
+    "options": [
+      "submit",
+      "textarea",
+      "range",
+      "search",
+      "password"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:7",
+    "question": "#6. I. get\nII. post\nIII. action\nYukarıdakilerden hangisi/hangileri HTML form özelliklerinden method'un alabileceği değerlerdendir?",
+    "options": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:8",
+    "question": "#7. 1. _blank – K. En üstteki sayfa\n2. _self – L. İlk açılmış sayfa\n3. _parent – M. Yeni boş sayfa\n4. _top – N. Formun bulunduğu sayfa\nYukarıdaki tabloya göre, formların target özelliğine ilişkin doğru eşleştirme aşağıdakilerin hangisidir?",
+    "options": [
+      "1-K, 2-L, 3-N, 4-M",
+      "1-M, 2-K, 3-N, 4-L",
+      "1-L, 2-N, 3-M, 4-K",
+      "1-M, 2-N, 3-L, 4-K",
+      "1-L, 2-K, 3-N, 4-M"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:9",
+    "question": "#8. 1. height – K. İlgili form elemanında yukarı ve aşağı yönlü olarak adım miktarını belirler.\n2. readonly – L. İlgili form elemanının kaç karakter uzunluğunda veri alabileceğini belirler.\n3. size – M. Resimli düğmenin yüksekliğini piksel cinsinden belirler.\n4. step – N.Veri girişini kapatır. İlgili form elemanında yalnızca belirlenen değer görünür.\nYukarıdaki input (giriş) elemanlarına ait özelliklerin işlev tanımları aşağıdakilerin hangisinde doğru olarak eşleştirilmiştir?",
+    "options": [
+      "1-M, 2-K, 3-N, 4-L",
+      "1- M, 2- N, 3-L, 4-K",
+      "1-L, 3-N, 2-K, 4-M",
+      "1-M, 3-K, 2-N, 4-L",
+      "1-N, 2-M, 3-L, 4-K"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:10",
+    "question": "#9. CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?",
+    "options": [
+      "&",
+      "*",
+      "%",
+      "$",
+      "#"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:11",
+    "question": "#10. p {\ncolor: red;\n}\np {\ncolor: blue;\n}\np {\ncolor: green !important;\n}\np {\ncolor: yellow;\n}\np {\ncolor: black;\n}\nYukarıdaki CSS koduna göre p elemanının rengi aşağıdakilerden hangisidir?",
+    "options": [
+      "Yeşil",
+      "Siyah",
+      "Sarı",
+      "Kırmızı",
+      "Mavi"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:12",
+    "question": "#11. CSS flexbox yapısında flex-wrap özelliğinin alacağı hangi değer elemanları alt satıra geçirirken akışı ters çevirir?",
+    "options": [
+      "wrap",
+      "nowrap",
+      "wrap-reverse",
+      "row",
+      "space-between"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:13",
+    "question": "#12. CSS'te bir değişken tüm HTML dosyasında kullanılacak ise aşağıdaki sözdizimlerinden hangisi kullanılmalıdır?",
+    "options": [
+      "~root",
+      ".variable",
+      "-variable",
+      ":root",
+      "+root"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:14",
+    "question": "#13. Aşağıdakilerden hangisi kullanıcının ekran tasarımına duyarlı ekran kontrolleri yapabilmesine olanak veren etikettir?",
+    "options": [
+      "<meta charset=\"utf-8\">",
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+      "<meta name=\"description\" content=\"AU\">",
+      "<meta name=\"keywords\" content=\"au\"/>",
+      "<meta name=\"author\" content=\"AU Dev\">"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:15",
+    "question": "#14. CSS'te flexbox kullanılırken hangi özellik kutuların kapsayıcıda yatay yönde hizalanma şeklini belirler?",
+    "options": [
+      "justify-content",
+      "flex-direction",
+      "flex-wrap",
+      "align-items",
+      "flex-flow"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:16",
+    "question": "#15. CSS'te grid yapısı kullanılırken yatay ve dikey hatlar arasında oluşturulan boşluğa ne ad verilir?",
+    "options": [
+      "Grid hattı",
+      "Grid hücresi",
+      "Grid çizgileri",
+      "Grid gap",
+      "Grid alanı"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:17",
+    "question": "#16. Bootstrap'ta display sınıfı aşağıdaki değerlerden hangisini aldığında öge ekrandan kaybolur?",
+    "options": [
+      "none",
+      "inline",
+      "inline-block",
+      "flex",
+      "grid"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:18",
+    "question": "#17. Aşağıdakilerden hangisi Bootstrap'ta kırmızı renk oluşturur?",
+    "options": [
+      ".bg-primary",
+      ".bg-secondary",
+      ".bg-success",
+      ".bg-danger",
+      ".bg-warning"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:19",
+    "question": "#18. Aşağıdakilerden hangisi Bootstrap flex yapısında varsayılan değerdir?",
+    "options": [
+      ".flex-reverse",
+      ".flex-column-reverse",
+      ".flex-row",
+      ".flex-row-reverse",
+      ".flex-column"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:2",
+    "question": "#1. I. <form>\nII. <head>\nIII. <table>\nYukarıdakilerden hangisi/hangileri HTML sayfalarında kullanıcıdan bilgi almak için kullanılır?",
+    "options": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I,II ve III"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:20",
+    "question": "#19. Aşağıdakilerden hangisi Bootstrap'ın dezavantajlarından biridir?",
+    "options": [
+      "Duyarlı Grid yapısını destekler.",
+      "Özelleştirilebilir niteliktedir.",
+      "Tüm modern tarayıcılar, sürümler ve platformlarla uyumluluğunu garanti eder.",
+      "Topluluk Desteğine sahiptir.",
+      "Çeşitli stilleri geçersiz kılar."
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:21",
+    "question": "#20. Bootstrap aşağıdakilerden hangisi ile yazılmıştır?",
+    "options": [
+      "Angular-HTML-CSS",
+      "HTML-CSS-JavaScript",
+      "HTML-CSS-React",
+      "Python-CSS-JavaScript",
+      "HTML-PERL-JavaScript"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:3",
+    "question": "#2. Aşağıdakilerden hangisi HTML'de kullanılan başlık etiketlerinden biridir?",
+    "options": [
+      "<a>",
+      "<font>",
+      "<span>",
+      "<p>",
+      "<h1>"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:4",
+    "question": "#3. <img> etiketinin aldığı aşağıdaki özelliklerden hangisi resmin genişliğini ayarlamak amacıyla kullanılır?",
+    "options": [
+      "alt",
+      "src",
+      "height",
+      "width",
+      "ismap"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:5",
+    "question": "#4. Aşağıdakilerden hangisi HTML sayfalarında metni sağa yatık(italik) bir şekilde göstermek için kullanılan bir etikettir?",
+    "options": [
+      "<em>",
+      "<small>",
+      "<i>",
+      "<ins>",
+      "<del>"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:6",
+    "question": "#5. HTML elemanlarına doğrudan ulaşmak için kullanılan ve web sayfasında aynı isimle birden fazla tanımlanamayan özellik aşağıdakilerden hangisidir?",
+    "options": [
+      "p",
+      "id",
+      "del",
+      "em",
+      "h1"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:7",
+    "question": "#6. I. External (Harici) CSS\nII. Sass CSS\nIII. Inline (Satır İçi) CSS\nYukarıdakilerden hangisi/hangileri HTML sayfasına CSS eklemek için kullanılan yöntemlerdendir?",
+    "options": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I,II ve III"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:8",
+    "question": "#7. Aşağıdakilerden hangisi CSS'te arka planda bir görüntünün tekrarını kontrol etmek için kullanılır?",
+    "options": [
+      "background-color",
+      "background-repeat",
+      "background-image",
+      "background-position",
+      "background-attachment"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx:9",
+    "question": "#8. Aşağıdakilerden hangisi HTML sayfasına CSS eklemek için kullanılan bir etikettir?",
+    "options": [
+      "body",
+      "head",
+      "meta",
+      "title",
+      "style"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2023 - 2024 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:10",
+    "question": "#9. Aşağıdakilerden hangisi CSS ortam sorgularında (media query) kullanılan bir ortam türü değildir?",
+    "options": [
+      "screen",
+      "speech",
+      "print",
+      "all",
+      "video"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:11",
+    "question": "#10. Aşağıdakilerden hangisi position özelliğinin alabileceği değerlerden biri değildir?",
+    "options": [
+      "inline-block",
+      "fixed",
+      "absolute",
+      "static",
+      "relative"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:12",
+    "question": "#11. Aşağıdaki HTML etiketlerinden hangisi menü oluşturmak için kullanılır?",
+    "options": [
+      "<article>",
+      "<content>",
+      "<nav>",
+      "<header>",
+      "<title>"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:13",
+    "question": "#12. Web sayfası içinde çizim, etkileşimli canlandırma, oyun veya 3 boyutlu çalışmalar yapmak için kullanılan tuval oluşturma etiketi aşağıdakilerden hangisidir?",
+    "options": [
+      "canvas",
+      "head",
+      "input",
+      "context",
+      "stroke"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:14",
+    "question": "#13. Bootstrap menü çubuğunda \"navbar\" sınıfı ile birlikte hangi sınıf kullanıldığında menü çubuğu koyu bir tema kazanır?",
+    "options": [
+      "navbar-default",
+      "navbar-light",
+      "navbar-dark",
+      "navbar-inverse",
+      "navbar-primary"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:15",
+    "question": "#14. Bootstrap ızgara sisteminde, sayfa içeriğini düzenlerken toplamda kaç yatay dilim kullanılır?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "16"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:16",
+    "question": "#15. Aşağıdaki BootStrap sınıflarından hangisi metni iki yana yaslamak için kullanılır?",
+    "options": [
+      "text-left",
+      "text-nowrap",
+      "text-justify",
+      "text-right",
+      "text-center"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:17",
+    "question": "#16. Bootstrap projelerinde kullanıcı etkileşimli bileşenlerin (örneğin açılır menüler ve kayan resimlerin) doğru çalışabilmesi için projeye eklenen dosya aşağıdakilerden hangisidir?",
+    "options": [
+      "main.css",
+      "bootstrap.css",
+      "bootstrap.js",
+      "bootstrap.css.map",
+      "jquery.js"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:18",
+    "question": "#17. Web servisleri aracılığıyla internet üzerinde veri depolayabilen ve aynı zamanda ortak bilgi paylaşımına izin veren oluşuma ne ad verilir?",
+    "options": [
+      "Veritabanı",
+      "Web Uygulaması",
+      "API (Uygulama Programlama Arayüzü)",
+      "Ağ Protokolü",
+      "Bulut Bilişim"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:19",
+    "question": "#18. Web teknolojisinin temelini atan ve HTML işaretleme dilini geliştiren İngiliz profesör aşağıdakilerden hangisidir?",
+    "options": [
+      "Vint Cerf",
+      "Tim Berners-Lee",
+      "Marc Andreessen",
+      "Larry Page",
+      "Steve Jobs"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:2",
+    "question": "#1. Aşağıdakilerden hangisi 1984 yılında ortaya konulan ve web ağına bağlı her sisteme ait internet protokol adreslerinin kolay ve akılda kalıcı internet adresleri ile eşleştirildiği sistemdir?",
+    "options": [
+      "Interface Message Processors",
+      "Transmission Control Protokol",
+      "World Wide Web",
+      "Domain Name System",
+      "File Transfer Protocol"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:20",
+    "question": "#19. Verilerin yapılandırılması ve tanımlanması için kullanılan işaretleme diline ne ad verilir?",
+    "options": [
+      "XML",
+      "IRC",
+      "HTTP",
+      "FTP",
+      "SMTP"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisi ontolojilerin oluşturulmasında kullanılan dillerden biridir?",
+    "options": [
+      "XML",
+      "OWL",
+      "CSS",
+      "SQL",
+      "HTML"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:3",
+    "question": "#2. Metin özelliklerinin belirlenmesi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "<h> başlıkları belirlemede kullanılır.",
+      "<i> seçilen metni altı çizili yapar.",
+      "<font> yazı rengini belirlemek için kullanılır.",
+      "<b> seçilen metni koyu yapar.",
+      "<font> yazı büyüklüğünü belirlemek için kullanılır."
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:4",
+    "question": "#3. “Animasyon.swf” isimli bir flash animasyonu html sayfasına aşağıdakilerden hangisi ile eklenebilir?",
+    "options": [
+      "<video src= “Animasyon.swf”>",
+      "<videos autoplay src=”Animasyon.swf”>",
+      "<animate src= “Animasyon.swf”>",
+      "<add anim src=” Animasyon.swf”>",
+      "<embed src= “Animasyon.swf”>"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:5",
+    "question": "#4. Bir HTML tablosunun genişliğinin sayfa genişliğinin tamamı kadar olması için <table> etiketi aşağıdaki özellik ve değerlerden hangisini almalıdır?",
+    "options": [
+      "style=\"height:100px\"",
+      "style=\"border-radius:100%\"",
+      "style=\"width:100\"",
+      "style=\"align:100%\"",
+      "style=\"width:100%\""
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:6",
+    "question": "#5. Bir form elemanının mutlaka doldurulması gerektiğini belirleyen özellik aşağıdakilerden hangisidir?",
+    "options": [
+      "readonly",
+      "required",
+      "size",
+      "src",
+      "value"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:7",
+    "question": "#6. Aşağıdakilerden hangisi HTML form elemanları arasında yer almaz?",
+    "options": [
+      "input",
+      "fieldset",
+      "image",
+      "select",
+      "button"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:8",
+    "question": "#7. 1. _blank – K. En üstteki sayfa\n2. _self – L. İlk açılmış sayfa\n3. _parent – M. Yeni boş sayfa\n4. _top – N. Formun bulunduğu sayfa\nYukarıdaki tabloya göre, formların target özelliğine ilişkin doğru eşleştirme aşağıdakilerin hangisidir?",
+    "options": [
+      "1-K, 2-L, 3-N, 4-M",
+      "1-M, 2-K, 3-N, 4-L",
+      "1-L, 2-N, 3-M, 4-K",
+      "1-M, 2-N, 3-L, 4-K",
+      "1-L, 2-K, 3-N, 4-M"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:9",
+    "question": "#8. Aşağıdakilerden hangisi, kullanıcının görmemesi gereken verileri saklamak için kullanılan form elemanının türüdür?",
+    "options": [
+      "hidden",
+      "text",
+      "password",
+      "checkbox",
+      "file"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:10",
+    "question": "#9. Türkçe'ye özgü karakter sorunu yaşayan bir web tasarımcı sayfa içerisinde aşağıdaki hangi etiket ve parametreyi kullanarak bu sorunu çözebilir?",
+    "options": [
+      "<title charset=”turkish.css”>",
+      "<body charset=”UTF-8”>",
+      "<meta style=”UTF-8”>",
+      "<body style=”UTF-8”>",
+      "<meta charset=”UTF-8”>"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:11",
+    "question": "#10. <font> etiketi kullanılarak yazının tipi değiştirilmek istendiğinde kullanılması gereken parametre aşağıdakilerden hangisidir?",
+    "options": [
+      "color",
+      "charset",
+      "size",
+      "face",
+      "background"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:12",
+    "question": "#11. Youtube videolarının web sayfalarına kolaylıkla eklenmesi için youtube tarafından üretilen entegrasyon kodu aşağıdaki etiketlerden hangisine dayanır?",
+    "options": [
+      "<video>",
+      "<src>",
+      "<address>",
+      "<iframe>",
+      "<link>"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:13",
+    "question": "#12. Videolar üzerinde kontrol sağlamak için HTML5 etiketi kullanılırken, video kontrolünü etkinleştirmek ve video üzerinde başlatma, durdurma, ses kontrolü gibi işlemleri gerçekleştirebilmek için kullanılan parametre aşağıdakilerden hangisidir?",
+    "options": [
+      "autoplay",
+      "manage",
+      "controls",
+      "loop",
+      "settings"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:14",
+    "question": "#13. <img> etiketinin alabileceği parametrelerden biri olan width resmin hangi özelliğini ayarlamaktadır?",
+    "options": [
+      "Genişliğini",
+      "Kalitesini",
+      "Arka plan desenini",
+      "Altındaki metni",
+      "Kaynak adresini"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:15",
+    "question": "#14. Resim haritaları oluşturulurken <img> etiketiyle birlikte kullanılması gereken parametre aşağıdakilerden hangisidir?",
+    "options": [
+      "mapuse",
+      "usemap",
+      "src",
+      "align",
+      "alt"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:16",
+    "question": "#15. Bir pdf dosyasını web sayfasına eklemek isteyen tasarımcı aşağıdaki etiketlerden hangisini kullanmalıdır?",
+    "options": [
+      "<css>",
+      "<usemap>",
+      "<embed>",
+      "<include>",
+      "<usepdf>"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:17",
+    "question": "#16. Aşağıdakilerden hangisi tablo genişliğinin web sayfasının tamamını kaplamasını sağlar?",
+    "options": [
+      "<table style=\"width:100%\">",
+      "table#t01 {width: seksen%;}",
+      "<table width:full>",
+      "<table style=\"width:0.8%\">",
+      "<table#t01 {width: 4/5%;}>"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:18",
+    "question": "#17. Aşağıdaki ifadelerden hangisi, tablo hücrelerini birden fazla sütun boyunca birleştirmek için kullanılan özelliği tanımlar?",
+    "options": [
+      "colspan",
+      "cellpadding",
+      "rowspan",
+      "cellspacing",
+      "align"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:19",
+    "question": "#18. HTML tablolarında açılan bir başlık hücresinin kapatılması hangi etiketle mümkündür?",
+    "options": [
+      "</table>",
+      "</td>",
+      "</br>",
+      "</tr>",
+      "</th>"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:2",
+    "question": "#1. Aşağıdaki IP adresi sınıflarından hangisi, 192 ile 223 arasında bir octet(oktet) değeri ile başlar ?",
+    "options": [
+      "A Sınıfı",
+      "B Sınıfı",
+      "C Sınıfı",
+      "D Sınıfı",
+      "E Sınıfı"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:20",
+    "question": "#19. Aşağıdaki özelliklerden hangisi sayesinde tablolara kimlik numarası verilerek istenilen tablolara farklı özellikler eklenir?",
+    "options": [
+      "color attribute",
+      "href attribute",
+      "style attribute",
+      "id attribute",
+      "title attribute"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:21",
+    "question": "#20. I. Satır\nII. Sütun\nIII. Hücre\nIV. Grafik\nYukarıdakilerden hangileri her tabloda bulunan temel bileşenlerdendir?",
+    "options": [
+      "I ve II",
+      "I ve IV",
+      "II ve III",
+      "III ve IV",
+      "I, II ve III"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:3",
+    "question": "#2. Bir web sayfasının aşağıdaki özelliklerinden hangisi \"<head> </head>\" bölümünde tanımlanır?",
+    "options": [
+      "Sayfanın içeriğinde yer alan metinler, tablolar ve resimler",
+      "Web sayfasının başlığı, karakter seti, metaverileri",
+      "Form elemanları, bağlantılar ve multimedya öğeleri",
+      "Sayfanın kullanıcı arayüzü ve etkileşimli öğeleri",
+      "Sayfanın font tipi ve font boyutları"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:4",
+    "question": "#3. İnternet üzerinden dosyaların iletilmesi amacıyla kullanılan protokol aşağıdakilerden hangisidir?",
+    "options": [
+      "FTP",
+      "DNSP",
+      "TCP",
+      "SMTP",
+      "HTTP"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:5",
+    "question": "#4. Aşağıdakilerden hangisi Web teknolojisinin gelişimiyle paralel olarak kullanılmaya başlayan sunuculardan biri değildir?",
+    "options": [
+      "WEB sunucusu",
+      "Proxy sunucusu",
+      "Ethernet sunucusu",
+      "FTP sunucusu",
+      "DNS sunucusu"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:6",
+    "question": "#5. Bir web tarayıcısının adres çubuğuna “http://www.login.anadolu.edu.tr/login.html” ifadesi yazılarak ilgili sayfa görüntülenmek istendiğinde, web tarayıcısı “anadolu.edu.tr” alan adına ait web sunucusuna hangi protokol ile iletişim kurmak istediğini belirtmektedir?",
+    "options": [
+      "TCP",
+      "WWW",
+      "HTML",
+      "HTTP",
+      "FTP"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:7",
+    "question": "#6. CSS'te bir id seçicisi tanımlanırken kullanılan işaret aşağıdakilerden hangisidir?",
+    "options": [
+      "@",
+      "#",
+      "//",
+      "*",
+      ";"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:8",
+    "question": "#7. HTML tasarımına fazladan boşluk vermek isteyen tasarımcı aşağıdaki özel ifadelerden hangisini kullanmalıdır?",
+    "options": [
+      "&quot;",
+      "&lt;",
+      "&amp;",
+      "&gt;",
+      "&nbsp;"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx:9",
+    "question": "#8. <link rel=”stylesheet” type=”text/css” href=”stil.css” />\netiketi ile aşağıdaki işlevlerden hangisi gerçekleştirilmektedir?",
+    "options": [
+      "“stil.css” dosyasına değiştirilme özelliği katılmaktadır.",
+      "\"still.css\" adlı harici bir CSS dosyası çağrılmaktadır.",
+      "Başka bir web sitesine yönlendirme yapılmaktadır.",
+      "“stil.css” adlı dosya salt okunur yapılmaktadır.",
+      "\"still.css\" adlı dosya silinmektedir."
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2024 - 2025 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:10",
+    "question": "#9. Bir web sayfasının genişliğinin kullanılan cihazın genişliği ile aynı olacağını belirtmek için meta etiketiyle beraber kullanılan ifade aşağıdakilerden hangisidir?",
+    "options": [
+      "min-width",
+      "screen",
+      "device-width",
+      "max-width",
+      "auto"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:11",
+    "question": "#10. Overflow özelliği aşağıdaki değerlerden hangisini aldığında taşan sayfa içeriği görünür durumda olur?",
+    "options": [
+      "scroll",
+      "hidden",
+      "visible",
+      "auto",
+      "clip"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:12",
+    "question": "#11. Web sayfası içinde çizim, etkileşimli canlandırma, oyun veya 3 boyutlu çalışmalar yapmak için kullanılan tuval oluşturma etiketi aşağıdakilerden hangisidir?",
+    "options": [
+      "canvas",
+      "stroke",
+      "context",
+      "input",
+      "head"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:13",
+    "question": "#12. HTML'de web sayfasındaki menü bağlantılarını gruplandırmak için kullanılan etiket aşağıdakilerden hangisidir?",
+    "options": [
+      "nav",
+      "main",
+      "footer",
+      "header",
+      "article"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:14",
+    "question": "#13. İnternet ortamında çalışan siteler, servisler, kaynaklar ve arayüzler üretmek için tasarlanmış yazılımlara ne ad verilir?",
+    "options": [
+      "İnternet protokolü",
+      "Web uygulaması",
+      "İnternet servis sağlayıcısı",
+      "Alan adı",
+      "Web çatısı"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:15",
+    "question": "#14. Aşağıdaki hizalama sınıfı – açıklaması eşleştirmelerinden hangisi doğrudur?",
+    "options": [
+      "text-left: metni dikey ortalar",
+      "text-nowrap: metni dikey hizalar",
+      "text-right: metni sağa hizalar",
+      "text-justify: metni sağa hizalar",
+      "text-center: metni iki yana yaslar"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:16",
+    "question": "#15. Bootstrap'ta form elemanlarının varsayılan dikey yerleşimini yatay hale getirmek için form elementine eklenmesi gereken sınıf aşağıdakilerden hangisidir?",
+    "options": [
+      "form-horizontal",
+      "form-inline",
+      "form-vertical",
+      "form-group",
+      "form-row"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:17",
+    "question": "#16. Bootstrap sisteminde resimleri bir daire içinde göstermek için kullanılan sınıf aşağıdakilerden hangisidir?",
+    "options": [
+      "img-primary",
+      "img",
+      "img-rounded",
+      "img-thumbnail",
+      "img-circle"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:18",
+    "question": "#17. Bir alana ait kavramlar kümesini ve kavramlar arasındaki ilişkilerin biçimsel olarak tanımlanmasına ne ad verilir?",
+    "options": [
+      "Ontoloji",
+      "Web 1.0",
+      "Bilişim",
+      "Bulut Bilişim",
+      "Web 2.0"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:19",
+    "question": "#18. HTML dili aşağıdaki kurumlardan hangisi tarafından geliştirilmiştir?",
+    "options": [
+      "Pentagon",
+      "Oxford",
+      "NASA",
+      "CERN",
+      "MIT"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:2",
+    "question": "#1. İnternet üzerinden dosyaların iletilmesi amacıyla kullanılan protokol aşağıdakilerden hangisidir?",
+    "options": [
+      "DNSP",
+      "TCP",
+      "HTTP",
+      "SMTP",
+      "FTP"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:20",
+    "question": "#19. Aşağıdakilerden hangisi SaaS (Servis olarak yazılım) modelini doğru şekilde ifade eder?",
+    "options": [
+      "Kullanıcıların donanım kiralaması",
+      "Mobil ağların bant genişliğini artırması",
+      "Yalnızca veri toplama hizmeti yapılması",
+      "Yazılımların yalnızca çevrimdışı kurulması",
+      "Kullanıcıların kurulum yapmadan internet üzerinden yazılım kullanması"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:21",
+    "question": "#20. Bir kurum; farklı formatlardaki verilerini özgün biçimleri bozulmadan tek bir havuzda tutup sistemler arasında alışveriş yapmak istiyor.\nBuna göre bu kurumun kullanması gereken işaretleme dili aşağıdakilerden hangisidir?",
+    "options": [
+      "FTP",
+      "XML",
+      "Telnet",
+      "IRC",
+      "POP3"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:3",
+    "question": "#2. HTML tasarımına fazladan boşluk vermek isteyen tasarımcı aşağıdaki özel ifadelerden hangisini kullanmalıdır?",
+    "options": [
+      "&amp;",
+      "&nbsp;",
+      "&quot;",
+      "&lt;",
+      "&gt;"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:4",
+    "question": "#3. I. Circle\nII. Rect\nIII. Curve\nYukarıdakilerden hangileri resim haritalamak için kullanılabilecek parametrelerdendir?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:5",
+    "question": "#4. HTML tablolarında açılan bir başlık hücresinin kapatılması için kullanılan etiket aşağıdakilerden hangisidir?",
+    "options": [
+      "</td>",
+      "</br>",
+      "</tr>",
+      "</th>",
+      "</table>"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:6",
+    "question": "#5. HTML5'te form verileri sunucuya gönderildikten sonra cevabın yeni boş sayfada açılması için target özelliği ile kullanılan değer aşağıdakilerden hangisidir?",
+    "options": [
+      "_self",
+      "_parent",
+      "_main",
+      "_blank",
+      "_top"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:7",
+    "question": "#6. HTML'de bir onay kutusunun sayfa açıldığında işaretli görünmesi için kullanılan özellik aşağıdakilerden hangisidir?",
+    "options": [
+      "checked",
+      "selected",
+      "multiple",
+      "autofocus",
+      "readonly"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:8",
+    "question": "#7. <input type=”text” name=”ad” ------- =”20”>\nYukarıda etiketle oluşturulan text elemanına en fazla 20 karakter uzunluğunda veri girilebilmesini sağlamak için boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+    "options": [
+      "height",
+      "size",
+      "max",
+      "step",
+      "width"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx:9",
+    "question": "#8. HTML form verilerinin adres satırında görünmeden arka planda sunucuya gönderildiği metod aşağıdakilerden hangisidir?",
+    "options": [
+      "OFF",
+      "ON",
+      "GET",
+      "POST",
+      "TARGET"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Final) Dönem Sonu Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:10",
+    "question": "#9. Kelime veya cümle gibi özel seçimlerde stil kullanma amaçlı seçici atayabilmek için aşağıdaki etiketlerden hangisi kullanılır?",
+    "options": [
+      "<href>",
+      "<span>",
+      "<head>",
+      "<type>",
+      "<body>"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:11",
+    "question": "#10. Metin özelliklerinin belirlenmesi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "<h> başlıkları belirlemede kullanılır.",
+      "<font> yazı rengini belirlemek için kullanılır.",
+      "<i> seçilen metni altı çizili yapar.",
+      "<font> yazı büyüklüğünü belirlemek için kullanılır.",
+      "<b> seçilen metni koyu yapar."
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:12",
+    "question": "#11. <img> etiketinin alabileceği parametrelerden biri olan width resmin hangi özelliğini ayarlamaktadır?",
+    "options": [
+      "Genişliğini",
+      "Kalitesini",
+      "Arka plan desenini",
+      "Altındaki metni",
+      "Kaynak adresini"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:13",
+    "question": "#12. Bir web tasarımcısı “iletişim.html” sayfasına şirket logosu eklemek istiyor. Ancak resim görünmüyor. Dosya, “resimler” adlı alt klasörde bulunuyor.\nBu durumda doğru src tanımlaması aşağıdakilerden hangisidir?",
+    "options": [
+      "src=\"resimler/logo.jpg\"",
+      "src=\"logoresimler.jpg\"",
+      "src=\"/logo/resim.jpg\"",
+      "src=\"image/logo.jpg\"",
+      "src=\"../logo.jpg\""
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:14",
+    "question": "#13. Html5 ile bir videonun sayfa yüklenir yüklenmez başlaması için kullanılan parametre aşağıdakilerden hangisidir?",
+    "options": [
+      "loop",
+      "autoplay",
+      "poster",
+      "controls",
+      "width"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:15",
+    "question": "#14. Bir pdf dosyasını web sayfasına eklemek isteyen tasarımcı aşağıdaki etiketlerden hangisini kullanmalıdır?",
+    "options": [
+      "<include>",
+      "<usemap>",
+      "<usepdf>",
+      "<css>",
+      "<embed>"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:16",
+    "question": "#15. Resim haritası oluştururken çokgen tipinde bir alan tanımlamak için kullanılan shape seçeneği aşağıdakilerden hangisidir?",
+    "options": [
+      "circle",
+      "poly",
+      "rect",
+      "cube",
+      "hexa"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:17",
+    "question": "#16. Tablonun temel bileşenleri aşağıdakilerden hangisidir?",
+    "options": [
+      "Satır, sütun, hücre, veri",
+      "Satır, form, çerçeve, veri",
+      "Hücre, div, başlık, stil",
+      "Tablo, sayfa, paragraf, satır",
+      "Sütun, link, resim, veri"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:18",
+    "question": "#17. HTML tablolarında yapılacak hangi CSS tanımlaması tablodaki hücre kenarlığı çizgileri arasında 5 piksellik boşluk bırakılmasını sağlar?",
+    "options": [
+      "empty-border:5px;",
+      "border-spacing:5px;",
+      "border: 5px;",
+      "text-align:5px;",
+      "width:5px;"
+    ],
+    "answer": "B",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:19",
+    "question": "#18. I. rowspan\nII. collapse\nIII. colspan\nYukarıdakilerden hangileri tablolarda yer alan satır ve sütunların bölünmesi amacıyla kullanılır?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:2",
+    "question": "#1. Web sitelerinde Stil tanımlamak için kullanılan ------- hem web sayfası içerisinde bağımsız olarak hem de tüm sayfaları etkileyecek biçimde bağlantılı olarak tanımlanabilmektedir.\nYukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+    "options": [
+      "ASP",
+      "PHP",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:20",
+    "question": "#19. HTML'de hücre ve tablo kenarlıklarını tek kenarlıkta birleştirmek ve hücreler arası boşluğu ayarlamak için kullanılan özellik aşağıdakilerden hangisidir?",
+    "options": [
+      "padding",
+      "display",
+      "border-spacing",
+      "border-collapse",
+      "text-align"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:21",
+    "question": "#20. HTML tablo yapısında tablo başlık metnini sola yaslamak için aşağıdakilerden hangisi kullanılır?",
+    "options": [
+      "tr { text-align: left; }",
+      "td { text-align: left; }",
+      "table { text-align: left; }",
+      "th { text-align: left; }",
+      "caption { text-align: left; }"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:3",
+    "question": "#2. İnternetin ortaya çıkış sürecinde geliştirilen paket anahtarlama tekniği, aşağıdaki araştırmacılardan hangisinin çalışmaları sonucunda ortaya çıkmıştır?",
+    "options": [
+      "Leonard Kleinrock",
+      "Vannevar Bush",
+      "Doug Engelbart",
+      "Ted Nelson",
+      "Robert Metcalfe"
+    ],
+    "answer": "A",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi elektronik postaların gönderilmesi için oluşturulan protokoldür?",
+    "options": [
+      "HTTP",
+      "URP",
+      "HTML",
+      "SMTP",
+      "ARP"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:5",
+    "question": "#4. Tim Berners-Lee tarafından 1990 yılında yazılan ve günümüz webinin 3 temel teknolojisi kabul edilen teknolojiler aşağıdakilerden hangisidir?",
+    "options": [
+      "DNS, IP, URL",
+      "WWW, IP, DNS",
+      "TCP, FTP, HTTP",
+      "SMTP, HTML, FTP",
+      "HTTP, HTML, URL"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:6",
+    "question": "#5. Temel görevi internet trafiğinin daha verimli kullanılabilmesini ve aynı sayfayı görüntülemek isteyen kullanıcıların hızlı bir biçimde web sayfasına erişimini sağlamak olan sunucular aşağıdakilerden hangisidir?",
+    "options": [
+      "FTP sunucusu",
+      "DNS sunucusu",
+      "Web sunucusu",
+      "Proxy sunucusu",
+      "E-posta sunucusu"
+    ],
+    "answer": "D",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:7",
+    "question": "#6. HTML'de sayfaya eklenmek istenen link, <a> etiketinin hangi özelliğinin içerisine yazılır?",
+    "options": [
+      "style",
+      "url",
+      "href",
+      "blank",
+      "target"
+    ],
+    "answer": "C",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:8",
+    "question": "#7. HTML'de &(ve) karakterini doğru bir şekilde görüntülemek için kullanılması gereken özel karakter kodu aşağıdakilerden hangisidir?",
+    "options": [
+      "&nbsp",
+      "&lt",
+      "&gt",
+      "&quot",
+      "&amp"
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  },
+  {
+    "id": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx:9",
+    "question": "#8. Bir HTML belgesinde Türkçe karakter sorunu yaşanmaması için kullanılan meta etiketi aşağıdakilerden hangisidir?",
+    "options": [
+      "refresh=\"10\"",
+      "type=\"windows\"",
+      "color=\"blue\"",
+      "author=\"Ahmet\"",
+      "charset=\"UTF-8\""
+    ],
+    "answer": "E",
+    "sourceFile": "ANADOLU AÖF/YÖNETİM BİLİŞİM SİSTEMLERİ/WEB TABANLI KODLAMA/Web Tabanlı Kodlama Dersi 2025 - 2026 Yılı (Vize) Ara Sınav Soruları.xlsx"
+  }
+]
