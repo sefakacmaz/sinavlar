@@ -1,0 +1,782 @@
+[
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:10",
+    "question": "#9. Aşağıdakilerden hangisi açık kaynak kodlu olarak kullanılabilen bir office uygulamasıdır?",
+    "options": [
+      "Microsoft Excel",
+      "Libre Office Calc",
+      "Apple Keynote",
+      "WPS Writer",
+      "MS Access"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:11",
+    "question": "#10. Sosyal medya ile hayatımıza giren trol kavramı bilişim etiğinin hangi boyutunu ihlal etmektedir?",
+    "options": [
+      "Fikri mülkiyet",
+      "Köken",
+      "Erişebilirlik",
+      "Doğruluk",
+      "Gizlilik"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:12",
+    "question": "#11. Aşağıdakilerden hangisinde dijital okur yazarlığın 3 boyutu doğru olarak verilmiştir?",
+    "options": [
+      "Bilişsel-Sosyal Duygusal-Teknik",
+      "Teknik- Bilişsel- Davranışsal",
+      "Teknik- Uygulamacı - Davranışsal",
+      "Bilişsel-Sosyal Duygusal-Uygulamacı",
+      "Teknik- Sosyal Duygusal- Davranışsal"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:13",
+    "question": "#12. Aşağıdakilerden hangisi TSE-17799 (Bilgi Güvenliği Yönetim Standardı) çalışmasındaki bilgi güvenliğinin unsurları arasında yer almaz?",
+    "options": [
+      "Kullanılabilirlik",
+      "İnkar edememe",
+      "Şeffaflık",
+      "Gizlilik",
+      "Bütünlük"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:14",
+    "question": "#13. Aşağıdakilerden hangisi bilgisayar tarafından üretilen ses, görüntü, grafik ve küresel konumlandırma sistemi verileriyle gerçek dünyadaki çevrenin zenginleştirilmesini sağlayan bilgi teknolojisidir?",
+    "options": [
+      "Bulut bilişim",
+      "Makine Öğrenimi",
+      "Bilgi Sistemi",
+      "Uzman Sistem",
+      "Arttırılmış gerçeklik"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangisi çevrimiçi kullanılabilen ofis uygulamalarından biri değildir?",
+    "options": [
+      "Google Docs",
+      "Ethercalc",
+      "Google Slides",
+      "WPS presentation",
+      "Microsoft 365 Word"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:16",
+    "question": "#15. Bir üniversitenin her bir kampüsünde ayrı ayrı yer alan ağlar ….. olarak adlandırılırken, bu ağların birleşiminden ….. oluşur. Yukarıdaki boşluklara sırasıyla aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Yerel Alan Ağı -Metropolitan Alan ağı",
+      "Yerel Alan Ağı- Geniş Alan Ağı",
+      "Metropolitan Alan ağı-Geniş Alan Ağı",
+      "Yerel Alan Ağı-Özel Sanal Ağ",
+      "Metropolitan Alan ağı-Özel Sanal Ağ"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:17",
+    "question": "#16. Aşağıdakilerden hangisi büyük veri yığınları içerisinden gelecekle ilgili tahminde bulunulmasını sağlayabilecek örüntülerin belirlenmesi ve bilginin keşfedilmesi sürecini ifade eder?",
+    "options": [
+      "Bulanık Mantık",
+      "Sezgisel Algoritmalar",
+      "Veri madenciliği",
+      "Metasezgisel algoritmalar",
+      "Yapay Sinir Ağları"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:18",
+    "question": "#17. E-ticaret yapan satıcıların elinde herhangi bir stok bulundurmadan sipariş alıp satış yaptığı perakende satış şekli aşağıdakilerden hangisidir?",
+    "options": [
+      "İnternetten stoksuz satış",
+      "Yatay E-ticaret",
+      "Dikey E-ticaret",
+      "Çapraz Satışlar",
+      "Yukarı Satışlar"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:19",
+    "question": "#18. Organizasyonlarda son kullanıcıların operasyonel iş süreçlerinde kullanımı için veri işleyen bilişim sistemleri hangi gruptadır?",
+    "options": [
+      "Üst yönetim bilişim sistemleri",
+      "Operasyon destek sistemleri",
+      "Uzman sistemler",
+      "Karar destek sistemleri",
+      "Yönetim bilişim sistemleri"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:2",
+    "question": "#1. Aşağıdakilerden hangisi günümüzde en hızlı katı hal sürücüsü (diski) olarak kullanılmaktadır?",
+    "options": [
+      "SATA",
+      "mSATA",
+      "M.2 SATA",
+      "RAM",
+      "M.2 NVMe"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:20",
+    "question": "#19. Aşağıdaki e-ticaret sınıflamalarından hangisi tüketiciden devlete yapılan e-ticareti göstermektedir?",
+    "options": [
+      "B2C",
+      "B2B",
+      "G2C",
+      "C2G",
+      "C2B"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisi e-devlet uygulamasının amaçlarından biri değildir?",
+    "options": [
+      "7/24 hizmet sağlama",
+      "Kurum ve kullanıcıların doğru koordinasyonu",
+      "Bürokrasinin artması",
+      "Rüşvetin kalkması",
+      "Zaman kazancı sağlamak"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:3",
+    "question": "#2. Büyük verinin 5 bileşeni hangi şıkta doğru olarak verilmiştir?",
+    "options": [
+      "Çeşitlilik-Hız-Hacim-Doğrulama-Oranlanabilirlik",
+      "Hız-Hacim-Doğrulama-Değer-Homojenlik",
+      "Toplanabilirlik- Hacim- Doğrulama-Hız-Çeşitlilik",
+      "Çeşitlilik-Hız-Hacim-Doğrulama-Değer",
+      "Toplanabilirlik- Hacim- Doğrulama-Hız-Homojenlik"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:4",
+    "question": "#3. Cinsiyet, medeni durum gibi özellikler hangi ölçüm skalası ile değerlendirilir?",
+    "options": [
+      "Nominal Ölçek",
+      "Ordinal Ölçek",
+      "Sayısal Ölçek",
+      "Aralıklı Ölçek",
+      "Oran Ölçek"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:5",
+    "question": "#4. Bilgisayar açıldığında ilk olarak çalışan yazılım hangisidir?",
+    "options": [
+      "Ofis programı",
+      "Komut satırı",
+      "BIOS",
+      "Antivirüs programı",
+      "İşletim sistemi"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:6",
+    "question": "#5. Bilişim sistemlerinin sınıflandırılmasında hangisi operasyon destek sistemleri arasında yer almaz?",
+    "options": [
+      "Hareket işleme sistemleri",
+      "Karar destek sistemleri",
+      "Bilgi yönetim sistemleri",
+      "Kurumsal işbirliği sistemleri",
+      "Ofis otomasyon sistemleri"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:7",
+    "question": "#6. Aşağıdakilerden hangisi bilgi sistemlerinin görevleri arasında yer almaz?",
+    "options": [
+      "Müşteri memnuniyeti ve etkin verimlilik için katkı sağlamak",
+      "Faydalı bilgi kaynağı sağlamak",
+      "Yöneticilerin etkin karar almalarına yardımcı olmak",
+      "İnsan kaynağının verimliliğini artırmak",
+      "Rekabette kısıtlama yapmak"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:8",
+    "question": "#7. Doğru ve yanlış olmak üzere iki değer alan veri türü hangisidir?",
+    "options": [
+      "Mekansal veri türü",
+      "Boolean veri türü",
+      "Zamansal veri türü",
+      "Metinsel veri türü",
+      "Sayısal veri türü"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx:9",
+    "question": "#8. Bilgisayar ile ağın geri kalanı arasında yer alabilecek saldırganlara veya bilgisayar korsanlarına karşı korumayı sağlayan donanım hangisidir?",
+    "options": [
+      "Erişim noktası",
+      "Köprü",
+      "Anahtar",
+      "Ağ Arabirim kartı",
+      "Güvenlik duvarı"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:10",
+    "question": "#9. Aşağıdakilerden hangisi bilgi sistemi kaynaklarının bütünlüğünü, gizliliğini ve erişilebilirliğini korumak maksadıyla uygulanan tedbirlerin tamamıdır?",
+    "options": [
+      "Sistem Güvenliği",
+      "Bilgi Güvenliği",
+      "Bilişim Güvenliği",
+      "Ağ Güvenliği",
+      "Veri Güvenliği"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:11",
+    "question": "#10. Doğru ve yanlış olmak üzere iki değer alan veri türü hangisidir?",
+    "options": [
+      "Metinsel Veri Türü",
+      "Boolean Veri Türü",
+      "Mekansal Veri Türü",
+      "Sayısal Veri Türü",
+      "Zamansal Veri Türü"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:12",
+    "question": "#11. Aşağıdakilerden hangisi büyük veri yığınları içerisinden gelecekle ilgili tahminde bulunulmasını sağlayabilecek örüntülerin belirlenmesi ve bilginin keşfedilmesi sürecini ifade eder?",
+    "options": [
+      "Bulanık Mantık",
+      "Veri Madenciliği",
+      "Metasezgisel Algoritmalar",
+      "Yapay Sinir Ağları",
+      "Sezgisel Algoritmalar"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:13",
+    "question": "#12. Windows işletim sistemi ile uyumlu olarak çalışan ve sadece düz metin dosyalarını düzenlemek amacıyla kullanılan uygulama aşağıdakilerden hangisidir?",
+    "options": [
+      "GalaxyNote",
+      "OneNote",
+      "Wordpad",
+      "Textpad",
+      "Notepad"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:14",
+    "question": "#13. Güvenli Soket Katmanı (GSK) ile ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "options": [
+      "Bağlantı gizlidir.",
+      "Karşı tarafın kimliği açık anahtar şifreleme ile doğrulanabilir.",
+      "Bağlantı güvenilirdir.",
+      "Üst düzey protokollerin üstünde, TCP/IP'nin ise altında yer alır.",
+      "Aktarım başlayıp anahtar belirlendikten sonra, şifreleme işlemi kullanılır."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:15",
+    "question": "#14. Aşağıdaki bellek tiplerinden hangisinde tutulan veriler bilgisayar kapandığı zaman ya da elektrik kesildiğinde silinir?",
+    "options": [
+      "RAM",
+      "EEPROM",
+      "EPROM",
+      "ROM",
+      "PROM"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:16",
+    "question": "#15. Aşağıdaki kablosuz ağ standartları arasında en güncel ve en yüksek veri iletim hızına hangisi sahiptir?",
+    "options": [
+      "IEEE 802.11g",
+      "IEEE 802.11i",
+      "IEEE 802.11n",
+      "IEEE 802.11a",
+      "IEEE 802.11b"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:17",
+    "question": "#16. Aşağıdakilerden hangisi e-devletin boyutları arasında yer almaz?",
+    "options": [
+      "E-Hizmet",
+      "E-Demokrasi",
+      "E-Yönetim",
+      "E-Yardım",
+      "E-Ticaret"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:18",
+    "question": "#17. Aşağıdakilerden hangisi karar vericinin sezgi ve deneyimleri ile subjektif değerlendirmelerine müracaat etmesi gereken karar sürecidir?",
+    "options": [
+      "Yapısal Karar Süreci",
+      "Yarı Yapısal Karar Süreci",
+      "Stratejik Karar Süreci",
+      "Stratejik Olmayan Karar Süreci",
+      "Yapısal Olmayan Karar Süreci"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:19",
+    "question": "#18. Riskin neredeyse olmadığı, sürecin tamamen algoritmik olarak tanımlanabildiği karar süreci aşağıdakilerden hangisidir?",
+    "options": [
+      "Operasyonel Karar Süreci",
+      "Yarı Yapısal Karar Süreci",
+      "Yapısal Karar Süreci",
+      "Yapısal Olmayan Karar Süreci",
+      "Stratejik Karar Süreci"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:2",
+    "question": "#1. Aşağıdakilerden hangisi e-ticarette sadece aynı ürün grubunun satışının yapılması olarak tanımlanır?",
+    "options": [
+      "Dikey E-ticaret",
+      "İnternetten Stoksuz Satış",
+      "Yukarı Satışlar",
+      "Yatay E-ticaret",
+      "Çapraz Satışlar"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:20",
+    "question": "#19. Cinsiyet, medeni durum gibi özellikler hangi ölçüm skalası ile değerlendirilir?",
+    "options": [
+      "Aralıklı Ölçek",
+      "Sayısal Ölçek",
+      "Oran Ölçek",
+      "Ordinal Ölçek",
+      "Nominal Ölçek"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisi daha önce ziyaret edilen web sitelerini arşivlemektedir?",
+    "options": [
+      "Yer İmleri",
+      "Gizli Sekme",
+      "Açılış Sayfası",
+      "Eklentiler",
+      "Web Geçmişi"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:3",
+    "question": "#2. Aşağıdakilerden hangisi sunum yapacakların dikkat etmesi gereken durumlardan biri değildir?",
+    "options": [
+      "Sunumlarda uzun cümlelere yer verilmesi",
+      "Çok uzun cümlelerin kullanılmaması",
+      "Sunumlarda önemli noktaların somut olarak vurgulanması",
+      "Sunum süresinin çok uzun olmaması",
+      "Sunumlarda görsel araçlara yer verilmesi"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi ofis ortamında koordinasyon ve iletişim süreçlerini desteklemek suretiyle çalışanların üretkenliğini arttıran özel uygulamalardandır?",
+    "options": [
+      "Bilgi Yönetim Sistemi",
+      "Ar-ge Yönetim Sistemleri",
+      "Ofis Otomasyon Sistemleri",
+      "Yönetim Bilişim Sistemleri",
+      "Kurumsal İşbirliği Sistemleri"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:5",
+    "question": "#4. Aşağıdakilerden hangisi bilgisayar tarafından üretilen ses, görüntü, grafik ve küresel konumlandırma sistemi verileriyle gerçek dünyadaki çevrenin zenginleştirilmesini sağlayan bilgi teknolojisidir?",
+    "options": [
+      "Bilgi Sistemi",
+      "Arttırılmış Gerçeklik",
+      "Makine Öğrenimi",
+      "Bulut Bilişim",
+      "Uzman Sistem"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:6",
+    "question": "#5. Aşağıdakilerden hangisi ağ topolojileri arasında yer almaz?",
+    "options": [
+      "Yıldız Ağ Topolojisi",
+      "Doğrusal Ağ Topolojisi",
+      "Eğrisel Ağ Topolojisi",
+      "Halka Ağ Topolojisi",
+      "Ağaç Ağ Topolojisi"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:7",
+    "question": "#6. Büyük verinin 5 bileşeni hangi şıkta doğru olarak verilmiştir?",
+    "options": [
+      "Hız-Hacim-Doğrulama-Değer-Homojenlik",
+      "Toplanabilirlik-Hacim-Doğrulama-Hız-Homojenlik",
+      "Çeşitlilik-Hız-Hacim-Doğrulama-Oranlanabilirlik",
+      "Çeşitlilik-Hız-Hacim-Doğrulama-Değer",
+      "Toplanabilirlik-Hacim-Doğrulama-Hız-Çeşitlilik"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:8",
+    "question": "#7. Aşağıdakilerden hangisi internetin hizmetlerinden biri değildir?",
+    "options": [
+      "Forumlar",
+      "MS Office",
+      "Çevrimiçi Oyunlar",
+      "World Wide Web Protokolü",
+      "E-posta Hizmeti"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx:9",
+    "question": "#8. Aşağıdakilerden hangisi yazılım geliştiricilerin kodlama süreçlerini hızlandırmada kullandıkları yazılımlardır?",
+    "options": [
+      "Geliştirme Yazılımları",
+      "Yardımcı Yazılımlar",
+      "Aygıt Sürücüleri",
+      "Donanım Yazılımları",
+      "İşletim Sistemi"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:10",
+    "question": "#9. Aşağıdakilerden hangisi büyük veri yığınları içerisinden gelecekle ilgili tahminde bulunulmasını sağlayabilecek örüntülerin belirlenmesi ve bilginin keşfedilmesi sürecini ifade eder?",
+    "options": [
+      "Sezgisel Algoritmalar",
+      "Bulanık Mantık",
+      "Veri madenciliği",
+      "Yapay Sinir Ağları",
+      "Metasezgisel algoritmalar"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:11",
+    "question": "#10. Aşağıdakilerden hangisi arama motoru optimizasyonunun sağladığı avantajlardan biridir?",
+    "options": [
+      "Web sayfasını arama motorlarında üst sıralara çıkarması",
+      "Web sayfasını arama motorlarında arka sayfalara göndermesi",
+      "Web sayfasının içeriği hakkında bilgi vermesi",
+      "Anahtar kelimeler aracılığıyla organik olmayan kullanıcıların da tıklamasını sağlaması",
+      "Web sayfasını arama motorlarında reklamlı göstermesi"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:12",
+    "question": "#11. Aşağıdakilerden hangisi hem karar vericinin sezgilerine ve deneyimlerine hem de algoritmik bilgilere dayanan bir karar sürecidir?",
+    "options": [
+      "Taktiksel Karar Süreci",
+      "Rasyonel Karar Süreci",
+      "Yarı yapısal karar süreci",
+      "Yapısal olmayan karar süreci",
+      "Yapısal karar süreci"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:13",
+    "question": "#12. Aşağıdakilerden hangisi Büyük Veri (Big Data) bileşenlerinden biri değildir?",
+    "options": [
+      "Çeşitlilik",
+      "Hacim",
+      "Doğrulama",
+      "Değişkenlik",
+      "Hız"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:14",
+    "question": "#13. Aşağıdakilerden hangisi e-ticarette sadece aynı ürün grubunun satışının yapılması olarak tanımlanır?",
+    "options": [
+      "Çapraz satışlar",
+      "Dikey E-ticaret",
+      "İnternetten stoksuz satış",
+      "Yatay e-ticaret",
+      "Yukarı satışlar"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangisi herhangi bir yazılımın derlenerek makine diline çevrilmeden önce, yazılımın geliştirilmesi sırasında kullanılan programlama diliyle yazılmış halini ifade etmektedir?",
+    "options": [
+      "Freeware",
+      "Açık erişim",
+      "Kaynak kod",
+      "Açık kaynak yazılım",
+      "Shareware"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:16",
+    "question": "#15. Aşağıdaki bellek tiplerinden hangisinde tutulan veriler bilgisayar kapandığı zaman ya da elektrik kesildiğinde silinir?",
+    "options": [
+      "EPROM",
+      "ROM",
+      "EEPROM",
+      "PROM",
+      "RAM"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:17",
+    "question": "#16. Aşağıdakilerden hangisi bilgi hiyerarşisi piramitinde en üstte yer alır?",
+    "options": [
+      "Enformasyon",
+      "Bilgi",
+      "Bilgelik",
+      "İçgörü",
+      "Veri"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:18",
+    "question": "#17. Verilerin filtrelendiği, sıralandığı bir takım istatistik analizlerinin yapıldığı Excel sekmesi aşağıdakilerden hangisidir?",
+    "options": [
+      "Formulas",
+      "Review",
+      "View",
+      "Data",
+      "Insert"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:19",
+    "question": "#18. SMTP protokolü ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Bir SMTP sistemi, başka bir SMTP sisteminden mail alabilmekte veya gönderebilmektedir.",
+      "Mail transferinde hız kazandırır.",
+      "Basit e-posta transfer protokolü olarak bilinir.",
+      "E-posta gönderirken sunucu ile istemci arasında iletişim biçimini belirler.",
+      "Bu protokol 1982 yılında yayınlanmıştır"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:2",
+    "question": "#1. Aşağıdaki e-ticaret sınıflamalarından hangisi tüketiciden devlete yapılan e-ticareti göstermektedir?",
+    "options": [
+      "B2C",
+      "B2B",
+      "G2C",
+      "C2B",
+      "C2G"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:20",
+    "question": "#19. Büyük ölçekli optimizasyon problemlerinin çözümü için optimuma yakın sonuçlar üretmek üzere iteratif sonuçlar üreten yöntem hangisidir?",
+    "options": [
+      "Veri Madenciliği",
+      "Metasezgisel Algoritmalar",
+      "Derin Öğrenme",
+      "Bulanık Mantık",
+      "Yapay Sinir Ağları"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisi hareket işlem sistemlerinin çıktılarından biri değildir?",
+    "options": [
+      "Özet raporlar",
+      "Eylem raporları",
+      "Detaylı raporlar",
+      "Listeler",
+      "Hareketler"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:3",
+    "question": "#2. Aşağıdakilerden hangisi iki düğüm arası bağlantıdan ibaret olan ağ topolojisidir?",
+    "options": [
+      "Ağaç",
+      "Bus",
+      "Halka",
+      "Yıldız",
+      "Noktadan noktaya"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi “Bilgi Güvenliği Yönetim Standardı” bilgi güvenliğinin unsurlarına göre bilgiyi alan ya da veren tarafların, o bilgiyi aldığını veya verdiğini reddedememesini sağlama işlemi olarak tanımlanmıştır?",
+    "options": [
+      "İnkar edememe",
+      "Bütünlük",
+      "Gizlilik",
+      "Kullanılabilirlik",
+      "Kimlik kanıtlama"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:5",
+    "question": "#4. Aşağıdakilerden hangisi ağ topolojileri arasında yer almaz?",
+    "options": [
+      "Doğrusal ağ topolojisi",
+      "Eğrisel ağ topolojisi",
+      "Ağaç ağ topolojisi",
+      "Yıldız ağ topolojisi",
+      "Halka ağ topolojisi"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:6",
+    "question": "#5. Aşağıdakilerden hangisi çevrimiçi kullanılabilen ofis uygulamalarından biri değildir?",
+    "options": [
+      "WPS presentation",
+      "Google Docs",
+      "Ethercalc",
+      "Microsoft 365 Word",
+      "Google Slides"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:7",
+    "question": "#6. Hareket işlem sistemleri girdi, işlem ve çıktı olmak üzere 3 katmandan oluşur. Aşağıdakilerden hangisi işlem katmanında yer almaz?",
+    "options": [
+      "Eylem rapor",
+      "Hesaplama",
+      "Sıralama",
+      "Birleştirme",
+      "Doğrulama"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:8",
+    "question": "#7. Aşağıdaki kavramlardan hangisi kısaca “işlenmiş veri” olarak tanımlanabilir?",
+    "options": [
+      "İçgörü",
+      "Bilgi",
+      "Bilgelik",
+      "Enformasyon",
+      "Kavrama"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx:9",
+    "question": "#8. Aşağıdakilerden hangisi bilgi sistemi kaynaklarının bütünlüğünü, gizliliğini ve erişilebilirliğini korumak maksadıyla uygulanan tedbirlerin tamamıdır?",
+    "options": [
+      "Ağ güvenliği",
+      "Sistem güvenliği",
+      "Veri güvenliği",
+      "Bilgi güvenliği",
+      "Bilişim güvenliği"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/BİLGİ TEKNOLOJİLERİ/Bilgi Teknolojileri 2025-2026 Final Soruları.xlsx"
+  }
+]

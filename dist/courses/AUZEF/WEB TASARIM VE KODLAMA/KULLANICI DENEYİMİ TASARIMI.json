@@ -1,0 +1,522 @@
+[
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:10",
+    "question": "#9. Aşağıdakilerden hangisi fikri görselleştirme araçlarında aranan özelliklerinden biri değildir?",
+    "options": [
+      "Dışa aktarma/devretme seçenekleri",
+      "İş birliği ve geribildirim toplama",
+      "Grafik tasarım olanakları",
+      "Hazır arayüz kitleriyle uyumluluk",
+      "Çeşitli seviyelerde görselleştirme"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:11",
+    "question": "#10. Aşağıdakilerden hangisi erişilebilirlik tasarımı hedeflerinden biri değildir?",
+    "options": [
+      "Dijital erişilebilirlik",
+      "Bilişsel erişilebilirlik",
+      "Etkileşimli erişilebilirlik",
+      "Duyusal erişilebilirlik",
+      "Fiziksel erişilebilirlik"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:12",
+    "question": "#11. Benzerlik izlenimini artıran temel özellikler aşağıdaki seçeneklerden hangisinde doğru olarak verilmiştir?",
+    "options": [
+      "Konum - düzen - renk",
+      "Renk - boyut - konum",
+      "Renk - biçim - konum",
+      "Renk - konum - boyut",
+      "Boyut - biçim - renk"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:13",
+    "question": "#12. Aşağıdakilerden hangisi prototipleme düzeylerinden biri değildir?",
+    "options": [
+      "Çoklu",
+      "Çoklu karma",
+      "Düşük",
+      "Yüksek",
+      "Karma"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:14",
+    "question": "#13. Tasarım sistemine göre atomik tasarımda atom aşağıdaki hangi kavrama denk gelir?",
+    "options": [
+      "Şablon",
+      "Desen",
+      "Molekül",
+      "Varlık",
+      "Bileşen"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangisi Doherty eşiğini optimize etmek için kullanılan tekniklerden biridir?",
+    "options": [
+      "Hizalama",
+      "Bulanıklaştırma",
+      "Vurgulama",
+      "Ortaya çıkarma",
+      "Zamanlama"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:16",
+    "question": "#15. Müşteriye yönelik yapılacak bir sunumda aşağıdaki hangi düzey wireframe neden seçilmelidir?",
+    "options": [
+      "Düşük sadakatli. Çünkü düşük maliyetlidir.",
+      "Yüksek sadakatli. Çünkü gerçek içeriklerden yararlanır.",
+      "Yüksek sadakatli. Çünkü tasarım çözümünü daha etkili aktarır.",
+      "Yüksek sadakatli. Çünkü tasarımın rakiplerden farkını ortaya koyar.",
+      "Düşük sadakatli. Çünkü hızlı ve pratiktir."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:17",
+    "question": "#16. Etkileşim tasarımının iki ana bileşeni aşağıdakilerden hangisidir?",
+    "options": [
+      "Arayüz - cihaz",
+      "Cihaz - üretici",
+      "Ortam - varlık",
+      "Arayüz - kullanıcı",
+      "Kullanıcı - cihaz"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:18",
+    "question": "#17. Aşağıdakilerden hangisi kullanıcı gereksinimlerinden biri değildir?",
+    "options": [
+      "Sosyal gereksinimleri",
+      "Biyolojik gereksinimleri",
+      "Güvenlik gereksinimleri",
+      "Saygınlık gereksinimleri",
+      "Fizyolojik gereksinimleri"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:19",
+    "question": "#18. Birincil button’un (Call To Action Button – CTA) ana amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Kullanıcının kritik eylemde bulunmasını sağlamaktır.",
+      "Modern ve tasarım estetiği için gereklidir.",
+      "Tutarlı ve bütüncül tasarım için gereklidir.",
+      "Kullanıcının diğer uygulamalardaki gibi akıcı bir deneyimi sağlamaktır.",
+      "Kullanıcıya güzel ve hoş görünmektir."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:2",
+    "question": "#1. Aşağıdakilerden hangisi arayüz tasarımında bir çıktı öğesi değildir?",
+    "options": [
+      "Kart tasarımı",
+      "Carousel",
+      "Slider",
+      "Alt gezinme çubuğu",
+      "Akordeon"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:20",
+    "question": "#19. Aşağıdakilerden hangisi tasarım sistemi tekniğidir?",
+    "options": [
+      "Tutarlı tasarım",
+      "Uzlaşmacı tasarım",
+      "Dengeli tasarım",
+      "Bütüncül tasarım",
+      "Atomik tasarım"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:21",
+    "question": "#20. Netnografyanın etnografya araştırma yöntemlerinden farkı aşağıdakilerden hangisidir?",
+    "options": [
+      "Ortam bağımsız olması",
+      "Fiziksel ortamlarda yürütülmesi",
+      "Sanal ortamlarda yürütülmesi",
+      "Güncel ve popüler olması",
+      "Çok net ve geçerli olması"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:3",
+    "question": "#2. Arayüz animasyonları, sistemle kullanıcı arasında aşağıdakilerden hangisini pekiştirir?",
+    "options": [
+      "Akıcı kullanım",
+      "Hataları gizleme",
+      "Estetik güzellik",
+      "Duygusal bağ",
+      "İşlevsel kolaylık"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:4",
+    "question": "#3. Kullanılabilirlik ölçeği hangi esaslara dayanmalıdır?",
+    "options": [
+      "Hassaslık, Güvenilirlik, Geçerlilik",
+      "Gerçeklik, Güvenilirlik, Hassaslık",
+      "Gerçeklik, Güvenilirlik, Güncellik",
+      "Hassaslık, Güvenilirlik, Güncellik",
+      "Hassaslık, Gerçeklik, Güncellik"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:5",
+    "question": "#4. Tasarımda eskiz çizimi gerekli olma nedeni aşağıdakilerden hangisidir?",
+    "options": [
+      "Çeşitlendirme için",
+      "Keşif için",
+      "Prototipleme için",
+      "Merak için",
+      "Yaratıcılık için"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:6",
+    "question": "#5. Kritik alanlardaki aktif kullanıcı sayısının artışını aşağıdaki oranlardan hangisi ölçer?",
+    "options": [
+      "Kazanma oranı",
+      "Yeni kullanıcı kazanma oranı",
+      "Yapışkanlık oranı",
+      "Tekrar ziyaret oranı",
+      "Tutma oranı"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:7",
+    "question": "#6. Favicon aşağıdaki ortamlardan hangisi için kullanılır?",
+    "options": [
+      "Web siteleri",
+      "Tablet uygulamaları",
+      "Yazılımlar",
+      "Tasarım çözümleri",
+      "Mobil uygulamaları"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:8",
+    "question": "#7. Aşağıdaki araştırma tekniklerinden hangisi kullanılabilirlik için kullanılmaz?",
+    "options": [
+      "Etkileşim desenleri",
+      "A/B testleri",
+      "Kullanıcı geri bildirimi",
+      "Odak grubu",
+      "Kullanıcı deneyimi haritaları"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx:9",
+    "question": "#8. Aşağıdaki kriterlerden hangisi mobil uygulama simgesi için uygun değildir?",
+    "options": [
+      "SVG formatında olmalı",
+      "PNG formatında olmalı",
+      "32-bit renk derinliğinde olmalı",
+      "SRGB renk evreninde olmalı",
+      "Maksimum 1024 KB boyutunda olmalı"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:10",
+    "question": "#9. Metinsel ifadelerin bir dizi istek yanıt akışıyla gerçekleştiği arabirim aşağıdakilerden hangisidir?",
+    "options": [
+      "Toplu işlem",
+      "Komut satırı",
+      "Pencere grafik tabanlı",
+      "Resim tabanlı",
+      "Grafik tabanlı"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:11",
+    "question": "#10. Tasarım sistemine göre atomik tasarımda atom aşağıdaki hangi kavrama denk gelir?",
+    "options": [
+      "Molekül",
+      "Bileşen",
+      "Şablon",
+      "Desen",
+      "Varlık"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:12",
+    "question": "#11. Etkileşim tasarımında “Kullanıcı eylemleri üzerinde hakimiyete sahip olmalı.” ifadesi aşağıdaki prensiplerinden hangisini ifade eder?",
+    "options": [
+      "Kullanıcının dilini kullanma",
+      "Benzeşik öğeler kullanma",
+      "Kontrolü kullanıcıya bırakma",
+      "Önceden sezilir olma",
+      "Affedici olma"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:13",
+    "question": "#12. Etkileşim tasarımını, grafik tasarımından ayıran unsur aşağıdakilerden hangisi de değildir?",
+    "options": [
+      "Ortamın ve etki tepkinin de tasarlanmasını önemser.",
+      "Mesajın ve etki tepkinin de tasarlanmasını önemser.",
+      "İmajın ve etki tepkinin de tasarlanmasını önemser.",
+      "Zamanın ve etki tepkinin de tasarlanmasını önemser.",
+      "Boyutun ve etki tepkinin de tasarlanmasını önemser."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:14",
+    "question": "#13. Aşağıdakilerden hangisi bir prototipleme türü değildir?",
+    "options": [
+      "Uygulama alanları",
+      "İşleme yönelik prototipleme",
+      "Pilot sistemler",
+      "Çalışma alanları",
+      "Sunuma yönelik prototipleme"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:15",
+    "question": "#14. Alt gezinme çubuğu tasarımıyla ilgili aşağıdaki hususlardan hangisi yanlıştır?",
+    "options": [
+      "Her bir öğedeki etiket en fazla beş kelimeden meydana gelmelidir.",
+      "Her bir öğe, en az baş parmakla kullanılabilecek kadar büyük olmalıdır.",
+      "Çok fazla renk kullanmak veya her sekmeye farklı bir renk atamak ters etki yaratabilir.",
+      "Kullanılan simgeler sade ve aşina olmalıdır.",
+      "Tek satırı aşmamalıdır."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:16",
+    "question": "#15. Yalın Kullanıcı Deneyimi yaklaşımı ile Çevik Kullanıcı Deneyimi yaklaşımı arasındaki fark aşağıdakilerden hangisidir?",
+    "options": [
+      "Çevik kullanıcı deneyimi mühendis kökenli proje yönetimi odaklı bir yaklaşım iken, yalın kullanıcı deneyimi daha az kayıpla ana probleme odaklanan bir proje yönetimi anlayışı sunar.",
+      "Çevik kullanıcı deneyimi daha hızlı hareket etmeyi sağlar. Yalın kullanıcı deneyimi ise, tasarımı öncelikli kılar.",
+      "Çevik kullanıcı deneyimi kısa döngülerle projeyi hayata geçirir. Yalın kullanıcı deneyimi ise uzun döngülerle, sürekli iyileştirmelerle projeyi şekillendirir.",
+      "Çevik kullanıcı deneyiminde fikrin gerçekleştirilmesi önemlidir. Tasarım ve yazılım geliştirme aşamaları çok kritiktir. Yalın kullanıcı deneyimi tasarımı ise, fikrin gerçekleştirilmesini şekillendirir.",
+      "Çevik kullanıcı deneyimini tasarımcının mühendis gibi düşünmesine odaklanır. Yalın kullanıcı deneyimi ise, fikri sadeleştirerek kısa zamanda gerçekleştirmeyi hedefler."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:17",
+    "question": "#16. Arayüz öğeleri için renge eşdeğer kullanılan parametre aşağıdakilerden hangisidir?",
+    "options": [
+      "Ton",
+      "Doku",
+      "Yoğunluk",
+      "Çizgi",
+      "Şekil"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:18",
+    "question": "#17. Kullanıcı araştırmalarının ana amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Kullanıcıyı tanımlama",
+      "Tutum ve davranışları keşfetme",
+      "Tasarımı doğrulama",
+      "Geliştirmeyi doğrulama",
+      "Veri güdümlü tasarlama"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:19",
+    "question": "#18. Arayüz animasyonları, sistemle kullanıcı arasında aşağıdakilerden hangisini pekiştirir?",
+    "options": [
+      "Hataları gizleme",
+      "Duygusal bağ",
+      "İşlevsel kolaylık",
+      "Estetik güzellik",
+      "Akıcı kullanım"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:2",
+    "question": "#1. Müşteriye yönelik yapılacak bir sunumda kullanılacak wireframe düzeyi ve bunun gerekçesi aşağıdakilerin hangisinde birlikte doğru olarak verilmiştir?",
+    "options": [
+      "Düşük sadakatli wireframe - Çünkü düşük maliyetlidir.",
+      "Düşük sadakatli wireframe - Çünkü hızlı ve pratiktir.",
+      "Yüksek sadakatli wireframe -Çünkü tasarımın rakiplerden farkını ortaya koyar.",
+      "Yüksek sadakatli wireframe - Çünkü gerçek içeriklerden yararlanır.",
+      "Yüksek sadakatli wireframe Çünkü tasarım çözümünü daha etkili aktarır."
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:20",
+    "question": "#19. Aşağıdakilerden hangisi tekil seçim kutusunun seçimine yönelik kritik bir durum değildir?",
+    "options": [
+      "Kullanıcıdan sadece tek seçim yapması istediği durumlarda kullanılır.",
+      "Eğer çok fazla seçenek varsa seçenekler kategoriye ayrılarak gruplandırılabilir.",
+      "En fazla on beş seçenek için kullanılmalıdır.",
+      "Dikey/yatay düzende de kullanılabilir.",
+      "Farklı durumları farklı biçimlerde tasarlanmalıdır."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:21",
+    "question": "#20. Favicon aşağıdaki ortamlardan hangisi için kullanılır?",
+    "options": [
+      "Tablet uygulamaları",
+      "Mobil uygulamaları",
+      "Tasarım çözümleri",
+      "Yazılımlar",
+      "Web siteleri"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:3",
+    "question": "#2. Aşağıdakilerden hangisi doherty eşiğini optimize etmek için kullanılan tekniklerden biridir?",
+    "options": [
+      "Ortaya çıkarma",
+      "Zamanlama",
+      "Hizalama",
+      "Bulanıklaştırma",
+      "Vurgulama"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi prototipleme düzeylerinden biri değildir?",
+    "options": [
+      "Yüksek",
+      "Çoklu",
+      "Düşük",
+      "Çoklu karma",
+      "Karma"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:5",
+    "question": "#4. Aşağıdakilerden hangisi fikri görselleştirme araçlarında aranan özelliklerinden biri değildir?",
+    "options": [
+      "Grafik tasarım olanakları",
+      "Dışa aktarma/devretme seçenekleri",
+      "İş birliği ve geribildirim toplama",
+      "Hazır arayüz kitleriyle uyumluluk",
+      "Çeşitli seviyelerde görselleştirme"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:6",
+    "question": "#5. Kullanılabilirlik ölçeği hangi esaslara dayanmalıdır?",
+    "options": [
+      "Gerçeklik Güvenilirlik Güncellik",
+      "Hassaslık Gerçeklik Güncellik",
+      "Hassaslık Güvenilirlik Geçerlilik",
+      "Gerçeklik Güvenilirlik Hassaslık",
+      "Hassaslık Güvenilirlik Güncellik"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:7",
+    "question": "#6. Aşağıdakilerden hangisi tasarım sisteminin etkilerinden biri değildir?",
+    "options": [
+      "Probleme odaklanmasına imkân tanır. Tasarım sürekli değişmesini engeller. Tasarım kaynaklı gecikmelerin önüne geçer.",
+      "Eklenen yeni bileşenlerle ve tasarlanan yeni öğelerle mevcut yapı arasındaki tutarlılığı korur.",
+      "Projenin ölçeklenebilir ve ölçülebilir olmasını sağlar.",
+      "Tasarım sistemi sayesinde tutarı, bütüncül, tekrarlanan bir çözüm seti üzerinden hareket edilir.",
+      "Projenin hızlı tasarlanmasını, ölçeklenebilir ve tutarlı olmasını sağlar."
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:8",
+    "question": "#7. Sezgisel Kullanım yapılma biçimi aşağıdakilerden hangisidir?",
+    "options": [
+      "Tasarımın içerisinde yer alan dil sade olabilir ama ifadeler karmaşık olmalıdır. Kullanıcı engel aştığını hissetmelidir. Motive olmalıdır. Sistem kullanıcı tecrübelerine, bilgi birikimlerine referans oluşturmalıdır.",
+      "Sistem daha önceki kullanıcı tecrübelerine, bilgi birikimlerine referans oluşturarak yeni deneyimler bilgi birikimine göre inşa edilmelidir.",
+      "Tasarımın içerisinde yer alan dil, bilgi basit ve temel düzeyde olmalıdır. Sistem daha önceki kullanıcı tecrübelerine, bilgi birikimlerine referans oluşturmalıdır. Anlaşılabilir ve basit bilgiler üzerine inşa edilmelidir.",
+      "Tasarımın içerisinde yer alan dil, bilgi basit ve temel düzeyde olması yeterlidir.",
+      "Sistem daha önceki kullanıcı tecrübelerine, bilgi birikimlerine referans oluşturarak yeni deneyimler inşa edilmelidir."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx:9",
+    "question": "#8. Bilgi mimarisi aşağıdakilerin hangisi ile başlar?",
+    "options": [
+      "Araştırma",
+      "Kavramsallaştırma",
+      "Kategorizasyon",
+      "Planlama",
+      "Temsiliyet"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/KULLANICI DENEYİMİ TASARIMI/Kullanıcı Deneyimi Tasarımı 2025-2026 Final Soruları.xlsx"
+  }
+]

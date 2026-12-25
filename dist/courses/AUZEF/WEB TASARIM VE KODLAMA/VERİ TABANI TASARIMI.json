@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:10",
+    "question": "#9. Bir tabloda yer alan herhangi bir kaydın bağlantılı olduğu tabloda birden fazla kayıtla eşleşebilmesi; ancak ilişkinin tersi yönünde en fazla bir kayıtla eşleşilmesi durumunda elde edilen ilişki türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Bire bir",
+      "Çoğa çok",
+      "Bire çok",
+      "Aza az",
+      "Çoğa az"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:11",
+    "question": "#10. Aşağıdaki hangi nitelik fonksiyonel bağımlılık ifadesinin sol tarafına eklenmek için en uygundur?",
+    "options": [
+      "baslik",
+      "soyad",
+      "ePosta",
+      "ad",
+      "evAdresi"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:12",
+    "question": "#11. Aşağıdakilerden hangisi uygun bir veri tabanı tablosu adıdır?",
+    "options": [
+      "Kullanici",
+      "KULLANICI_TABLOSU",
+      "kullanıcı",
+      "kullanıcılarTablosu",
+      "Kullanıcılar"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:13",
+    "question": "#12. Aşağıdakilerden hangisi fonksiyonel bağımlılık ifadesinin sol tarafında yer almak için en uygundur?",
+    "options": [
+      "ulke",
+      "dil",
+      "sehir",
+      "radyoFrekansi",
+      "radyoAdı"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:14",
+    "question": "#13. Aşağıdakilerden hangisi geçerli bir zaman damgasıdır?",
+    "options": [
+      "1663318419T11:45:30+03:00",
+      "1663318419",
+      "1663318419T11:40",
+      "166 331 84 19",
+      "1663318419+3:00"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangi normal form, aynı hücrenin tek bir veri almasını zorunlu kılar?",
+    "options": [
+      "Birinci normal form",
+      "Boyce-Codd normal formu",
+      "Üçüncü normal form",
+      "İkinci normal form",
+      "Dördüncü normal form"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:16",
+    "question": "#15. Aynı tablonun kendisiyle ilişkili olması durumunda ortaya çıkan veri tabanı yapısına ne ad verilir?",
+    "options": [
+      "Ağ",
+      "Hiyerarşik",
+      "İlişkisel",
+      "Geleneksel",
+      "Bağlantılı"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:17",
+    "question": "#16. Sürekli kayıt alan, merkezi bir kayıt tablosu bulunduran veri tabanı tasarımlarına verilen ortak ad nedir?",
+    "options": [
+      "Yıldız şema",
+      "Normal form",
+      "Bağlantı tablosu",
+      "İlişkisel veri tabanı",
+      "Hiyerarşik veri"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:18",
+    "question": "#17. Aşağıdakilerden hangisi normal formun özelliklerinden biri değildir?",
+    "options": [
+      "Sürecin sonunda normalize veri tabanına ulaşılır.",
+      "Test etmek zor olabilir.",
+      "3 adımdan oluşur.",
+      "Veri tabanı tasarlama sürecinin bileşenleridir.",
+      "Kurallardan meydana gelir."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:19",
+    "question": "#18. Ölçüm ile elde edilen veri türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Bilgi",
+      "Özgün",
+      "Nitel",
+      "Enformasyon",
+      "Nicel"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:2",
+    "question": "#1. Aşağıdakilerden hangisi veri saklama türlerinden biri değildir?",
+    "options": [
+      "Web servisler",
+      "Hiyerarşik veri tabanları",
+      "Geleneksel dosya saklama yöntemi",
+      "İlişkisel veri tabanları",
+      "Ağ veri tabanları"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:20",
+    "question": "#19. Farklı kaynaklardan elde edilen veri türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Veri kümesi",
+      "İkincil veri",
+      "Birincil veri",
+      "Enformasyon",
+      "Bilgi"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisi, normalizasyon sürecinin test edilememesinin sebeplerinden birisidir?",
+    "options": [
+      "Sürecin nesnel olması.",
+      "Sürecin sonlandırılamaması.",
+      "Sürecin adımlardan oluşması.",
+      "Sürecin otomatik olması.",
+      "Sürecin öznel olması."
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:3",
+    "question": "#2. Urun (ürün) ile Musteri (müşteri) tabloları arasındaki ilişki türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Çoğa az",
+      "Çoğa çok",
+      "Çoğa bir",
+      "Bire bir",
+      "Bire çok"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi tablolar arasında bulunan bağlantı türlerinden biri değildir?",
+    "options": [
+      "Çoğa çok",
+      "Bire bir",
+      "Çoğa bir",
+      "Bire çok",
+      "Çoğa az"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:5",
+    "question": "#4. Bir mahkeme süreci için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en uygunsuzdur?",
+    "options": [
+      "Sehir (şehir)",
+      "Davalı (davalı)",
+      "Hakim",
+      "Davaci (davacı)",
+      "Yil (yıl)"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:6",
+    "question": "#5. Verilerin bir araya getirilmesiyle elde edilen anlamlı yargılara aşağıdakilerden hangi ad verilmektedir?",
+    "options": [
+      "Bilgi",
+      "Bilgelik",
+      "Veri tabanı",
+      "Enformasyon",
+      "Veri kümesi"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:7",
+    "question": "#6. Ders kaydı için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en uygunsuzdur?",
+    "options": [
+      "Ders",
+      "OgretimUyesi (öğretim üyesi)",
+      "Ogrenci (öğrenci)",
+      "Diploma",
+      "Kampus"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:8",
+    "question": "#7. Futbol maçları yapılan bir oyun için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en uygunsuzdur?",
+    "options": [
+      "Takim (takım)",
+      "Hakem",
+      "Stadyum",
+      "Altyapi (altyapı)",
+      "Mac (maç)"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx:9",
+    "question": "#8. Aşağıdakilerden hangisi uygun bir veri tabanı tablosu değişkeni adıdır?",
+    "options": [
+      "isyeriadresi",
+      "TelefonNumarasi",
+      "evAdresi",
+      "Kullanıcı",
+      "KULLANICI_BİLGİLERİ"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2022-2023 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:10",
+    "question": "#9. Hangisi, uygun bir veri tabanı tablosu adıdır?",
+    "options": [
+      "kullanıcı",
+      "değişken",
+      "bilgi",
+      "Siparis",
+      "SİSTEM"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:11",
+    "question": "#10. Bir banka için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en uygunsuzdur?",
+    "options": [
+      "Kisi (kişi)",
+      "Kasa",
+      "Transfer",
+      "Hesap",
+      "Arac (araç)"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:12",
+    "question": "#11. Aşağıdakilerden hangisi yıldız şema veri tabanına daha uygun bir örnektir?",
+    "options": [
+      "Konferans katılımcıları",
+      "Banka hesap bilgileri",
+      "Teknoloji marketi ürün kayıtları",
+      "Otoyol geçişleri",
+      "Yayınevi kayıtları"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:13",
+    "question": "#12. Bir tabloda hem id hem de plaka niteliklerinin bulunması aşağıdaki hangi normal forma aykırıdır?",
+    "options": [
+      "Beşinci normal form",
+      "İkinci normal form",
+      "Dördüncü normal form",
+      "Birinci normal form",
+      "Üçüncü normal form"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:14",
+    "question": "#13. Hangi nitelik, fonksiyonel bağımlılık ifadesinin sol tarafına eklenmek için uygun değildir?",
+    "options": [
+      "kimlikNumarasi",
+      "seriNumarasi",
+      "aciklama",
+      "sicilNumarasi",
+      "tutar"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:15",
+    "question": "#14. Hangi nitelik, fonksiyonel bağımlılık ifadesinin sol tarafına eklenmek için en uygundur?",
+    "options": [
+      "cinsiyet",
+      "telefonNumarasi",
+      "id",
+      "postaKodu",
+      "kimlikSeriNo"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:16",
+    "question": "#15. Aşağıdakilerden hangisi veri saklama türlerinden biri değildir?",
+    "options": [
+      "Geleneksel dosya saklama yöntemi",
+      "Hiyerarşik veri tabanları",
+      "Web servisler",
+      "İlişkisel veri tabanları",
+      "Ağ veri tabanları"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:17",
+    "question": "#16. Aşağıdakilerden hangisi uygun bir veri tabanı tablosu adıdır?",
+    "options": [
+      "Kullanıcılar",
+      "KULLANICI_TABLOSU",
+      "kullanıcı",
+      "Kullanici",
+      "kullanıcılarTablosu"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:18",
+    "question": "#17. Bir tabloda yer alan herhangi bir kaydın bağlantılı olduğu tabloda birden fazla kayıtla eşleşebilmesi; ancak ilişkinin tersi yönünde en fazla bir kayıtla eşleşilmesi durumunda elde edilen ilişki türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Bire bir",
+      "Çoğa az",
+      "Aza az",
+      "Çoğa çok",
+      "Bire çok"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:19",
+    "question": "#18. Urun (ürün) ile Musteri (müşteri) tabloları arasındaki ilişki türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Çoğa az",
+      "Bire çok",
+      "Çoğa bir",
+      "Bire bir",
+      "Çoğa çok"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:2",
+    "question": "#1. Aşağıdaki hangi normal form, aynı hücrenin tek bir veri almasını zorunlu kılar?",
+    "options": [
+      "Birinci normal form",
+      "Üçüncü normal form",
+      "Boyce-Codd normal formu",
+      "Dördüncü normal form",
+      "İkinci normal form"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:20",
+    "question": "#19. Bir uçak yolculuğu için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en uygunsuzdur?",
+    "options": [
+      "Yolcu",
+      "HavalimaniTransfer (havalimanı transfer)",
+      "Personel",
+      "Ucus (uçuş)",
+      "Havalimani (havalimanı)"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:21",
+    "question": "#20. Bir nakliye firması için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en uygunsuzdur?",
+    "options": [
+      "Vergi",
+      "Urun (ürün)",
+      "Arac (araç)",
+      "Surucu (sürücü)",
+      "Depo"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:3",
+    "question": "#2. Aynı tablonun kendisiyle ilişkili olması durumunda ortaya çıkan veri tabanı yapısına ne ad verilir?",
+    "options": [
+      "Ağ",
+      "Geleneksel",
+      "Hiyerarşik",
+      "Bağlantılı",
+      "İlişkisel"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi ikincil verinin avantajlarındandır?",
+    "options": [
+      "Veri toplandıktan sonra ön işleme zorunluluğu olması.",
+      "İsteğe uygun toplanması.",
+      "Amaca tam uyumlu olması.",
+      "Düşük maliyetle elde edilmesi.",
+      "Toplanacak veriyle ilgili ayrıntılı çalışma gerektirmesi."
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:5",
+    "question": "#4. Aşağıdakilerden hangisi tablolar arasında bulunan bağlantı türlerinden biri değildir?",
+    "options": [
+      "Çoğa bir",
+      "Çoğa az",
+      "Bire bir",
+      "Bire çok",
+      "Çoğa çok"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:6",
+    "question": "#5. Aşağıdakilerden hangisinde bilgelik hiyerarşisinin adımları doğru verilmiştir?",
+    "options": [
+      "Veri - Bilgi - Bilgelik - Enformasyon",
+      "Veri - Enformasyon - Bilgi - Bilgelik",
+      "Enformasyon - Bilgelik - Veri - Bilgi",
+      "Bilgelik - Bilgi - Veri - Enformasyon",
+      "Veri - Bilgi - Enformasyon - Bilgelik"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:7",
+    "question": "#6. Araştırma ve benzeri faaliyetler ile elde ettiğimiz, ifade, durum, özellik ve benzeri sayısal olmayan veri türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Nitel",
+      "Nicel",
+      "Özgün",
+      "Bilgi",
+      "Enformasyon"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:8",
+    "question": "#7. Sistem ayarları gibi diğer tablolarla ilişki kurmadan oluşturulan tablolara ne ad verilir?",
+    "options": [
+      "Normalize",
+      "İlişkisel",
+      "Hiyerarşik",
+      "Ağ",
+      "Bağlantısız"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx:9",
+    "question": "#8. Bir tabloda; bir nitelik ya da nitelik grubunun, birden fazla niteliğe fonksiyonel bağımlı olması durumu aşağıdaki hangi normal forma aykırıdır?",
+    "options": [
+      "Boyce-Codd normal form",
+      "Birinci normal form",
+      "Üçüncü normal form",
+      "İkinci normal form",
+      "Dördüncü normal form"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:10",
+    "question": "#9. Oyun ve Sahne tabloları arasındaki ilişki türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Çoğa çok",
+      "Bire bir",
+      "Çoğa az",
+      "Çoğa bir",
+      "Bire çok"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:11",
+    "question": "#10. Aşağıdakilerden hangisinin fonksiyonel bağımlılık ifadesinin sağ tarafında yer alması daha uygundur?",
+    "options": [
+      "gorusmeIcerigi",
+      "gorusmeZamani",
+      "arayan",
+      "aranan",
+      "sebeke"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:12",
+    "question": "#11. Sürekli kayıt alan, merkezi bir kayıt tablosu bulunduran veri tabanı tasarımlarına verilen ortak ad aşağıdakilerden hangisidir?",
+    "options": [
+      "Hiyerarşik veri",
+      "İlişkisel veri tabanı",
+      "Normal form",
+      "Yıldız şema",
+      "Bağlantı tablosu"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:13",
+    "question": "#12. Aşağıdakilerden hangisi literatürde yer alan normal formlardan biri değildir?",
+    "options": [
+      "İkinci Normal Form",
+      "Sıfırıncı Normal Form",
+      "Birinci Normal Form",
+      "Dördüncü Normal Form",
+      "Üçüncü Normal Form"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:14",
+    "question": "#13. Aşağıdakilerden hangisi normal formun özelliklerinden biri değildir?",
+    "options": [
+      "3 adımdan oluşur.",
+      "Test etmek zor olabilir.",
+      "Veri tabanı tasarlama sürecinin bileşenleridir.",
+      "Sürecin sonunda normalize veri tabanına ulaşılır.",
+      "Kurallardan meydana gelir."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:15",
+    "question": "#14. Aşağıdakilerden hangisi yıldız şema veri tabanına daha uygun bir örnektir?",
+    "options": [
+      "Konferans katılımcıları",
+      "Otoyol geçişleri",
+      "Teknoloji marketi ürün kayıtları",
+      "Yayınevi kayıtları",
+      "Banka hesap bilgileri"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:16",
+    "question": "#15. Aşağıdakilerden hangisi bir veri tabanı yönetim sistemi değildir?",
+    "options": [
+      "MongoDB",
+      "Java",
+      "SQLite",
+      "Microsoft Access",
+      "MySQL"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:17",
+    "question": "#16. Futbol maçları yapılan bir oyun için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en uygunsuzdur?",
+    "options": [
+      "Mac (maç)",
+      "Hakem",
+      "Stadyum",
+      "Takim (takım)",
+      "Altyapi (altyapı)"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:18",
+    "question": "#17. Bir tabloda; bir nitelik ya da nitelik grubunun, birden fazla niteliğe fonksiyonel bağımlı olması durumu aşağıdaki hangi normal forma aykırıdır?",
+    "options": [
+      "İkinci normal form",
+      "Birinci normal form",
+      "Dördüncü normal form",
+      "Üçüncü normal form",
+      "Boyce-Codd normal form"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:19",
+    "question": "#18. Bir tabloda yer alan herhangi bir kaydın ilişkili olduğu tabloda birden fazla kayıtla eşleşmesi durumunda kullanılan işaret aşağıdakilerden hangisidir?",
+    "options": [
+      "Zorunlu",
+      "İsteğe bağlı",
+      "Çok",
+      "Az",
+      "Tek"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:2",
+    "question": "#1. Aşağıdakilerden hangisi nitelik, fonksiyonel bağımlılık ifadesinin sol tarafına kesinlikle eklenemeyecek bir seçenektir?",
+    "options": [
+      "kategori",
+      "ipAdresi",
+      "aciklama",
+      "adi",
+      "siraNumarasi"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:20",
+    "question": "#19. Bir hastane yönetim sistemi için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en uygunsuzdur?",
+    "options": [
+      "Doktor",
+      "Recete",
+      "Tedavi",
+      "Hasta",
+      "Marka"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:21",
+    "question": "#20. Bir perakende satış sistemi için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en uygunsuzdur?",
+    "options": [
+      "Urun",
+      "Stok",
+      "Havuz",
+      "Satis",
+      "Musteri"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:3",
+    "question": "#2. Veri sorgulamak için kullanılan SQL komutu aşağıdakilerden hangisidir?",
+    "options": [
+      "UPDATE",
+      "SELECT",
+      "INSERT INTO",
+      "SHOW",
+      "DELETE"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:4",
+    "question": "#3. Bir tablonun birincil anahtarının ilişki sağlayabilmek için diğer tabloda bulunmasıyla oluşan niteliğe verilen ad aşağıdakilerden hangisidir?",
+    "options": [
+      "Kontrol anahtarı",
+      "Birincil anahtar",
+      "İkincil anahtar",
+      "Azalan anahtar",
+      "Sıralı sayısal anahtar"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:5",
+    "question": "#4. Aşağıdakilerden hangisi temel veri tiplerinden biri değildir?",
+    "options": [
+      "İkili",
+      "Ondalıklı sayı",
+      "Tam sayı",
+      "Karakter katarı (string)",
+      "Karakter"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:6",
+    "question": "#5. Kullanici (kullanıcı) ve Tweet (metin içerikli sosyal medya gönderisi) tabloları arasındaki ilişki türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Bire çok",
+      "Çoğa bir",
+      "Bire bir",
+      "Çoğa çok",
+      "Çoğa az"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:7",
+    "question": "#6. Aşağıdakilerden hangisi, uygun bir veri tabanı tablosu adıdır?",
+    "options": [
+      "SİSTEM",
+      "kullanıcı",
+      "bilgi",
+      "Siparis",
+      "değişken"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:8",
+    "question": "#7. 10 karakterlik bir metnin bellekte kapladığı bayt miktarı aşağıdakilerden hangisidir?",
+    "options": [
+      "32",
+      "16",
+      "8",
+      "10",
+      "1"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx:9",
+    "question": "#8. Aşağıdakilerden hangisi geçerli bir zaman damgasıdır?",
+    "options": [
+      "1663318419+3:00",
+      "1663318419T11:45:30+03:00",
+      "1663318419T11:40",
+      "166-331-84-19",
+      "1663318419"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2024-2025 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:10",
+    "question": "#9. Bir veri tabanı yönetim sistemi (VTYS), aşağıdakilerden hangisini gerçekleştirmek konusunda fayda sağlamaz?",
+    "options": [
+      "Verinin grafiklerle görselleştirilmesi.",
+      "Kullanıcılara yetkiler verilmesi.",
+      "Veri tabanına kayıt girilmesi",
+      "Bilgisayar programlarının veri tabanına erişiminin sağlanması.",
+      "Yeni bir veri tabanı oluşturulması."
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:11",
+    "question": "#10. Aşağıdakilerden hangisi uygun bir veri tabanı tablosu değişkeni (alan/sütun) adıdır?",
+    "options": [
+      "SistemeGirisZamani",
+      "KAYIT TARİHİ",
+      "sistem zamani",
+      "songorulduguipadresi",
+      "sonGorulmeTarihi"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:12",
+    "question": "#11. Futbol maçları yapılan bir oyun için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en az uygundur?",
+    "options": [
+      "Altyapi (altyapı)",
+      "Takim (takım)",
+      "Hakem",
+      "Mac (maç)",
+      "Stadyum"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:13",
+    "question": "#12. Bir niteliğin, başka bir nitelik üzerine işlem uygulanarak elde edilmemesi gerekliliği aşağıdaki hangi normal form ile vurgulanmaktadır?",
+    "options": [
+      "Dördüncü normal form",
+      "Beşinci normal form",
+      "Üçüncü normal form",
+      "Alan/anahtar normal form",
+      "Boyce-Codd normal form"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:14",
+    "question": "#13. Şifreleri veri tabanında saklamak için sıklıkla tercih edilen yöntem aşağıdakilerden hangisidir?",
+    "options": [
+      "Dönüştürme",
+      "Nitelik haline getirme",
+      "Özetleme",
+      "İlişkilendirme",
+      "Sıkıştırma"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:15",
+    "question": "#14. Sürekli kayıt alan, merkezi bir kayıt tablosu bulunduran veri tabanı tasarımlarına verilen ortak ad aşağıdakilerden hangisidir?",
+    "options": [
+      "İlişkisel veri tabanı",
+      "Normal form",
+      "Yıldız şema",
+      "Hiyerarşik veri",
+      "Bağlantı tablosu"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:16",
+    "question": "#15. Aşağıdakilerden hangisi veri saklama türlerinden biri değildir?",
+    "options": [
+      "İlişkisel veri tabanları",
+      "Hiyerarşik veri tabanları",
+      "Web servisler",
+      "Geleneksel dosya saklama yöntemi",
+      "Ağ veri tabanları"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:17",
+    "question": "#16. Aşağıdaki niteliklerden hangisi fonksiyonel bağımlılık ifadesinin sol tarafına eklenmek için en uygundur?",
+    "options": [
+      "evAdresi",
+      "ePosta",
+      "ad",
+      "soyad",
+      "baslik"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:18",
+    "question": "#17. Verilerin satır ve sütunlar şeklinde kaydedildiği yapıya verilen ad aşağıdakilerden hangisidir?",
+    "options": [
+      "Birincil veri",
+      "Veri ambarı",
+      "JSON",
+      "Veri kümesi",
+      "Veri tabanı"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:19",
+    "question": "#18. Aşağıdakilerden hangisi tablolar arasında bulunan bağlantı türlerinden biri değildir?",
+    "options": [
+      "Çoğa bir",
+      "Bire çok",
+      "Çoğa çok",
+      "Çoğa az",
+      "Bire bir"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:2",
+    "question": "#1. Yalnızca “7” sayısı ele alındığında ve bu sayı üzerinden bir sonuç ya da yargıya varılamadığı bilindiğinde; bu sayı aşağıdakilerden hangisi olarak ele alınabilir?",
+    "options": [
+      "Bilgelik",
+      "Veri",
+      "Bilgi",
+      "Enformasyon",
+      "Değer"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:20",
+    "question": "#19. Oyun ve Sahne tabloları arasındaki ilişki türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Çoğa az",
+      "Çoğa bir",
+      "Çoğa çok",
+      "Bire çok",
+      "Bire bir"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:21",
+    "question": "#20. Aşağıdakilerden hangisinde bilgelik hiyerarşisinin (DIKW) adımları doğru verilmiştir?",
+    "options": [
+      "Veri - Bilgi - Enformasyon - Bilgelik",
+      "Veri - Bilgi - Bilgelik - Enformasyon",
+      "Enformasyon - Bilgelik - Veri - Bilgi",
+      "Bilgelik - Bilgi - Veri - Enformasyon",
+      "Veri - Enformasyon - Bilgi - Bilgelik"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:3",
+    "question": "#2. Bir banka için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en az uygundur?",
+    "options": [
+      "Arac (araç)",
+      "Kisi (kişi)",
+      "Transfer",
+      "Kasa",
+      "Hesap"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:4",
+    "question": "#3. Aşağıdakilerden hangisi fonksiyonel bağımlılığın bir sonucu değildir?",
+    "options": [
+      "Veri erişim hızının artması",
+      "Veri tekrarının azalması",
+      "Veri tabanı tasarımının iyileşmesi",
+      "Veri tutarlılığının artması",
+      "Veri hacminin artması"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:5",
+    "question": "#4. Bir metnin, girdi boyutundan bağımsız olarak sabit bir boyutta karakterle ifade edilmesine verilen ad aşağıdakilerden hangisidir?",
+    "options": [
+      "Fonksiyonel hale getirme",
+      "Normalize etme",
+      "Küçültme",
+      "Özetleme",
+      "Sıkıştırma"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:6",
+    "question": "#5. Alan/Anahtar Normal Form (Domain/Key Normal Form) aşağıdaki norm formların hangisinden sonra gelir?",
+    "options": [
+      "Dördüncü Normal Form",
+      "Altıncı Normal Form",
+      "Boyce-Codd Normal Form",
+      "Üçüncü Normal Form",
+      "Beşinci Normal Form"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:7",
+    "question": "#6. Konferans için geliştirilen veri tabanında aşağıdaki tablolardan hangisinin bulunması en az uygundur?",
+    "options": [
+      "Urun",
+      "Katilimci (katılımcı)",
+      "Salon",
+      "Oturum",
+      "Katilim (katılım)"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:8",
+    "question": "#7. Urun (ürün) ile Musteri (müşteri) tabloları arasındaki ilişki türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Bire çok",
+      "Çoğa çok",
+      "Çoğa az",
+      "Çoğa bir",
+      "Bire bir"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx:9",
+    "question": "#8. Aşağıdaki hangi normal form, aynı hücrenin tek bir veri almasını zorunlu kılar?",
+    "options": [
+      "Boyce-Codd normal formu",
+      "Birinci normal form",
+      "Dördüncü normal form",
+      "Üçüncü normal form",
+      "İkinci normal form"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/VERİ TABANI TASARIMI/Veri Tabanı Tasarımı 2025-2026 Final Soruları.xlsx"
+  }
+]

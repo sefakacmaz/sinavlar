@@ -1,0 +1,444 @@
+[
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:10",
+    "question": "#9. I. Arama algoritmalarının hepsinde, aranan elemanın içinde bulunduğu dizinin küçükten büyüğe sıralanmış olması gerekir. II. Bir arama algoritması kullanılarak aranan bir eleman ilgili dizide bulunmazsa, başka bir algoritma ile eleman bulunabilir. III. Tüm sıralama algoritmaları aynı performansla çalışır. IV. Bazı sıralama algoritmaları problemi daha küçük parçalara bölerek ele alır. Arama ve sıralama algoritmaları ile ilgili olarak yukarıdaki ifadelerden hangisi veya hangileri yanlıştır?",
+    "options": [
+      "II ve III",
+      "Yalnız II",
+      "II ve IV",
+      "I, II ve III",
+      "Yalnız I"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:11",
+    "question": "#10. Bir arama algoritması için aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Aranan eleman ilgili dizide bulunmak zorundadır, aksi halde algoritma çalışmaya başlayamaz.",
+      "Aranan eleman dizinin ilk elemanı olamaz.",
+      "Arama algoritmalarının performansı sıralama algoritmalarından farklı olarak, veri boyutuna göre değişmez.",
+      "Her arama algoritması dizideki değerleri tek tek tarar.",
+      "Aranan elemanın dizide olmaması algoritmanın verimliliği açısından olabilecek en kötü durumu ifade eder."
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:12",
+    "question": "#11. Yukarıda verilen kaba kodun çıktısı aşağıdakilerden hangisidir?",
+    "options": [
+      "120",
+      "5",
+      "0",
+      "1",
+      "24"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:13",
+    "question": "#12. Yukarıdaki programda A’nın çift sayı olup olmamasına göre iki farklı hesap yapılmaktadır. Buna göre A’nın çift sayı olup olmadığının kontrol edilmesi için programda soru işareti olan yere yazılması gerekenler hangi şıkta doğru verilmiştir?",
+    "options": [
+      "A * 2 = 0",
+      "A = %2",
+      "A = A + 2",
+      "A % 2 = 0",
+      "A / 2 = 0"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:14",
+    "question": "#13. Bir iş yerinin mesai saatleri 8:30-17:30 arasındadır. Girilen saati kontrol ederek iş yerinin mesai saatleri dışında olduğunu belirten kaba kod aşağıdakilerden hangisidir?",
+    "options": [
+      "EĞER (saat > 8:30 VE saat < 17:30) ise YAZ (“Mesai saatleri dışındayız.”)",
+      "EĞER (saat > 8:30 VEYA saat < 17:30) ise YAZ (“Mesai saatleri dışındayız.”)",
+      "EĞER (saat < 17:30) ise YAZ (“Mesai saatleri dışındayız.\")",
+      "EĞER (saat > 8:30 VE saat >17:30) ise YAZ (“Mesai saatleri dışındayız.”)",
+      "EĞER (saat 17:30) ise YAZ (“Mesai saatleri dışındayız.”)"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:15",
+    "question": "#14. Yukarıdaki akış diyagramında gösterilen program ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "i programda önceden tanımlanmıştır.",
+      "Girilen kelime kullanıcının istediği kadar yazdırılacaktır.",
+      "Kullanıcı tarafından bir kelime girilmesi istenmektedir.",
+      "Programda bir adet for döngüsü çalışmaktadır.",
+      "Programda seçimli yapı bulunmamaktadır."
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:16",
+    "question": "#15. I. Tek boyutlu diziler satırlar ve sütunlardan oluşur. II. Birden fazla tek boyutlu dizinin bir araya gelmesi ile iki boyutlu diziler oluşur. III. Tek bir indis değeri kullanımı yeterlidir. IV. İki for döngüsü kullanılarak oluşturulabilir. Tek boyutlu diziler ile ilgili olarak yukarıdaki ifadelerden hangisi ya da hangileri yanlıştır?",
+    "options": [
+      "I, II ve III",
+      "Yalnız II",
+      "II ve III",
+      "Yalnız I",
+      "I ve IV"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:17",
+    "question": "#16. I. Algoritma yardımı ile bir problemin çözümüne dair adımlar tek tek veya aşama aşama ifade edilemez. II. Bir arama algoritması, istenen elemanı dizide arayabilmek için, dizi elemanlarının sıralanmış olmasını gerektirebilir. III. Arama algoritmalarının performansı algoritmadan algoritmaya farklılık gösterir. IV. Sıralama algoritmalarından bazıları, elemanların karşılaştırılarak sıralanması mantığına göre çalışır. Algoritmalar ile ilgili olarak yukarıdaki ifadelerden hangisi ya da hangileri yanlıştır?",
+    "options": [
+      "Yalnız I",
+      "I, II ve IV",
+      "I ve III",
+      "II ve IV",
+      "Yalnız II"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:18",
+    "question": "#17. Tasarlanan iki ayrı kaba kodda şu işlemler yapılmaktadır: “Her iki kaba kodda da kullanıcının birer sayı girmesi istenir. Birinci kaba kodda sayı 10’dan küçükse sayının 5 katı hesaplanır, sayı ve sonuç ekrana yazdırılır. İkinci kaba kodda sayı 10’a eşit veya 10’dan büyükse sayının 2 katının 8 fazlası hesaplanır. Ekrana sadece sonuç yazdırılır.” Verilen anlatıma göre yukarıdaki kaba kodlardan hangisi veya hangileri doğrudur?",
+    "options": [
+      "III ve IV",
+      "II ve IV",
+      "Yalnız II",
+      "II ve III",
+      "I ve II"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:19",
+    "question": "#18. Yukarıda verilen akış diyagramında i değeri -5 ve 18 arasındaki değerleri alıp döngünün her adımında 2 artmaktadır. Buna göre akış diyagramında boş bırakılan yere gelmesi gereken ifadeler aşağıdaki hangi şıkta doğru verilmiştir?",
+    "options": [
+      "i = 18, -5, 1",
+      "i = -5, 18, 2",
+      "i = 5, -18, 2",
+      "i = -5, 2, 18",
+      "i = -18, 5, 2"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:2",
+    "question": "#1. Kullanıcı tarafından girilen bir A sayısının iki katının 5 fazlası, girilen bir B sayısının üç eksiğinin 5 katı hesaplanmaktadır. Elde edilen değerler toplanmakta ve sonuç C değişkenine atandıktan sonra C değişkeni ekrana yazdırılmaktadır. Bahsedilen bu programın kaba kodunda yukarıda boş bırakılan iki satıra hangi şıktaki ifadeler gelmelidir?",
+    "options": [
+      "(A * 2) + 5 + (B - 3 * 5) YAZ(C)",
+      "C = A * 2 + 5 + (B - 3 * 5) YAZ(C)",
+      "C = (A * 2 + 5) + ((B – 3) * 5) YAZ(C)",
+      "A = A * 2 + 5 B = B – 3 * 5 YAZ(C = A + B)",
+      "C = (A * 2 + 5) + ((B * 5) -3) YAZ(A + B)"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:20",
+    "question": "#19. I. Alt programlar, programın yapısal olmasını sağlar. II. Alt programlar, ilgili programın sadece bir yerinde çalıştırılabilir, birden fazla kez kullanılamaz. III. Ana program tarafından alt program çağrılırken, ilgili parametre türünün alt programda tanımlanan veri türü ile uyumlu olması gerekir. IV. Alt programlar, ana bir programa ihtiyaç duymadan tek başına çalışabilen yapılardır. Alt programlar ile ilgili olarak yukarıdaki ifadelerden hangisi ya da hangileri yanlıştır?",
+    "options": [
+      "Yalnız III",
+      "I ve III",
+      "Yalnız I",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:21",
+    "question": "#20. I. Akış diyagramlarında seçimli yapılar ve döngü yapıları ifade edilebilir. II. Akış diyagramları problemin görsel olarak ifade edilmesini sağlar. III. Akış diyagramlarının ifade şekli programlama dillerine göre değişkenlik gösterir. IV. Akış diyagramı, standartlaştırılmış elemanlardan oluşur. Akış diyagramları ile ilgili olarak yukarıdaki ifadelerden hangisi ya da hangileri doğrudur?",
+    "options": [
+      "I ve III",
+      "III ve IV",
+      "Yalnız II",
+      "I, II ve IV",
+      "Yalnız I"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:3",
+    "question": "#2. I. Özyinelemeli fonksiyonlar, geri değer döndürmeyen alt programlarda kullanılırlar. II. Bu yapı, kodun uzamasına sebep olur. III. Programın kendi kendisini çağırdığı bir yapı söz konusudur. IV. Programın kendisini çağırması bir noktada sonlanmalı, programın sonsuz döngüye düşmemesine dikkat edilmelidir. Yukarıda özyinelemeli alt programlar ile ilgili bazı ifadeler yer almaktadır. Bu ifadelerden hangisi veya hangileri yanlıştır?",
+    "options": [
+      "II ve III",
+      "I ve II",
+      "Yalnız I",
+      "I, III ve IV",
+      "Yalnız II"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:4",
+    "question": "#3. Çift boyutlu dizilerde doğrusal arama yapmanın zaman karmaşıklığı aşağıdakilerden hangisi ile ifade edilir?",
+    "options": [
+      "O(n)",
+      "O(n logn)",
+      "O(n²)",
+      "O(n³)",
+      "O(logn)"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:5",
+    "question": "#4. I. Bu akış diyagramının kaba kodu şu şekilde ifade edilebilir: BAŞLA toplam_1 = 0, toplam_2 = 0 FOR i = 1 TO 100 EĞER (i ≥ 50) İSE (toplam_1 = toplam_1 + i) EĞER (i < 50) İSE (toplam_2 = toplam_2 + i) NEXT i YAZ (toplam_1, toplam_2) BİTİR II.Bu akış diyagramında, 0 ve 100 arasındaki sayılardan, 50’ye eşit ve 50’nin üzerinde olan sayıların toplamı “toplam_1”, 50’den küçük olan sayıların toplamı “toplam_2” değişkenlerinde saklanmaktadır. Bu değişkenlerin tuttuğu toplam sonuçları ekrana yazdırılmaktadır. III. Bu akış diyagramında for döngüsünden yararlanılmıştır. IV. Bu akış diyagramında sayılar her adımda ikişer artmaktadır. Yukarıda bir akış diyagramı verilmiştir. Bu akış diyagramı ile ilgili olarak aşağıdaki şıklardan hangisi veya hangileri doğrudur?",
+    "options": [
+      "I, II ve III",
+      "I ve II",
+      "I, II ve IV",
+      "Yalnız I",
+      "III ve IV"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:6",
+    "question": "#5. I. Diziler sayısal olmayan değerleri tutabilir. II. Diziler mantıksal değerleri tutabilir. III. Dizideki elemanların pozisyonunu işaret etmek için indis değeri kullanılır. IV. Aynı dizinin içinde farklı tiplerde eleman bulunabilir. Diziler ile ilgili olarak yukarıdaki ifadelerden hangisi veya hangileri yanlıştır?",
+    "options": [
+      "II, III ve IV",
+      "Yalnız II",
+      "I, II ve III",
+      "Yalnız I",
+      "Yalnız IV"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:7",
+    "question": "#6. “….., algoritma geliştirilmesine yardımcı olan, formal olmayan, bilgisayar tarafından çalıştırılmayan, herhangi bir programlama dilinin yazım kurallarına bağlı kalınmasını zorunlu kılmayan bir nitelik taşımaktadır.” Yukarıdaki cümlede boş bırakılan yere aşağıdakilerden hangisi gelmelidir?",
+    "options": [
+      "Sözlü ifade",
+      "Kodlama",
+      "Kaba kod",
+      "Program kodu",
+      "Program"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:8",
+    "question": "#7. Bir öğrenci ders kapsamında iki farklı sınava girmektedir. Birinci sınavın %30’unu, ikinci sınavın %70’ini hesaplayıp toplam sınav puanını hesaplayan ve sonucu kullanıcıya gösteren programda soru işareti olan yere ne yazılmalıdır?",
+    "options": [
+      "toplamPuan",
+      "ikinciÖdev",
+      "ödevPuanı",
+      "Yazdır(toplam)",
+      "birinciÖdev"
+    ],
+    "answer": "A",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx:9",
+    "question": "#8. Yukarıda bir ana program ve geriye değer döndüren bir alt programa ait kaba kodlar verilmiştir. Ana programda soru işareti bulunan satıra gelmesi gereken doğru ifade aşağıdaki şıklardan hangisinde verilmiştir?",
+    "options": [
+      "eleman, adet()",
+      "elemanlar(), adet",
+      "dizi, eleman_sayısı",
+      "dizi, adet()",
+      "eleman, eleman_sayısı"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş (Güz) 2023-2024 Final Soruları.xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:10",
+    "question": "#9. 80 ve üzeri not alan öğrencilerin sayısını hesaplayan algoritmayı yazmak için yukarıda verilen kodda eksik bırakılan yerlere sırasıyla hangi değerler gelmelidir?",
+    "options": [
+      "5, 90, 1",
+      "6, 85, 1",
+      "5, 60, 1",
+      "5, 80, 1",
+      "6, 85, 1"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:11",
+    "question": "#10. Yukarıda verilen akış diyagramında i değerinin başlangıç değeri 5 olmak üzere 5-100 arasındaki tek sayıların küpünün hesaplanması ve sonucun yazdırılması sağlanmaktadır. Buna göre akış diyagramında boş bırakılan yere aşağıdaki seçeneklerden hangisi gelmelidir?",
+    "options": [
+      "i = i++",
+      "++i",
+      "i++",
+      "i = i + 1",
+      "i = i + 2"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:12",
+    "question": "#11. Yukarıda bir ana program ve geriye değer döndürmeyen bir alt programa ait kaba kodlar verilmiştir. Kaba kodlarda boş bırakılan yerlere gelmesi gereken ifadeler sırasıyla hangi şıkta doğru verilmiştir?",
+    "options": [
+      "return, main",
+      "main, return",
+      "return, void",
+      "void, call",
+      "function, call"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:13",
+    "question": "#12. Yukarıdaki kaba koda göre A_sayısı = 20, B_sayısı=10 olduğu durumda hangi çıktı elde edilir?",
+    "options": [
+      "B_sayısı, A_sayısından büyüktür.",
+      "B, A'dan büyüktür.",
+      "B, A'dan küçüktür.",
+      "B_sayısı, A_sayısından küçüktür.",
+      "10, 20'den küçüktür."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:14",
+    "question": "#14. Aşağıdakilerden hangisi bilinen bir arama algoritmasıdır?",
+    "options": [
+      "Hızlı arama",
+      "Dizi arama",
+      "Çapraz arama",
+      "Eleman arama",
+      "İkili arama"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:15",
+    "question": "#15. Arama algoritmaları için aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Arama algoritmaları temel olarak diziyi tarayarak istenen elemanı bulmaya çalışır.",
+      "Aranan eleman dizide bulunmayabilir.",
+      "Aranan elemanın dizideki ilk eleman olması algoritmanın verimliliği açısından olabilecek en kötü durumu ifade eder.",
+      "Arama algoritmalarının her biri farklı şekillerde çalışır.",
+      "Bazı arama algoritmalarının çalışabilmesi için belli birtakım ön şartların sağlanması gerekir."
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:2",
+    "question": "#1. BAŞLA OKU (vize) OKU (final) gecmePuani = vize * 0.4 + final * 0.6 YAZ (?) BİTİR Bir öğrenci ders kapsamında iki farklı sınava girmektedir. Vize sınavının yüzde 40’ını, final sınavının yüzde 60’ını hesaplayıp toplam geçme puanını hesaplayan ve sonucu kullanıcıya gösteren programda soru işareti olan yere ne yazılmalıdır?",
+    "options": [
+      "Yazdır(gecmePuani)",
+      "final",
+      "gecmePuani",
+      "toplamPuani",
+      "vize"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:3",
+    "question": "#2. I. Diziler sayısal olmayan değerleri tutabilir. II. Diziler mantıksal değerleri tutabilir. III. Dizideki elemanların pozisyonunu işaret etmek için indis değeri kullanılır. IV. Aynı dizinin içinde farklı tiplerde eleman bulunabilir. Diziler ile ilgili olarak yukarıdaki ifadelerden hangisi veya hangileri doğrudur?",
+    "options": [
+      "II, III ve IV",
+      "I, II ve III",
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız IV"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:4",
+    "question": "#3. Yukarıdaki geri değer döndüren bir alt programın kaba kodunda boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+    "options": [
+      "call",
+      "return",
+      "void",
+      "main",
+      "function"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:5",
+    "question": "#4. I. Akış diyagramlarında sadece sıralı programlar ifade edilir. II. Akış diyagramları problemin görsel olarak ifade edilmesini sağlar. III. Akış diyagramlarının ifade şekli programlama dillerine göre değişkenlik gösterir. IV. Akış diyagramı, standartlaştırılmış elemanlardan oluşur. Akış diyagramları ile ilgili olarak yukarıdaki ifadelerden hangisi ya da hangileri yanlıştır?",
+    "options": [
+      "II ve IV",
+      "I ve III",
+      "Yalnız II",
+      "Yalnız I",
+      "II ve III"
+    ],
+    "answer": "B",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:6",
+    "question": "#5. I. Böl ve fethet mantığına göre çalışan bir algoritma özyinelemeli (recursive) olarak çalışabilir. II. Bu mantığa göre, problem tek bir adımda çözülmeye çalışılmaz. III. Bu mantığa göre çalışan bir algoritma kullanıldığında, farklı alt kümelerden elde edilen sonuçlar birleştirilerek nihai sonuç elde edilir. IV. Tüm sıralama algoritmaları böl ve fethet mantığına göre çalışır. Böl ve fethet mantığına göre çalışan algoritmalar için yukarıdaki ifadelerden hangisi veya hangileri doğrudur?",
+    "options": [
+      "I, III ve IV",
+      "Yalnız II",
+      "I ve II",
+      "I, II ve III",
+      "Yalnız I"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:7",
+    "question": "#6. carpim = 1 FOR i = 1 TO 5 carpim = carpim * i NEXT i YAZ(carpim) Yukarıdaki kaba kodda verilen işlemin en son adımındaki çıktısı nedir?",
+    "options": [
+      "1",
+      "2",
+      "24",
+      "6",
+      "120"
+    ],
+    "answer": "E",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:8",
+    "question": "#7. Yukarıda bir ana program ve geriye değer döndürmeyen bir alt programa ait kaba kodlar verilmiştir. Kaba kodlarda boş bırakılan noktalı yerlere gelmesi gereken ifadeler sırasıyla hangi şıkta doğru verilmiştir?",
+    "options": [
+      "return, main",
+      "main, return",
+      "function, call",
+      "void, call",
+      "return, void"
+    ],
+    "answer": "D",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  },
+  {
+    "id": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx:9",
+    "question": "#8. BAŞLA ? YAZ (Kullanıcı_adı) BİTİR Yukarıdaki örnek programda kullanıcıdan adını girmesi istenmektedir. Bunun için soru işareti olan yere gelmesi gereken satır hangi şıkta doğru yazılmıştır?",
+    "options": [
+      "GİR (kullanıcı_adı)",
+      "AL kullanıcı_adı",
+      "OKU (Kullanıcı_adı)",
+      "YAZ \"kullanıcı_adı\"",
+      "OKU kullanıcı"
+    ],
+    "answer": "C",
+    "sourceFile": "AUZEF/WEB TASARIM VE KODLAMA/ALGORİTMA VE PROGRAMLAMAYA GİRİŞ/Algoritmalar ve Programlamaya Giriş 2024-2025 Final Soruları (Güz).xlsx"
+  }
+]
