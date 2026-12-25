@@ -83,6 +83,26 @@ class BuildDataTests(unittest.TestCase):
             build(root, dist)
             self.assertEqual(json.loads(manifest_path.read_text(encoding="utf-8"))["version"], 2)
 
+    def test_course_names_with_dots_keep_the_full_name_in_output_and_manifest(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "data"
+            course = root / "Okul" / "Bolum" / "WEB 2.0 Araçları"
+            course.mkdir(parents=True)
+            make_workbook(course / "sorular.xlsx")
+            dist = Path(temporary) / "dist"
+
+            self.assertEqual(build(root, dist), 1)
+
+            output_path = dist / "courses" / "Okul" / "Bolum" / "WEB 2.0 Araçları.json"
+            self.assertTrue(output_path.is_file())
+            self.assertFalse((dist / "courses" / "Okul" / "Bolum" / "WEB 2.json").exists())
+            manifest = json.loads((dist / "manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(
+                manifest["courses"]["Okul/Bolum/WEB 2.0 Araçları"],
+                "https://raw.githubusercontent.com/sefakacmaz/sinavlar/main/"
+                "dist/courses/Okul/Bolum/WEB%202.0%20Ara%C3%A7lar%C4%B1.json",
+            )
+
 
 if __name__ == "__main__":
     unittest.main()
