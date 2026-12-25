@@ -311,7 +311,8 @@ def column_summary(headers, columns):
 
 
 def course_output_path(dist_dir: Path, course_key: str) -> Path:
-    return dist_dir / "courses" / Path(*course_key.split("/")).with_suffix(".json")
+    parts = course_key.split("/")
+    return dist_dir / "courses" / Path(*parts[:-1]) / f"{parts[-1]}.json"
 
 
 def raw_url(course_key: str) -> str:
